@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "updatedAt": "2026-11-29T17:33:14.781Z",
+  "updated": "2026-11-30",
+  "updatedAt": "2026-11-30T22:03:31.712Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -9481,6 +9481,24 @@
           }
         },
         {
+          "id": "43109980",
+          "title": "Germline cancer risk variants occur frequently in both related and unrelated donors for allogeneic hematopoietic cell transplantation.",
+          "journal": "Transplantation and cellular therapy",
+          "year": 2026,
+          "doi": "10.1016/j.jtct.2026.11.052",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109980/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 15,
+            "total": 25,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42341321",
           "title": "Late cytopenia after CD19 chimeric antigen receptor T-cell therapy in large B-cell lymphoma: a Cell Therapy Consortium analysis.",
           "journal": "Blood advances",
@@ -12760,12 +12778,12 @@
       "authorCounts": {
         "first": 17,
         "last": 25,
-        "total": 171,
-        "known": 171
+        "total": 172,
+        "known": 172
       },
       "signals": {
         "positive": {
-          "count": 171,
+          "count": 172,
           "yearRange": {
             "min": 2012,
             "max": 2026
@@ -12829,7 +12847,7 @@
             },
             {
               "year": 2026,
-              "count": 13
+              "count": 14
             }
           ],
           "topJournals": [
@@ -12843,7 +12861,7 @@
             },
             {
               "name": "Transplantation and cellular therapy",
-              "count": 19
+              "count": 20
             },
             {
               "name": "Blood",
@@ -12877,7 +12895,7 @@
           "topKeywords": [
             {
               "name": "cell",
-              "count": 138
+              "count": 139
             },
             {
               "name": "lymphoma",
@@ -12885,7 +12903,7 @@
             },
             {
               "name": "transplantation",
-              "count": 71
+              "count": 72
             },
             {
               "name": "therapy",
@@ -12901,7 +12919,7 @@
             },
             {
               "name": "hematopoietic",
-              "count": 35
+              "count": 36
             },
             {
               "name": "outcomes",
@@ -12912,15 +12930,15 @@
               "count": 32
             },
             {
+              "name": "allogeneic",
+              "count": 26
+            },
+            {
               "name": "large",
               "count": 26
             },
             {
               "name": "acute",
-              "count": 25
-            },
-            {
-              "name": "allogeneic",
               "count": 25
             }
           ],
@@ -63456,7 +63474,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/39163376/",
           "publicationTypes": [
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, P.H.S."
           ],
           "versionLinks": [],
           "authorship": {
@@ -70756,6 +70776,24 @@
           }
         },
         {
+          "id": "43109890",
+          "title": "Early Postoperative Microbiota Transplantation is Feasible and Associated With Microbial and Metabolic Recovery Following Colorectal Surgery: A Phase I Clinical Study.",
+          "journal": "Annals of surgery",
+          "year": 2026,
+          "doi": "10.1097/SLA.0000000000007268",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109890/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 11,
+            "total": 18,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42107535",
           "title": "Malnutrition criteria and computed tomography-measured psoas muscle indices in adult liver transplant recipients.",
           "journal": "Clinical nutrition ESPEN",
@@ -70868,12 +70906,12 @@
       "authorCounts": {
         "first": 1,
         "last": 3,
-        "total": 9,
-        "known": 9
+        "total": 10,
+        "known": 10
       },
       "signals": {
         "positive": {
-          "count": 9,
+          "count": 10,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -70881,7 +70919,7 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 9
+              "count": 10
             }
           ],
           "topJournals": [
@@ -70895,6 +70933,10 @@
             },
             {
               "name": "AME clinical trials review",
+              "count": 1
+            },
+            {
+              "name": "Annals of surgery",
               "count": 1
             },
             {
@@ -70924,6 +70966,10 @@
               "count": 4
             },
             {
+              "name": "microbiota",
+              "count": 3
+            },
+            {
               "name": "diet",
               "count": 2
             },
@@ -70932,15 +70978,15 @@
               "count": 2
             },
             {
+              "name": "following",
+              "count": 2
+            },
+            {
               "name": "gut",
               "count": 2
             },
             {
               "name": "kidney",
-              "count": 2
-            },
-            {
-              "name": "microbiota",
               "count": 2
             },
             {
@@ -70956,18 +71002,18 @@
               "count": 2
             },
             {
-              "name": "across",
-              "count": 1
-            },
-            {
-              "name": "adult",
-              "count": 1
+              "name": "study",
+              "count": 2
             }
           ],
           "topCoauthors": [
             {
               "name": "Christopher Staley",
-              "count": 4
+              "count": 5
+            },
+            {
+              "name": "Alexander Khoruts",
+              "count": 3
             },
             {
               "name": "Annie W Lin",
@@ -70986,11 +71032,11 @@
               "count": 2
             },
             {
-              "name": "Ajay K Israni",
+              "name": "Abigail J Johnson",
               "count": 2
             },
             {
-              "name": "Alexander Khoruts",
+              "name": "Ajay K Israni",
               "count": 2
             },
             {
@@ -71006,11 +71052,7 @@
               "count": 2
             },
             {
-              "name": "Duy Vo",
-              "count": 2
-            },
-            {
-              "name": "Guillaume Onyeaghala",
+              "name": "Cyrus Jahansouz",
               "count": 2
             }
           ]
@@ -89654,7 +89696,8 @@
           "doi": "10.1542/peds.2024-067065",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39663562/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -108817,6 +108860,24 @@
           }
         },
         {
+          "id": "43109890",
+          "title": "Early Postoperative Microbiota Transplantation is Feasible and Associated With Microbial and Metabolic Recovery Following Colorectal Surgery: A Phase I Clinical Study.",
+          "journal": "Annals of surgery",
+          "year": 2026,
+          "doi": "10.1097/SLA.0000000000007268",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109890/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 9,
+            "total": 18,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "41950979",
           "title": "Fecal Microbiota Transplantation Rapidly Reduces Systemic Inflammation and Resolves Clostridioides difficile Pseudomembranous Colitis.",
           "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
@@ -110333,12 +110394,12 @@
       "authorCounts": {
         "first": 11,
         "last": 38,
-        "total": 86,
-        "known": 86
+        "total": 87,
+        "known": 87
       },
       "signals": {
         "positive": {
-          "count": 86,
+          "count": 87,
           "yearRange": {
             "min": 2015,
             "max": 2026
@@ -110390,7 +110451,7 @@
             },
             {
               "year": 2026,
-              "count": 11
+              "count": 12
             }
           ],
           "topJournals": [
@@ -110442,7 +110503,7 @@
             },
             {
               "name": "microbiota",
-              "count": 31
+              "count": 32
             },
             {
               "name": "bowel",
@@ -110466,7 +110527,7 @@
             },
             {
               "name": "transplantation",
-              "count": 18
+              "count": 19
             },
             {
               "name": "clostridioides",
@@ -110488,19 +110549,19 @@
           "topCoauthors": [
             {
               "name": "Alexander Khoruts",
-              "count": 32
+              "count": 33
             },
             {
               "name": "Amanda J Kabage",
               "count": 13
             },
             {
-              "name": "Michael J Sadowsky",
+              "name": "Christopher Staley",
               "count": 12
             },
             {
-              "name": "Christopher Staley",
-              "count": 11
+              "name": "Michael J Sadowsky",
+              "count": 12
             },
             {
               "name": "Adam S Cheifetz",
@@ -110527,12 +110588,12 @@
               "count": 7
             },
             {
-              "name": "Sharon Lopez",
+              "name": "Levi Teigen",
               "count": 7
             },
             {
-              "name": "Colleen R Kelly",
-              "count": 6
+              "name": "Sharon Lopez",
+              "count": 7
             }
           ]
         },
@@ -112204,6 +112265,25 @@
       ],
       "publications": [
         {
+          "id": "43109797",
+          "title": "Intracranial brachytherapy: From historical radium techniques to use of reactor-produced isotopes-A systematic review of evolution, applications, and clinical indications.",
+          "journal": "Brachytherapy",
+          "year": 2026,
+          "doi": "10.1016/j.brachy.2026.10.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109797/",
+          "publicationTypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 10,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42848969",
           "title": "Neurology Journal Club: Characteristics and Outcomes of Patients With IDH-Mutant Grade 2 and 3 Gliomas After Deferred or Adjuvant Radiotherapy.",
           "journal": "Neurology",
@@ -112243,12 +112323,12 @@
       "authorCounts": {
         "first": 0,
         "last": 0,
-        "total": 2,
-        "known": 2
+        "total": 3,
+        "known": 3
       },
       "signals": {
         "positive": {
-          "count": 2,
+          "count": 3,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -112256,10 +112336,14 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
+            {
+              "name": "Brachytherapy",
+              "count": 1
+            },
             {
               "name": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
               "count": 1
@@ -112287,7 +112371,15 @@
               "count": 1
             },
             {
+              "name": "applications",
+              "count": 1
+            },
+            {
               "name": "based",
+              "count": 1
+            },
+            {
+              "name": "brachytherapy",
               "count": 1
             },
             {
@@ -112299,27 +112391,23 @@
               "count": 1
             },
             {
+              "name": "clinical",
+              "count": 1
+            },
+            {
               "name": "club",
               "count": 1
             },
             {
               "name": "deferred",
               "count": 1
-            },
-            {
-              "name": "diagnosed",
-              "count": 1
-            },
-            {
-              "name": "gliomas",
-              "count": 1
-            },
-            {
-              "name": "grade",
-              "count": 1
             }
           ],
           "topCoauthors": [
+            {
+              "name": "Clark C Chen",
+              "count": 2
+            },
             {
               "name": "Adam Nowlan",
               "count": 1
@@ -112357,15 +112445,11 @@
               "count": 1
             },
             {
-              "name": "Clark C Chen",
+              "name": "Clara Ferreira",
               "count": 1
             },
             {
               "name": "Colette J Shen",
-              "count": 1
-            },
-            {
-              "name": "David G Brachman",
               "count": 1
             }
           ]
