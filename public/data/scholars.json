@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "updatedAt": "2026-11-30T21:59:30.944Z",
+  "updated": "2026-12-02",
+  "updatedAt": "2026-12-02T06:31:58.021Z",
   "source": "PubMed E-utilities (ORCID)",
   "faculty": [
     {
@@ -17695,6 +17695,24 @@
         },
         {
           "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "id": "43116907",
+          "title": "Laser-Welded Hydrogel Interfaces Enable High-Fidelity Epidermal Electrophysiological Monitoring.",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+          "year": 2026,
+          "doi": "10.1002/advs.77593",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43116907/",
+          "authorship": {
+            "position": 7,
+            "total": 8,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
+          "publicationTypes": [
             "Journal Article",
             "Review"
           ],
@@ -18076,13 +18094,13 @@
       ],
       "authorCounts": {
         "first": 3,
-        "last": 3,
-        "total": 22,
-        "known": 22
+        "last": 4,
+        "total": 23,
+        "known": 23
       },
       "signals": {
         "positive": {
-          "count": 22,
+          "count": 23,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -18118,7 +18136,7 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -18143,12 +18161,12 @@
               "count": 2
             },
             {
-              "name": "International endodontic journal",
+              "name": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
               "count": 2
             },
             {
-              "name": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-              "count": 1
+              "name": "International endodontic journal",
+              "count": 2
             },
             {
               "name": "Angewandte Chemie (International ed. in English)",
@@ -18259,7 +18277,7 @@
               "count": 2
             },
             {
-              "name": "Tieshan Zhang",
+              "name": "Tianshuo Zhao",
               "count": 2
             }
           ]

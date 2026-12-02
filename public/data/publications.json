@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "updatedAt": "2026-11-30T22:03:31.712Z",
+  "updated": "2026-12-02",
+  "updatedAt": "2026-12-02T06:35:38.523Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -26571,6 +26571,24 @@
           }
         },
         {
+          "id": "43114539",
+          "title": "Identification of variants associated with catastrophic bone fracture in racing Thoroughbreds.",
+          "journal": "Companion animal health and genetics",
+          "year": 2026,
+          "doi": "10.1186/s40575-026-00161-6",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43114539/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 11,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42561953",
           "title": "Phased T2T horse and donkey assemblies from a mule reveal peculiar equid centromere evolution.",
           "journal": "Cell genomics",
@@ -26665,12 +26683,12 @@
       "authorCounts": {
         "first": 1,
         "last": 4,
-        "total": 11,
-        "known": 11
+        "total": 12,
+        "known": 12
       },
       "signals": {
         "positive": {
-          "count": 11,
+          "count": 12,
           "yearRange": {
             "min": 2023,
             "max": 2026
@@ -26686,7 +26704,7 @@
             },
             {
               "year": 2026,
-              "count": 8
+              "count": 9
             }
           ],
           "topJournals": [
@@ -26711,6 +26729,10 @@
               "count": 1
             },
             {
+              "name": "Companion animal health and genetics",
+              "count": 1
+            },
+            {
               "name": "Genes",
               "count": 1
             },
@@ -26725,16 +26747,16 @@
             {
               "name": "Scientific reports",
               "count": 1
-            },
-            {
-              "name": "The Veterinary clinics of North America. Equine practice",
-              "count": 1
             }
           ],
           "topKeywords": [
             {
               "name": "horse",
               "count": 4
+            },
+            {
+              "name": "associated",
+              "count": 3
             },
             {
               "name": "exercise",
@@ -26753,7 +26775,7 @@
               "count": 2
             },
             {
-              "name": "associated",
+              "name": "catastrophic",
               "count": 2
             },
             {
@@ -26774,10 +26796,6 @@
             },
             {
               "name": "evolution",
-              "count": 2
-            },
-            {
-              "name": "exercising",
               "count": 2
             }
           ],
@@ -26823,11 +26841,11 @@
               "count": 2
             },
             {
-              "name": "Donald Miller",
+              "name": "Deborah J Guest",
               "count": 2
             },
             {
-              "name": "Douglas F Antczak",
+              "name": "Donald Miller",
               "count": 2
             }
           ]
@@ -31939,7 +31957,9 @@
           "doi": "10.1007/s12028-026-02555-7",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42414767/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Meta-Analysis",
+            "Systematic Review"
           ],
           "versionLinks": [],
           "authorship": {
@@ -35021,7 +35041,8 @@
           "doi": "10.1542/hpeds.2026-009311",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42702371/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Comparative Study"
           ],
           "versionLinks": [],
           "authorship": {
@@ -54896,7 +54917,9 @@
           "publicationTypes": [
             "Journal Article",
             "Systematic Review",
-            "Meta-Analysis"
+            "Meta-Analysis",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
