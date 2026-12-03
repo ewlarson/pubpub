@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "updatedAt": "2026-12-02T06:35:38.523Z",
+  "updated": "2026-12-03",
+  "updatedAt": "2026-12-03T11:04:45.706Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -77053,6 +77053,24 @@
       ],
       "publications": [
         {
+          "id": "43122754",
+          "title": "Longitudinal single-cell and spatial transcriptomics reveals intratumor heterogeneity, therapeutic response, and comparative value of canine marginal zone lymphoma.",
+          "journal": "Cancer research communications",
+          "year": 2026,
+          "doi": "10.1158/2767-9764.CRC-26-0490",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43122754/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 14,
+            "total": 21,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42472000",
           "title": "Preclinical study of an optimized AAV cancer vaccine in a spontaneous canine model of oral melanoma.",
           "journal": "Molecular therapy. Oncology",
@@ -77338,12 +77356,12 @@
       "authorCounts": {
         "first": 1,
         "last": 0,
-        "total": 13,
-        "known": 13
+        "total": 14,
+        "known": 14
       },
       "signals": {
         "positive": {
-          "count": 13,
+          "count": 14,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -77371,7 +77389,7 @@
             },
             {
               "year": 2026,
-              "count": 1
+              "count": 2
             }
           ],
           "topJournals": [
@@ -77385,6 +77403,10 @@
             },
             {
               "name": "BMC veterinary research",
+              "count": 1
+            },
+            {
+              "name": "Cancer research communications",
               "count": 1
             },
             {
@@ -77410,10 +77432,6 @@
             {
               "name": "PloS one",
               "count": 1
-            },
-            {
-              "name": "Research square",
-              "count": 1
             }
           ],
           "topKeywords": [
@@ -77423,7 +77441,7 @@
             },
             {
               "name": "canine",
-              "count": 5
+              "count": 6
             },
             {
               "name": "cancer",
@@ -77450,6 +77468,10 @@
               "count": 2
             },
             {
+              "name": "cell",
+              "count": 2
+            },
+            {
               "name": "clinical",
               "count": 2
             },
@@ -77460,23 +77482,27 @@
             {
               "name": "doxorubicin",
               "count": 2
-            },
-            {
-              "name": "evaluation",
-              "count": 2
             }
           ],
           "topCoauthors": [
             {
               "name": "Jaime F Modiano",
-              "count": 5
+              "count": 6
+            },
+            {
+              "name": "Amber L Winter",
+              "count": 4
             },
             {
               "name": "Kelly Bergsrud",
               "count": 4
             },
             {
-              "name": "Amber L Winter",
+              "name": "Michael S Henson",
+              "count": 4
+            },
+            {
+              "name": "Aaron L Sarver",
               "count": 3
             },
             {
@@ -77484,16 +77510,8 @@
               "count": 3
             },
             {
-              "name": "Michael S Henson",
-              "count": 3
-            },
-            {
               "name": "Sara Pracht",
               "count": 3
-            },
-            {
-              "name": "Aaron L Sarver",
-              "count": 2
             },
             {
               "name": "Aaron Rendahl",
