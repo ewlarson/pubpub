@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "updatedAt": "2026-12-03T11:04:45.706Z",
+  "updated": "2026-12-04",
+  "updatedAt": "2026-12-04T17:50:00.482Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -3341,25 +3341,6 @@
       ],
       "publications": [
         {
-          "id": "41648332",
-          "title": "Active locomotion predictively rescues head direction attractor dynamics in head-fixed mice.",
-          "journal": "bioRxiv : the preprint server for biology",
-          "year": 2026,
-          "doi": "10.64898/2026.01.12.698940",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41648332/",
-          "publicationTypes": [
-            "Journal Article",
-            "Preprint"
-          ],
-          "versionLinks": [],
-          "authorship": {
-            "position": 3,
-            "total": 7,
-            "isFirst": false,
-            "isLast": false
-          }
-        },
-        {
           "id": "43073361",
           "title": "Active locomotion predictively rescues head direction attractor dynamics in head-fixed mice.",
           "journal": "Nature communications",
@@ -3369,13 +3350,44 @@
           "publicationTypes": [
             "Journal Article"
           ],
-          "versionLinks": [],
+          "versionLinks": [
+            {
+              "type": "UpdateOf",
+              "id": "41648332"
+            }
+          ],
           "authorship": {
             "position": 3,
             "total": 7,
             "isFirst": false,
             "isLast": false
-          }
+          },
+          "preprintVersions": [
+            {
+              "id": "41648332",
+              "title": "Active locomotion predictively rescues head direction attractor dynamics in head-fixed mice.",
+              "journal": "bioRxiv : the preprint server for biology",
+              "year": 2026,
+              "doi": "10.64898/2026.01.12.698940",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41648332/",
+              "publicationTypes": [
+                "Journal Article",
+                "Preprint"
+              ],
+              "versionLinks": [
+                {
+                  "type": "UpdateIn",
+                  "id": "43073361"
+                }
+              ],
+              "authorship": {
+                "position": 3,
+                "total": 7,
+                "isFirst": false,
+                "isLast": false
+              }
+            }
+          ]
         },
         {
           "id": "42779886",
@@ -3704,12 +3716,12 @@
       "authorCounts": {
         "first": 3,
         "last": 1,
-        "total": 17,
-        "known": 17
+        "total": 16,
+        "known": 16
       },
       "signals": {
         "positive": {
-          "count": 17,
+          "count": 16,
           "yearRange": {
             "min": 2025,
             "max": 2026
@@ -3721,17 +3733,13 @@
             },
             {
               "year": 2026,
-              "count": 9
+              "count": 8
             }
           ],
           "topJournals": [
             {
               "name": "Nature communications",
               "count": 3
-            },
-            {
-              "name": "bioRxiv : the preprint server for biology",
-              "count": 2
             },
             {
               "name": "Nature",
@@ -3743,6 +3751,10 @@
             },
             {
               "name": "ArXiv",
+              "count": 1
+            },
+            {
+              "name": "bioRxiv : the preprint server for biology",
               "count": 1
             },
             {
@@ -3772,19 +3784,11 @@
               "count": 4
             },
             {
-              "name": "head",
-              "count": 4
-            },
-            {
               "name": "neural",
               "count": 4
             },
             {
               "name": "computational",
-              "count": 3
-            },
-            {
-              "name": "mice",
               "count": 3
             },
             {
@@ -3804,15 +3808,23 @@
               "count": 2
             },
             {
-              "name": "active",
-              "count": 2
-            },
-            {
-              "name": "attractor",
-              "count": 2
-            },
-            {
               "name": "autism",
+              "count": 2
+            },
+            {
+              "name": "consciousness",
+              "count": 2
+            },
+            {
+              "name": "cortex",
+              "count": 2
+            },
+            {
+              "name": "disorders",
+              "count": 2
+            },
+            {
+              "name": "head",
               "count": 2
             }
           ],
@@ -3858,11 +3870,11 @@
               "count": 4
             },
             {
-              "name": "Dora Angelaki",
+              "name": "Fei Hu",
               "count": 4
             },
             {
-              "name": "Fei Hu",
+              "name": "Gaelle A Chapuis",
               "count": 4
             }
           ]
@@ -42409,7 +42421,12 @@
           "publicationTypes": [
             "Journal Article"
           ],
-          "versionLinks": [],
+          "versionLinks": [
+            {
+              "type": "UpdateOf",
+              "id": "40501715"
+            }
+          ],
           "authorship": {
             "position": 18,
             "total": 24,
@@ -105596,7 +105613,10 @@
           "doi": "10.1210/endocr/bqae092",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39041201/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, U.S. Gov't, Non-P.H.S.",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
