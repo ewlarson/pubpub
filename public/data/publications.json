@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "updatedAt": "2026-12-05T17:49:12.368Z",
+  "updated": "2026-12-06",
+  "updatedAt": "2026-12-06T17:44:45.184Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -53840,6 +53840,24 @@
           }
         },
         {
+          "id": "43141623",
+          "title": "Combined Therapeutic Strategies for Chronic Spinal Cord Injury in Rodents: Scaffold Supported Regionally Specific Human Neural Stem/Progenitor Cells with and without Electrical Stimulation.",
+          "journal": "Journal of rehabilitation therapy",
+          "year": 2025,
+          "doi": "10.29245/2767-5122/2025/1.1156",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141623/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 9,
+            "total": 10,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "40433616",
           "title": "Gender and race in neurotrauma: part 2-underrepresentation in clinical trial enrollment and impact on clinical outcomes.",
           "journal": "Frontiers in neurology",
@@ -54582,13 +54600,13 @@
       ],
       "authorCounts": {
         "first": 0,
-        "last": 14,
-        "total": 44,
-        "known": 44
+        "last": 15,
+        "total": 45,
+        "known": 45
       },
       "signals": {
         "positive": {
-          "count": 44,
+          "count": 45,
           "yearRange": {
             "min": 2015,
             "max": 2026
@@ -54632,7 +54650,7 @@
             },
             {
               "year": 2025,
-              "count": 3
+              "count": 4
             },
             {
               "year": 2026,
@@ -54684,43 +54702,43 @@
           "topKeywords": [
             {
               "name": "spinal",
-              "count": 32
+              "count": 33
             },
             {
               "name": "cord",
-              "count": 29
+              "count": 30
             },
             {
               "name": "injury",
-              "count": 18
+              "count": 19
+            },
+            {
+              "name": "cells",
+              "count": 13
+            },
+            {
+              "name": "stimulation",
+              "count": 13
             },
             {
               "name": "after",
               "count": 12
             },
             {
-              "name": "cells",
-              "count": 12
-            },
-            {
-              "name": "stimulation",
-              "count": 12
-            },
-            {
               "name": "human",
-              "count": 9
+              "count": 10
             },
             {
               "name": "neural",
-              "count": 9
+              "count": 10
             },
             {
               "name": "stem",
-              "count": 8
+              "count": 9
             },
             {
               "name": "chronic",
-              "count": 7
+              "count": 8
             },
             {
               "name": "epidural",
@@ -54746,7 +54764,7 @@
             },
             {
               "name": "Nandadevi Patil",
-              "count": 6
+              "count": 7
             },
             {
               "name": "Theoden I Netoff",
@@ -54757,16 +54775,16 @@
               "count": 5
             },
             {
+              "name": "Anne Huntemer-Silveira",
+              "count": 5
+            },
+            {
               "name": "David P Darrow",
               "count": 5
             },
             {
               "name": "Vincent Truong",
               "count": 5
-            },
-            {
-              "name": "Anne Huntemer-Silveira",
-              "count": 4
             },
             {
               "name": "Caleb Hoover",
@@ -98629,7 +98647,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/39043389/",
           "publicationTypes": [
             "Systematic Review",
-            "Journal Article"
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
