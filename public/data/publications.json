@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "updatedAt": "2026-12-06T17:44:45.184Z",
+  "updated": "2026-12-07",
+  "updatedAt": "2026-12-07T22:33:37.777Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -82163,7 +82163,8 @@
           "doi": "10.14309/ajg.0000000000004186",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42831646/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Practice Guideline"
           ],
           "versionLinks": [],
           "authorship": {

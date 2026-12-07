@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "updatedAt": "2026-12-06T17:44:45.184Z",
+  "updated": "2026-12-07",
+  "updatedAt": "2026-12-07T22:33:37.777Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -918,6 +918,17 @@
       ],
       "reporterUrl": "",
       "grants": [
+        {
+          "id": "5R01DK139020-03",
+          "title": "Personalized Nutrition Using Continuous Glucose Monitoring to Improve Outcomes in Type 2 Diabetes Mellitus",
+          "role": "Not listed",
+          "amount": 307844,
+          "startDate": "2024-12-16",
+          "endDate": "2027-11-30",
+          "fiscalYear": 2027,
+          "url": "https://reporter.nih.gov/project-details/11461780",
+          "coreProjectNum": "R01DK139020"
+        },
         {
           "id": "5R01DK139020-02",
           "title": "Personalized Nutrition Using Continuous Glucose Monitoring to Improve Outcomes in Type 2 Diabetes Mellitus",
@@ -3392,17 +3403,6 @@
           "coreProjectNum": "R01NS119297"
         },
         {
-          "id": "3R01NS119297-03S1",
-          "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
-          "role": "Not listed",
-          "amount": 74284,
-          "startDate": "2021-09-02",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2023,
-          "url": "https://reporter.nih.gov/project-details/10840561",
-          "coreProjectNum": "R01NS119297"
-        },
-        {
           "id": "5R01NS119297-03",
           "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
           "role": "Not listed",
@@ -3411,6 +3411,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2023,
           "url": "https://reporter.nih.gov/project-details/10677016",
+          "coreProjectNum": "R01NS119297"
+        },
+        {
+          "id": "3R01NS119297-03S1",
+          "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
+          "role": "Not listed",
+          "amount": 74284,
+          "startDate": "2021-09-02",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10840561",
           "coreProjectNum": "R01NS119297"
         },
         {
@@ -3819,17 +3830,6 @@
           "coreProjectNum": "K23DK118207"
         },
         {
-          "id": "3K23DK118207-03S1",
-          "title": "Optimizing Diabetes Care Quality for Low-Income Patients",
-          "role": "Not listed",
-          "amount": 53919,
-          "startDate": "2018-09-01",
-          "endDate": "2023-08-31",
-          "fiscalYear": 2020,
-          "url": "https://reporter.nih.gov/project-details/10220358",
-          "coreProjectNum": "K23DK118207"
-        },
-        {
           "id": "5K23DK118207-03",
           "title": "Optimizing Diabetes Care Quality for Low-Income Patients",
           "role": "Not listed",
@@ -3838,6 +3838,17 @@
           "endDate": "2023-08-31",
           "fiscalYear": 2020,
           "url": "https://reporter.nih.gov/project-details/10001066",
+          "coreProjectNum": "K23DK118207"
+        },
+        {
+          "id": "3K23DK118207-03S1",
+          "title": "Optimizing Diabetes Care Quality for Low-Income Patients",
+          "role": "Not listed",
+          "amount": 53919,
+          "startDate": "2018-09-01",
+          "endDate": "2023-08-31",
+          "fiscalYear": 2020,
+          "url": "https://reporter.nih.gov/project-details/10220358",
           "coreProjectNum": "K23DK118207"
         },
         {
@@ -3949,17 +3960,6 @@
           "coreProjectNum": "R35GM142695"
         },
         {
-          "id": "3R35GM142695-03S1",
-          "title": "Statistical and Machine Learning Methods to Address Biomedical Challenges for Integrating Multi-view Data",
-          "role": "Not listed",
-          "amount": 351514,
-          "startDate": "2021-09-23",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2023,
-          "url": "https://reporter.nih.gov/project-details/10711864",
-          "coreProjectNum": "R35GM142695"
-        },
-        {
           "id": "3R35GM142695-03S2",
           "title": "MultiViewPortal: Towards a Scalable Web Application for Multiview Learning",
           "role": "Not listed",
@@ -3968,6 +3968,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2023,
           "url": "https://reporter.nih.gov/project-details/10827749",
+          "coreProjectNum": "R35GM142695"
+        },
+        {
+          "id": "3R35GM142695-03S1",
+          "title": "Statistical and Machine Learning Methods to Address Biomedical Challenges for Integrating Multi-view Data",
+          "role": "Not listed",
+          "amount": 351514,
+          "startDate": "2021-09-23",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10711864",
           "coreProjectNum": "R35GM142695"
         },
         {
@@ -4706,6 +4717,17 @@
       "reporterUrl": "",
       "grants": [
         {
+          "id": "5R01MD020650-02",
+          "title": "Role of rs142619613 mutation in MAFLD and hyperglycemia and in African Americans",
+          "role": "Contact PI",
+          "amount": 190313,
+          "startDate": "2026-06-08",
+          "endDate": "2030-11-30",
+          "fiscalYear": 2027,
+          "url": "https://reporter.nih.gov/project-details/11566595",
+          "coreProjectNum": "R01MD020650"
+        },
+        {
           "id": "1R01MD020650-01",
           "title": "Role of rs142619613 mutation in MAFLD and hyperglycemia and in African Americans",
           "role": "Contact PI",
@@ -4892,6 +4914,17 @@
       ],
       "reporterUrl": "",
       "grants": [
+        {
+          "id": "5R01DK139152-03",
+          "title": "Effectiveness of the Diabetes Homeless Medication Support (D-HOMES) program on diabetes management",
+          "role": "Not listed",
+          "amount": 577626,
+          "startDate": "2025-01-01",
+          "endDate": "2029-11-30",
+          "fiscalYear": 2027,
+          "url": "https://reporter.nih.gov/project-details/11498376",
+          "coreProjectNum": "R01DK139152"
+        },
         {
           "id": "5R01DK139152-02",
           "title": "Effectiveness of the Diabetes Homeless Medication Support (D-HOMES) program on diabetes management",
@@ -5315,17 +5348,6 @@
           "coreProjectNum": "U01DK126300"
         },
         {
-          "id": "3U01DK126300-03S1",
-          "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
-          "role": "Not listed",
-          "amount": 100000,
-          "startDate": "2020-09-03",
-          "endDate": "2025-06-30",
-          "fiscalYear": 2022,
-          "url": "https://reporter.nih.gov/project-details/10684392",
-          "coreProjectNum": "U01DK126300"
-        },
-        {
           "id": "5U01DK126300-03",
           "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
           "role": "Not listed",
@@ -5334,6 +5356,17 @@
           "endDate": "2025-06-30",
           "fiscalYear": 2022,
           "url": "https://reporter.nih.gov/project-details/10445078",
+          "coreProjectNum": "U01DK126300"
+        },
+        {
+          "id": "3U01DK126300-03S1",
+          "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
+          "role": "Not listed",
+          "amount": 100000,
+          "startDate": "2020-09-03",
+          "endDate": "2025-06-30",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10684392",
           "coreProjectNum": "U01DK126300"
         },
         {
@@ -5542,6 +5575,17 @@
       ],
       "reporterUrl": "",
       "grants": [
+        {
+          "id": "5R01CA285620-04",
+          "title": "Development of novel AAV vaccine strategy in a pre-clinical model of oral melanoma.",
+          "role": "Not listed",
+          "amount": 437379,
+          "startDate": "2023-12-08",
+          "endDate": "2028-11-30",
+          "fiscalYear": 2027,
+          "url": "https://reporter.nih.gov/project-details/11466417",
+          "coreProjectNum": "R01CA285620"
+        },
         {
           "id": "5R01CA285620-03",
           "title": "Development of novel AAV vaccine strategy in a pre-clinical model of oral melanoma.",
@@ -6739,17 +6783,6 @@
           "coreProjectNum": "R01NS139908"
         },
         {
-          "id": "3R01NS139908-02S1",
-          "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
-          "role": "Not listed",
-          "amount": 190085,
-          "startDate": "2024-08-18",
-          "endDate": "2029-05-31",
-          "fiscalYear": 2025,
-          "url": "https://reporter.nih.gov/project-details/11386303",
-          "coreProjectNum": "R01NS139908"
-        },
-        {
           "id": "5R01NS139908-02",
           "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
           "role": "Not listed",
@@ -6758,6 +6791,17 @@
           "endDate": "2029-05-31",
           "fiscalYear": 2025,
           "url": "https://reporter.nih.gov/project-details/11171785",
+          "coreProjectNum": "R01NS139908"
+        },
+        {
+          "id": "3R01NS139908-02S1",
+          "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
+          "role": "Not listed",
+          "amount": 190085,
+          "startDate": "2024-08-18",
+          "endDate": "2029-05-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11386303",
           "coreProjectNum": "R01NS139908"
         },
         {
