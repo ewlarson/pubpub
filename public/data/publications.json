@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "updatedAt": "2026-12-07T22:33:37.777Z",
+  "updated": "2026-12-08",
+  "updatedAt": "2026-12-08T21:13:17.682Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -52629,6 +52629,24 @@
           }
         },
         {
+          "id": "43152145",
+          "title": "Viral lineage features can enhance the detection of COVID-19 surges via machine learning.",
+          "journal": "AJE advances : research in epidemiology",
+          "year": 2026,
+          "doi": "10.1093/ajeadv/uuag044",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152145/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 5,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "41261131",
           "title": "Prime editing-installed suppressor tRNAs for disease-agnostic genome editing.",
           "journal": "Nature",
@@ -53519,12 +53537,12 @@
       "authorCounts": {
         "first": 10,
         "last": 3,
-        "total": 50,
-        "known": 50
+        "total": 51,
+        "known": 51
       },
       "signals": {
         "positive": {
-          "count": 50,
+          "count": 51,
           "yearRange": {
             "min": 2015,
             "max": 2026
@@ -53572,7 +53590,7 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -89995,6 +90013,24 @@
       ],
       "publications": [
         {
+          "id": "43147693",
+          "title": "An Open-Source Program to Analyze Muscle Sympathetic Nerve Activity and Sympathetic Transduction to Blood Pressure at Rest and During Various Stressors.",
+          "journal": "American journal of physiology. Heart and circulatory physiology",
+          "year": 2026,
+          "doi": "10.1152/ajpheart.90113.2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43147693/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 6,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "41688122",
           "title": "Effect of Cervical Epidural STimulation After Neurological Damage: protocol for phase I/II open label controlled CE-STAND trial.",
           "journal": "BMJ open",
@@ -90130,13 +90166,13 @@
       ],
       "authorCounts": {
         "first": 0,
-        "last": 3,
-        "total": 7,
-        "known": 7
+        "last": 4,
+        "total": 8,
+        "known": 8
       },
       "signals": {
         "positive": {
-          "count": 7,
+          "count": 8,
           "yearRange": {
             "min": 2024,
             "max": 2026
@@ -90152,13 +90188,13 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
             {
               "name": "American journal of physiology. Heart and circulatory physiology",
-              "count": 2
+              "count": 3
             },
             {
               "name": "American journal of physiology. Regulatory, integrative and comparative physiology",
@@ -90183,16 +90219,24 @@
           ],
           "topKeywords": [
             {
+              "name": "sympathetic",
+              "count": 5
+            },
+            {
               "name": "activity",
-              "count": 3
+              "count": 4
             },
             {
               "name": "females",
               "count": 3
             },
             {
-              "name": "sympathetic",
+              "name": "nerve",
               "count": 3
+            },
+            {
+              "name": "blood",
+              "count": 2
             },
             {
               "name": "cardiovascular",
@@ -90203,7 +90247,11 @@
               "count": 2
             },
             {
-              "name": "nerve",
+              "name": "muscle",
+              "count": 2
+            },
+            {
+              "name": "open",
               "count": 2
             },
             {
@@ -90211,37 +90259,29 @@
               "count": 2
             },
             {
+              "name": "pressure",
+              "count": 2
+            },
+            {
               "name": "rate",
               "count": 2
-            },
-            {
-              "name": "variability",
-              "count": 2
-            },
-            {
-              "name": "activation",
-              "count": 1
-            },
-            {
-              "name": "after",
-              "count": 1
-            },
-            {
-              "name": "anxiety",
-              "count": 1
             }
           ],
           "topCoauthors": [
+            {
+              "name": "Emma J Lee",
+              "count": 4
+            },
+            {
+              "name": "Jason R Carter",
+              "count": 4
+            },
             {
               "name": "Chowdhury Tasnova Tahsin",
               "count": 3
             },
             {
-              "name": "Emma J Lee",
-              "count": 3
-            },
-            {
-              "name": "Jason R Carter",
+              "name": "Jeremy A Bigalke",
               "count": 3
             },
             {
@@ -90249,11 +90289,11 @@
               "count": 3
             },
             {
-              "name": "Jeremy A Bigalke",
+              "name": "Marnie L Vanden Noven",
               "count": 2
             },
             {
-              "name": "Marnie L Vanden Noven",
+              "name": "Miguel F Anselmo",
               "count": 2
             },
             {
@@ -90274,10 +90314,6 @@
             },
             {
               "name": "Annie T Ginty",
-              "count": 1
-            },
-            {
-              "name": "Austin T Robinson",
               "count": 1
             }
           ]
