@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "updatedAt": "2026-12-08T21:13:17.682Z",
+  "updated": "2026-12-09",
+  "updatedAt": "2026-12-09T23:59:18.156Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -72317,6 +72317,24 @@
       ],
       "publications": [
         {
+          "id": "43156177",
+          "title": "Alterations to the Proximal Femoral Growth Plate Following Femoral Head Ischemia in a Piglet Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156177/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 5,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
           "id": "42022425",
           "title": "Characterization of Ovine Intervertebral Disc Health Across the Lifespan: Relationships Between Quantitative MRI, Radiological, Histological, Biochemical, and Biomechanical Assessments.",
           "journal": "JOR spine",
@@ -72372,14 +72390,14 @@
         }
       ],
       "authorCounts": {
-        "first": 0,
+        "first": 1,
         "last": 0,
-        "total": 3,
-        "known": 3
+        "total": 4,
+        "known": 4
       },
       "signals": {
         "positive": {
-          "count": 3,
+          "count": 4,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -72387,10 +72405,14 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
+            {
+              "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+              "count": 2
+            },
             {
               "name": "JOR spine",
               "count": 1
@@ -72398,19 +72420,35 @@
             {
               "name": "Journal for nurses in professional development",
               "count": 1
-            },
-            {
-              "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 1
             }
           ],
           "topKeywords": [
+            {
+              "name": "femoral",
+              "count": 3
+            },
+            {
+              "name": "head",
+              "count": 2
+            },
+            {
+              "name": "model",
+              "count": 2
+            },
+            {
+              "name": "piglet",
+              "count": 2
+            },
             {
               "name": "transition",
               "count": 2
             },
             {
               "name": "across",
+              "count": 1
+            },
+            {
+              "name": "alterations",
               "count": 1
             },
             {
@@ -72432,35 +72470,19 @@
             {
               "name": "biochemical",
               "count": 1
-            },
-            {
-              "name": "biomechanical",
-              "count": 1
-            },
-            {
-              "name": "care",
-              "count": 1
-            },
-            {
-              "name": "characterization",
-              "count": 1
-            },
-            {
-              "name": "direct",
-              "count": 1
-            },
-            {
-              "name": "disc",
-              "count": 1
             }
           ],
           "topCoauthors": [
             {
               "name": "Casey P Johnson",
-              "count": 2
+              "count": 3
             },
             {
               "name": "Erick O Buko",
+              "count": 3
+            },
+            {
+              "name": "Ferenc T&#xf3;th",
               "count": 2
             },
             {
@@ -72489,10 +72511,6 @@
             },
             {
               "name": "Elizabeth W Bradley",
-              "count": 1
-            },
-            {
-              "name": "Ferenc T&#xf3;th",
               "count": 1
             },
             {
@@ -86200,7 +86218,7 @@
         },
         {
           "id": "42994682",
-          "title": "Sex differences in ADHD Diagnosis and Care Patterns Among Children Enrolled in North Carolina Medicaid.",
+          "title": "Sex Differences in ADHD Diagnosis and Care Patterns Among Children Enrolled in North Carolina Medicaid.",
           "journal": "Academic pediatrics",
           "year": 2026,
           "doi": "10.1016/j.acap.2026.103753",
@@ -88946,6 +88964,24 @@
       ],
       "publications": [
         {
+          "id": "43156177",
+          "title": "Alterations to the Proximal Femoral Growth Plate Following Femoral Head Ischemia in a Piglet Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156177/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 4,
+            "total": 5,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "42022425",
           "title": "Characterization of Ovine Intervertebral Disc Health Across the Lifespan: Relationships Between Quantitative MRI, Radiological, Histological, Biochemical, and Biomechanical Assessments.",
           "journal": "JOR spine",
@@ -89461,13 +89497,13 @@
       ],
       "authorCounts": {
         "first": 3,
-        "last": 6,
-        "total": 27,
-        "known": 27
+        "last": 7,
+        "total": 28,
+        "known": 28
       },
       "signals": {
         "positive": {
-          "count": 27,
+          "count": 28,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -89503,13 +89539,13 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
             {
               "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Magnetic resonance in medicine",
@@ -89554,6 +89590,14 @@
               "count": 8
             },
             {
+              "name": "model",
+              "count": 7
+            },
+            {
+              "name": "piglet",
+              "count": 7
+            },
+            {
               "name": "using",
               "count": 7
             },
@@ -89566,15 +89610,15 @@
               "count": 6
             },
             {
-              "name": "model",
-              "count": 6
-            },
-            {
-              "name": "piglet",
-              "count": 6
+              "name": "calv",
+              "count": 5
             },
             {
               "name": "cartilage",
+              "count": 5
+            },
+            {
+              "name": "disease",
               "count": 5
             },
             {
@@ -89582,34 +89626,26 @@
               "count": 5
             },
             {
+              "name": "femoral",
+              "count": 5
+            },
+            {
               "name": "juvenile",
               "count": 5
-            },
-            {
-              "name": "osteochondritis",
-              "count": 5
-            },
-            {
-              "name": "quantitative",
-              "count": 5
-            },
-            {
-              "name": "calv",
-              "count": 4
             }
           ],
           "topCoauthors": [
             {
               "name": "Erick O Buko",
-              "count": 12
+              "count": 13
             },
             {
               "name": "Ferenc T&#xf3;th",
-              "count": 10
+              "count": 11
             },
             {
               "name": "Alexandra R Armstrong",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Arin M Ellingson",
@@ -105082,6 +105118,24 @@
       ],
       "publications": [
         {
+          "id": "43156177",
+          "title": "Alterations to the Proximal Femoral Growth Plate Following Femoral Head Ischemia in a Piglet Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70346",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156177/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 5,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42149680",
           "title": "Co-occurrence of nephrocalcinosis and nephrolithiasis in feline kidneys.",
           "journal": "Journal of veterinary internal medicine",
@@ -105349,12 +105403,12 @@
       "authorCounts": {
         "first": 2,
         "last": 5,
-        "total": 14,
-        "known": 14
+        "total": 15,
+        "known": 15
       },
       "signals": {
         "positive": {
-          "count": 14,
+          "count": 15,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -105382,13 +105436,13 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
             {
               "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 7
+              "count": 8
             },
             {
               "name": "Journal of veterinary internal medicine",
@@ -105414,34 +105468,42 @@
           "topKeywords": [
             {
               "name": "model",
-              "count": 6
+              "count": 7
             },
             {
               "name": "piglet",
-              "count": 6
+              "count": 7
             },
             {
               "name": "calv",
-              "count": 4
+              "count": 5
+            },
+            {
+              "name": "disease",
+              "count": 5
+            },
+            {
+              "name": "femoral",
+              "count": 5
+            },
+            {
+              "name": "legg",
+              "count": 5
+            },
+            {
+              "name": "perthes",
+              "count": 5
             },
             {
               "name": "cartilage",
               "count": 4
             },
             {
-              "name": "disease",
-              "count": 4
-            },
-            {
-              "name": "legg",
+              "name": "head",
               "count": 4
             },
             {
               "name": "mri",
-              "count": 4
-            },
-            {
-              "name": "perthes",
               "count": 4
             },
             {
@@ -105451,28 +105513,20 @@
             {
               "name": "early",
               "count": 3
-            },
-            {
-              "name": "femoral",
-              "count": 3
-            },
-            {
-              "name": "head",
-              "count": 3
             }
           ],
           "topCoauthors": [
             {
               "name": "Alexandra R Armstrong",
-              "count": 8
+              "count": 9
             },
             {
               "name": "Casey P Johnson",
-              "count": 8
+              "count": 9
             },
             {
               "name": "Erick O Buko",
-              "count": 7
+              "count": 8
             },
             {
               "name": "Jutta M Ellermann",

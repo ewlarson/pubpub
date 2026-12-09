@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "updatedAt": "2026-12-08T21:09:39.773Z",
+  "updated": "2026-12-09",
+  "updatedAt": "2026-12-09T23:55:33.392Z",
   "source": "PubMed E-utilities (ORCID)",
   "faculty": [
     {
@@ -6273,7 +6273,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "versionLinks": [],
           "id": "43049172",
