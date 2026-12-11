@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "updatedAt": "2026-12-09T23:59:18.156Z",
+  "updated": "2026-12-11",
+  "updatedAt": "2026-12-11T02:24:18.103Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -19594,6 +19594,24 @@
           }
         },
         {
+          "id": "43163198",
+          "title": "Risk Factors for Incident Diabetes After SARS-CoV-2 Infection Across Variant Eras: Findings From the National Clinical Cohort Collaborative (N3C) COVID-19 Enclave.",
+          "journal": "Diabetes, obesity, and cardiometabolic CARE",
+          "year": 2026,
+          "doi": "10.2337/doc26-0057",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163198/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 14,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "39904520",
           "title": "Association of glycemic control with Long COVID in patients with type 2 diabetes: findings from the National COVID Cohort Collaborative (N3C).",
           "journal": "BMJ open diabetes research & care",
@@ -21140,12 +21158,12 @@
       "authorCounts": {
         "first": 20,
         "last": 7,
-        "total": 77,
-        "known": 77
+        "total": 78,
+        "known": 78
       },
       "signals": {
         "positive": {
-          "count": 77,
+          "count": 78,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -21181,7 +21199,7 @@
             },
             {
               "year": 2026,
-              "count": 12
+              "count": 13
             }
           ],
           "topJournals": [
@@ -21229,7 +21247,7 @@
           "topKeywords": [
             {
               "name": "covid",
-              "count": 51
+              "count": 52
             },
             {
               "name": "trial",
@@ -21241,6 +21259,10 @@
             },
             {
               "name": "diabetes",
+              "count": 15
+            },
+            {
+              "name": "clinical",
               "count": 14
             },
             {
@@ -21252,34 +21274,30 @@
               "count": 14
             },
             {
-              "name": "clinical",
-              "count": 13
-            },
-            {
               "name": "patients",
               "count": 13
             },
             {
               "name": "cohort",
-              "count": 10
+              "count": 11
             },
             {
               "name": "cov",
-              "count": 10
+              "count": 11
             },
             {
               "name": "sars",
-              "count": 10
+              "count": 11
             },
             {
-              "name": "severe",
+              "name": "infection",
               "count": 9
             }
           ],
           "topCoauthors": [
             {
               "name": "John B Buse",
-              "count": 20
+              "count": 21
             },
             {
               "name": "David R Boulware",
@@ -21291,18 +21309,18 @@
             },
             {
               "name": "Rachel Wong",
-              "count": 13
+              "count": 14
             },
             {
               "name": "Jared D Huling",
+              "count": 13
+            },
+            {
+              "name": "Steven G Johnson",
               "count": 12
             },
             {
               "name": "Aaron S Kelly",
-              "count": 11
-            },
-            {
-              "name": "Steven G Johnson",
               "count": 11
             },
             {
@@ -21314,15 +21332,15 @@
               "count": 10
             },
             {
+              "name": "Til St&#xfc;rmer",
+              "count": 10
+            },
+            {
               "name": "Amy C Gross",
               "count": 9
             },
             {
               "name": "Claudia K Fox",
-              "count": 9
-            },
-            {
-              "name": "Nichole R Klatt",
               "count": 9
             }
           ]
@@ -41056,7 +41074,8 @@
           "doi": "10.1093/biomtc/ujad002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38281771/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -72387,17 +72406,35 @@
             "isFirst": false,
             "isLast": false
           }
+        },
+        {
+          "id": "43161192",
+          "title": "Temporal Response of IVIM MRI Perfusion and Diffusion Parameters to Osteonecrosis: A Piglet Model Study.",
+          "journal": "Journal of magnetic resonance imaging : JMRI",
+          "year": 2026,
+          "doi": "10.1002/jmri.70654",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161192/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 7,
+            "isFirst": false,
+            "isLast": false
+          }
         }
       ],
       "authorCounts": {
         "first": 1,
         "last": 0,
-        "total": 4,
-        "known": 4
+        "total": 5,
+        "known": 5
       },
       "signals": {
         "positive": {
-          "count": 4,
+          "count": 5,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -72405,7 +72442,7 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -72420,6 +72457,10 @@
             {
               "name": "Journal for nurses in professional development",
               "count": 1
+            },
+            {
+              "name": "Journal of magnetic resonance imaging : JMRI",
+              "count": 1
             }
           ],
           "topKeywords": [
@@ -72428,15 +72469,27 @@
               "count": 3
             },
             {
+              "name": "model",
+              "count": 3
+            },
+            {
+              "name": "piglet",
+              "count": 3
+            },
+            {
               "name": "head",
               "count": 2
             },
             {
-              "name": "model",
+              "name": "mri",
               "count": 2
             },
             {
-              "name": "piglet",
+              "name": "osteonecrosis",
+              "count": 2
+            },
+            {
+              "name": "study",
               "count": 2
             },
             {
@@ -72458,36 +72511,28 @@
             {
               "name": "assessment",
               "count": 1
-            },
-            {
-              "name": "assessments",
-              "count": 1
-            },
-            {
-              "name": "between",
-              "count": 1
-            },
-            {
-              "name": "biochemical",
-              "count": 1
             }
           ],
           "topCoauthors": [
             {
               "name": "Casey P Johnson",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Erick O Buko",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Ferenc T&#xf3;th",
-              "count": 2
+              "count": 3
             },
             {
               "name": "Kayla L Chase",
               "count": 2
+            },
+            {
+              "name": "Aaron Rendahl",
+              "count": 1
             },
             {
               "name": "Alaina L Falck",
@@ -72502,6 +72547,10 @@
               "count": 1
             },
             {
+              "name": "Ashton A Amann",
+              "count": 1
+            },
+            {
               "name": "Diana Pendleton",
               "count": 1
             },
@@ -72511,14 +72560,6 @@
             },
             {
               "name": "Elizabeth W Bradley",
-              "count": 1
-            },
-            {
-              "name": "Harry K W Kim",
-              "count": 1
-            },
-            {
-              "name": "Heather Hyde Evans",
               "count": 1
             }
           ]
@@ -89018,6 +89059,24 @@
           }
         },
         {
+          "id": "43161192",
+          "title": "Temporal Response of IVIM MRI Perfusion and Diffusion Parameters to Osteonecrosis: A Piglet Model Study.",
+          "journal": "Journal of magnetic resonance imaging : JMRI",
+          "year": 2026,
+          "doi": "10.1002/jmri.70654",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161192/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 6,
+            "total": 7,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "40783804",
           "title": "Longitudinal In Vivo 3T MRI of Naturally Occurring Early Osteochondrosis Lesions in the Piglet Humeral Epiphyseal Cartilage and Growth Plate.",
           "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
@@ -89497,13 +89556,13 @@
       ],
       "authorCounts": {
         "first": 3,
-        "last": 7,
-        "total": 28,
-        "known": 28
+        "last": 8,
+        "total": 29,
+        "known": 29
       },
       "signals": {
         "positive": {
-          "count": 28,
+          "count": 29,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -89539,7 +89598,7 @@
             },
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
@@ -89587,15 +89646,15 @@
           "topKeywords": [
             {
               "name": "mri",
-              "count": 8
+              "count": 9
             },
             {
               "name": "model",
-              "count": 7
+              "count": 8
             },
             {
               "name": "piglet",
-              "count": 7
+              "count": 8
             },
             {
               "name": "using",
@@ -89637,15 +89696,15 @@
           "topCoauthors": [
             {
               "name": "Erick O Buko",
-              "count": 13
+              "count": 14
             },
             {
               "name": "Ferenc T&#xf3;th",
-              "count": 11
+              "count": 12
             },
             {
               "name": "Alexandra R Armstrong",
-              "count": 10
+              "count": 11
             },
             {
               "name": "Arin M Ellingson",
@@ -89668,19 +89727,19 @@
               "count": 4
             },
             {
+              "name": "Jennifer C Laine",
+              "count": 4
+            },
+            {
               "name": "Jutta Ellermann",
               "count": 4
             },
             {
+              "name": "Aaron Rendahl",
+              "count": 3
+            },
+            {
               "name": "Bradley J Nelson",
-              "count": 3
-            },
-            {
-              "name": "Jennifer C Laine",
-              "count": 3
-            },
-            {
-              "name": "Kai D Ludwig",
               "count": 3
             }
           ]
@@ -90546,7 +90605,8 @@
           "doi": "10.1097/j.pain.0000000000003470",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39514325/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -92427,6 +92487,24 @@
           }
         },
         {
+          "id": "43160538",
+          "title": "Parental Communication about Health-Promoting Behaviors in Adolescence and Intuitive Eating Over Time: Cross-Sectional and Longitudinal Associations.",
+          "journal": "Appetite",
+          "year": 2026,
+          "doi": "10.1016/j.appet.2026.108854",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160538/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 4,
+            "total": 6,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42987602",
           "title": "Weight stigma and healthcare avoidance: Associations with dieting, disordered eating and other weight-control behaviors.",
           "journal": "Eating behaviors",
@@ -93475,12 +93553,12 @@
       "authorCounts": {
         "first": 7,
         "last": 5,
-        "total": 56,
-        "known": 56
+        "total": 57,
+        "known": 57
       },
       "signals": {
         "positive": {
-          "count": 56,
+          "count": 57,
           "yearRange": {
             "min": 2020,
             "max": 2026
@@ -93512,13 +93590,13 @@
             },
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
             {
               "name": "Appetite",
-              "count": 11
+              "count": 12
             },
             {
               "name": "Eating behaviors",
@@ -93560,7 +93638,7 @@
           "topKeywords": [
             {
               "name": "eating",
-              "count": 20
+              "count": 21
             },
             {
               "name": "weight",
@@ -93599,18 +93677,18 @@
               "count": 10
             },
             {
-              "name": "racially",
+              "name": "behaviors",
               "count": 9
             },
             {
-              "name": "sample",
+              "name": "health",
               "count": 9
             }
           ],
           "topCoauthors": [
             {
               "name": "Dianne Neumark-Sztainer",
-              "count": 27
+              "count": 28
             },
             {
               "name": "Jerica M Berge",
@@ -93622,7 +93700,7 @@
             },
             {
               "name": "Nicole Larson",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Amanda C Trofholz",
@@ -93633,6 +93711,14 @@
               "count": 7
             },
             {
+              "name": "C Blair Burnette",
+              "count": 6
+            },
+            {
+              "name": "Melanie Wall",
+              "count": 6
+            },
+            {
               "name": "Allan Tate",
               "count": 5
             },
@@ -93641,19 +93727,11 @@
               "count": 5
             },
             {
-              "name": "C Blair Burnette",
-              "count": 5
-            },
-            {
               "name": "Junia N de Brito",
               "count": 5
             },
             {
               "name": "Marla E Eisenberg",
-              "count": 5
-            },
-            {
-              "name": "Melanie Wall",
               "count": 5
             }
           ]
@@ -103860,7 +103938,8 @@
             "Journal Article",
             "Clinical Trial, Phase I",
             "Clinical Trial, Phase II",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
@@ -105172,6 +105251,24 @@
           }
         },
         {
+          "id": "43161192",
+          "title": "Temporal Response of IVIM MRI Perfusion and Diffusion Parameters to Osteonecrosis: A Piglet Model Study.",
+          "journal": "Journal of magnetic resonance imaging : JMRI",
+          "year": 2026,
+          "doi": "10.1002/jmri.70654",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161192/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 7,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "40577622",
           "title": "Consistent self-organized emergence of hyaline cartilage in human induced pluripotent stem cell-derived multi-tissue organoids.",
           "journal": "Stem cells (Dayton, Ohio)",
@@ -105403,12 +105500,12 @@
       "authorCounts": {
         "first": 2,
         "last": 5,
-        "total": 15,
-        "known": 15
+        "total": 16,
+        "known": 16
       },
       "signals": {
         "positive": {
-          "count": 15,
+          "count": 16,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -105436,7 +105533,7 @@
             },
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
@@ -105457,6 +105554,10 @@
               "count": 1
             },
             {
+              "name": "Journal of magnetic resonance imaging : JMRI",
+              "count": 1
+            },
+            {
               "name": "Magnetic resonance in medicine",
               "count": 1
             },
@@ -105468,11 +105569,11 @@
           "topKeywords": [
             {
               "name": "model",
-              "count": 7
+              "count": 8
             },
             {
               "name": "piglet",
-              "count": 7
+              "count": 8
             },
             {
               "name": "calv",
@@ -105491,6 +105592,10 @@
               "count": 5
             },
             {
+              "name": "mri",
+              "count": 5
+            },
+            {
               "name": "perthes",
               "count": 5
             },
@@ -105500,10 +105605,6 @@
             },
             {
               "name": "head",
-              "count": 4
-            },
-            {
-              "name": "mri",
               "count": 4
             },
             {
@@ -105518,15 +105619,19 @@
           "topCoauthors": [
             {
               "name": "Alexandra R Armstrong",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Casey P Johnson",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Erick O Buko",
-              "count": 8
+              "count": 9
+            },
+            {
+              "name": "Jennifer C Laine",
+              "count": 4
             },
             {
               "name": "Jutta M Ellermann",
@@ -105541,8 +105646,12 @@
               "count": 3
             },
             {
-              "name": "Jennifer C Laine",
-              "count": 3
+              "name": "Aaron Rendahl",
+              "count": 2
+            },
+            {
+              "name": "Ashton A Amann",
+              "count": 2
             },
             {
               "name": "Eva Furrow",
@@ -105554,14 +105663,6 @@
             },
             {
               "name": "Harry K W Kim",
-              "count": 2
-            },
-            {
-              "name": "Jody P Lulich",
-              "count": 2
-            },
-            {
-              "name": "Marc Tompkins",
               "count": 2
             }
           ]
