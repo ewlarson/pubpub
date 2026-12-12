@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "updatedAt": "2026-12-11T02:24:18.103Z",
+  "updated": "2026-12-12",
+  "updatedAt": "2026-12-12T02:12:57.282Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -9532,6 +9532,25 @@
           }
         },
         {
+          "id": "43167293",
+          "title": "Long-term survival and cause-specific mortality after event-free survival at 24 months (EFS24) in mantle cell lymphoma: an international multicohort study.",
+          "journal": "Blood cancer journal",
+          "year": 2026,
+          "doi": "10.1038/s41408-026-01625-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167293/",
+          "publicationTypes": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 12,
+            "total": 37,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "41707107",
           "title": "Long-term survival with lisocabtagene maraleucel in second-line large B-cell lymphoma from TRANSFORM.",
           "journal": "Blood advances",
@@ -12792,12 +12811,12 @@
       "authorCounts": {
         "first": 17,
         "last": 25,
-        "total": 172,
-        "known": 172
+        "total": 173,
+        "known": 173
       },
       "signals": {
         "positive": {
-          "count": 172,
+          "count": 173,
           "yearRange": {
             "min": 2012,
             "max": 2026
@@ -12861,7 +12880,7 @@
             },
             {
               "year": 2026,
-              "count": 14
+              "count": 15
             }
           ],
           "topJournals": [
@@ -12903,29 +12922,29 @@
             },
             {
               "name": "Blood cancer journal",
-              "count": 3
+              "count": 4
             }
           ],
           "topKeywords": [
             {
               "name": "cell",
-              "count": 139
+              "count": 140
             },
             {
               "name": "lymphoma",
-              "count": 88
+              "count": 89
             },
             {
               "name": "transplantation",
               "count": 72
             },
             {
-              "name": "therapy",
+              "name": "after",
               "count": 41
             },
             {
-              "name": "after",
-              "count": 40
+              "name": "therapy",
+              "count": 41
             },
             {
               "name": "patients",
@@ -12979,10 +12998,14 @@
             },
             {
               "name": "Reem Karmali",
-              "count": 18
+              "count": 19
             },
             {
               "name": "Daniel Weisdorf",
+              "count": 17
+            },
+            {
+              "name": "Jonathon B Cohen",
               "count": 17
             },
             {
@@ -12990,8 +13013,8 @@
               "count": 17
             },
             {
-              "name": "Jonathon B Cohen",
-              "count": 16
+              "name": "Timothy S Fenske",
+              "count": 17
             },
             {
               "name": "Joseph P McGuirk",
@@ -12999,10 +13022,6 @@
             },
             {
               "name": "Michael R Bishop",
-              "count": 16
-            },
-            {
-              "name": "Narendranath Epperla",
               "count": 16
             }
           ]
@@ -84417,7 +84436,8 @@
           "publicationTypes": [
             "Journal Article",
             "Randomized Controlled Trial",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -98444,7 +98464,8 @@
           "doi": "10.1371/journal.pone.0349854",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42228705/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -112540,6 +112561,24 @@
       ],
       "publications": [
         {
+          "id": "43170806",
+          "title": "Correction to: Local control and leptomeningeal disease after resection and GammaTile brachytherapy for newly diagnosed brain metastases: results from a prospective registry.",
+          "journal": "Journal of neuro-oncology",
+          "year": 2026,
+          "doi": "10.1007/s11060-026-05904-w",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170806/",
+          "publicationTypes": [
+            "Published Erratum"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 24,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "43109797",
           "title": "Intracranial brachytherapy: From historical radium techniques to use of reactor-produced isotopes-A systematic review of evolution, applications, and clinical indications.",
           "journal": "Brachytherapy",
@@ -112598,12 +112637,12 @@
       "authorCounts": {
         "first": 0,
         "last": 0,
-        "total": 3,
-        "known": 3
+        "total": 4,
+        "known": 4
       },
       "signals": {
         "positive": {
-          "count": 3,
+          "count": 4,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -112611,7 +112650,7 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
@@ -112624,11 +112663,39 @@
               "count": 1
             },
             {
+              "name": "Journal of neuro-oncology",
+              "count": 1
+            },
+            {
               "name": "Neurology",
               "count": 1
             }
           ],
           "topKeywords": [
+            {
+              "name": "after",
+              "count": 2
+            },
+            {
+              "name": "brachytherapy",
+              "count": 2
+            },
+            {
+              "name": "brain",
+              "count": 2
+            },
+            {
+              "name": "diagnosed",
+              "count": 2
+            },
+            {
+              "name": "metastases",
+              "count": 2
+            },
+            {
+              "name": "newly",
+              "count": 2
+            },
             {
               "name": "radiation",
               "count": 2
@@ -112642,10 +112709,6 @@
               "count": 1
             },
             {
-              "name": "after",
-              "count": 1
-            },
-            {
               "name": "applications",
               "count": 1
             },
@@ -112654,33 +112717,49 @@
               "count": 1
             },
             {
-              "name": "brachytherapy",
-              "count": 1
-            },
-            {
-              "name": "brain",
-              "count": 1
-            },
-            {
               "name": "characteristics",
-              "count": 1
-            },
-            {
-              "name": "clinical",
-              "count": 1
-            },
-            {
-              "name": "club",
-              "count": 1
-            },
-            {
-              "name": "deferred",
               "count": 1
             }
           ],
           "topCoauthors": [
             {
               "name": "Clark C Chen",
+              "count": 3
+            },
+            {
+              "name": "Adam Robin",
+              "count": 2
+            },
+            {
+              "name": "Colette J Shen",
+              "count": 2
+            },
+            {
+              "name": "Huong Pham",
+              "count": 2
+            },
+            {
+              "name": "M Sean Peach",
+              "count": 2
+            },
+            {
+              "name": "Matthew J Shepard",
+              "count": 2
+            },
+            {
+              "name": "Michael A Garcia",
+              "count": 2
+            },
+            {
+              "name": "Robert Ryan",
+              "count": 2
+            },
+            {
+              "name": "Simon Hanft",
+              "count": 2
+            },
+            {
+              "name": "Vincent DiNapoli",
               "count": 2
             },
             {
@@ -112688,43 +112767,7 @@
               "count": 1
             },
             {
-              "name": "Adam Robin",
-              "count": 1
-            },
-            {
               "name": "Akash J Patel",
-              "count": 1
-            },
-            {
-              "name": "Akshitkumar M Mistry",
-              "count": 1
-            },
-            {
-              "name": "Alexandra Paul",
-              "count": 1
-            },
-            {
-              "name": "Angela M Richardson",
-              "count": 1
-            },
-            {
-              "name": "Anh Huan Vo",
-              "count": 1
-            },
-            {
-              "name": "Aristotelis Filippidis",
-              "count": 1
-            },
-            {
-              "name": "Brandon S Imber",
-              "count": 1
-            },
-            {
-              "name": "Clara Ferreira",
-              "count": 1
-            },
-            {
-              "name": "Colette J Shen",
               "count": 1
             }
           ]
