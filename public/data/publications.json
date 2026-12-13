@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "updatedAt": "2026-12-12T02:12:57.282Z",
+  "updated": "2026-12-13",
+  "updatedAt": "2026-12-13T00:57:08.937Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -77196,7 +77196,12 @@
           "publicationTypes": [
             "Journal Article"
           ],
-          "versionLinks": [],
+          "versionLinks": [
+            {
+              "type": "UpdateOf",
+              "id": "42779884"
+            }
+          ],
           "authorship": {
             "position": 14,
             "total": 21,
@@ -92508,7 +92513,7 @@
         },
         {
           "id": "43160538",
-          "title": "Parental Communication about Health-Promoting Behaviors in Adolescence and Intuitive Eating Over Time: Cross-Sectional and Longitudinal Associations.",
+          "title": "Parental communication about health-promoting behaviors in adolescence and intuitive eating over time: Cross-sectional and longitudinal associations.",
           "journal": "Appetite",
           "year": 2026,
           "doi": "10.1016/j.appet.2026.108854",
@@ -95314,6 +95319,24 @@
           }
         },
         {
+          "id": "43172871",
+          "title": "Insights into the December 2026 Issue of the JOE.",
+          "journal": "Journal of endodontics",
+          "year": 2026,
+          "doi": "10.1016/j.joen.2026.11.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172871/",
+          "publicationTypes": [
+            "Editorial"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 8,
+            "total": 12,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42331504",
           "title": "Insights into the July 2026 Issue of the JOE.",
           "journal": "Journal of endodontics",
@@ -96210,12 +96233,12 @@
       "authorCounts": {
         "first": 8,
         "last": 7,
-        "total": 60,
-        "known": 60
+        "total": 61,
+        "known": 61
       },
       "signals": {
         "positive": {
-          "count": 60,
+          "count": 61,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -96243,13 +96266,13 @@
             },
             {
               "year": 2026,
-              "count": 19
+              "count": 20
             }
           ],
           "topJournals": [
             {
               "name": "Journal of endodontics",
-              "count": 28
+              "count": 29
             },
             {
               "name": "International endodontic journal",
@@ -96286,20 +96309,20 @@
           ],
           "topKeywords": [
             {
+              "name": "insights",
+              "count": 17
+            },
+            {
+              "name": "issue",
+              "count": 17
+            },
+            {
               "name": "root",
               "count": 17
             },
             {
-              "name": "insights",
-              "count": 16
-            },
-            {
-              "name": "issue",
-              "count": 16
-            },
-            {
               "name": "joe",
-              "count": 14
+              "count": 15
             },
             {
               "name": "canal",
@@ -96307,7 +96330,7 @@
             },
             {
               "name": "2026",
-              "count": 11
+              "count": 12
             },
             {
               "name": "study",
@@ -96337,47 +96360,47 @@
           "topCoauthors": [
             {
               "name": "Amir Azarpazhooh",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Anil Kishen",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Anita Aminoshariae",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Ariadne M Letra",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Frank C Setzer",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Franklin R Tay",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Gerald N Glickman",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Jianing He",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Kenneth M Hargreaves",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Linda Levin",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Sahng G Kim",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Christopher Staley",
