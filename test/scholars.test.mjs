@@ -1,7 +1,9 @@
+import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   buildScholarQuery,
+  formatScholarProgramAssociation,
   isPublicationOnOrAfter,
   normalizeOrcid,
   parseScholarsCsv
@@ -85,4 +87,40 @@ test('excludes publications before the scholar funding start date', () => {
     }),
     true
   );
+});
+
+test('parses signature terms without treating contact identifiers as grant institutions', () => {
+  const csv = [
+    'First Name,Last Name,Program,Funding Start Date,ORCID,signature_terms,Additional Grant Organizations',
+    'Ada,Lovelace,TL1,2020-07-01,0000-0002-1825-0097, Example U |Example U|sha256:abc|a@example.org,Example University'
+  ].join('\n');
+  const { scholars: [person] } = parseScholarsCsv(csv);
+  assert.deepEqual(person.signatureTerms, ['Example U', 'sha256:abc', 'a@example.org']);
+  assert.deepEqual(person.grantOrganizations, ['Example U', 'Example University']);
+});
+
+test('trainee exports keep contact terms private and use roster funding dates', async () => {
+  const csv = await readFile(new URL('../data/CTSI T Scholars - TRDP TL1 T32.csv', import.meta.url), 'utf8');
+  const { scholars } = parseScholarsCsv(csv, { requireOrcid: false });
+  const roster = new Map(scholars.map(person => [person.id, person]));
+  for (const person of scholars) {
+    assert.ok(person.signatureTerms.length, person.name);
+    for (const term of person.signatureTerms) {
+      assert.ok(!term.includes('@'));
+      if (term.startsWith('sha256:')) assert.match(term, /^sha256:[a-f0-9]{64}$/);
+    }
+  }
+  for (const dataset of ['scholars', 'trainee-grants']) {
+    const { faculty } = JSON.parse(await readFile(new URL(`../public/data/${dataset}.json`, import.meta.url)));
+    for (const member of faculty) {
+      const person = roster.get(member.id);
+      assert.ok(person, member.name);
+      assert.deepEqual(member.programAssociations, [formatScholarProgramAssociation(person)]);
+      assert.ok(!('signatureTerms' in member || 'signature_terms' in member));
+      assert.ok(!JSON.stringify(member).includes('sha256:'));
+      for (const publication of member.publications || []) {
+        assert.ok(publication.year >= person.startDate.getFullYear(), publication.id);
+      }
+    }
+  }
 });

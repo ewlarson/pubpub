@@ -88,6 +88,12 @@ start date through the refresh date:
 NCBI_EMAIL="you@umn.edu" NCBI_TOOL="ctsi_pubpub" NCBI_API_KEY="..." npm run build:scholars
 ```
 
+The roster's `signature_terms` field holds pipe-separated organizations and
+email identifiers. For this public repository, store email terms as `sha256:`
+followed by the hex SHA-256 digest of the trimmed, lowercased address. Do not
+include contact details in the static exports. RePORTER accepts organization
+terms plus any aliases in Additional Grant Organizations.
+
 Rows without both a valid ORCID and funding start date are reported and
 skipped. No institution or affiliation term is used in scholar PubMed queries.
 
@@ -100,7 +106,7 @@ the current federal fiscal year. Only projects with a known start date from
 the funding start through today qualify, even after training ends.
 
 An exact investigator name must match at the University of Minnesota or one
-of the pipe-separated Additional Grant Organizations from the roster. Use
+of the organizations or aliases from the roster. Use
 RePORTER institution names in this column. A matched RePORTER profile ID can
 also link projects at other institutions. Matches may miss name changes or
 unlisted institutions and should be reviewed for namesakes. The JSON retains

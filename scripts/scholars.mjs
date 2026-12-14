@@ -153,6 +153,9 @@ export const parseScholarsCsv = (text, { requireOrcid = true } = {}) => {
 
     const program = normalizeProgram(record.program);
     const endDate = parseDate(record.funding_end_date);
+    const signatureTerms = [...new Set((record.signature_terms || '')
+      .split('|').map(term => term.trim()).filter(Boolean))];
+    const organizations = signatureTerms.filter(term => !term.includes('@') && !term.startsWith('sha256:'));
     scholars.push({
       id: orcid
         ? `t-scholar-${orcid.toLowerCase()}`
@@ -162,7 +165,11 @@ export const parseScholarsCsv = (text, { requireOrcid = true } = {}) => {
       lastName: record.last_name || '',
       orcid,
       program,
-      grantOrganizations: (record.additional_grant_organizations || '').split('|').filter(Boolean),
+      signatureTerms,
+      grantOrganizations: [
+        ...organizations,
+        ...(record.additional_grant_organizations || '').split('|').filter(Boolean)
+      ],
       projectTitle: record.project_title_research_topic || '',
       startDate,
       endDate
