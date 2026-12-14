@@ -2618,6 +2618,48 @@
       }
     },
     {
+      "id": "t-scholar-0000-0001-9708-2812",
+      "name": "Daniel Chang",
+      "foreName": "Daniel",
+      "lastName": "Chang",
+      "department": "",
+      "orcid": "0000-0001-9708-2812",
+      "areas": [
+        "Mechanisms of progression of myelodysplastic syndrome to fatal secondary acute myeloid leukemia"
+      ],
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "projectTitle": "Mechanisms of progression of myelodysplastic syndrome to fatal secondary acute myeloid leukemia",
+      "publications": [],
+      "authorCounts": null,
+      "signals": {
+        "positive": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        },
+        "negative": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        }
+      }
+    },
+    {
       "id": "t-scholar-0009-0005-0699-8507",
       "name": "Tiffany Chang",
       "foreName": "Tiffany",
@@ -2680,6 +2722,48 @@
         }
       ],
       "projectTitle": "Opioid Modulation of the Cerebellum: Exploring the Cerebellar Role in Morphine-Induced Signaling",
+      "publications": [],
+      "authorCounts": null,
+      "signals": {
+        "positive": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        },
+        "negative": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        }
+      }
+    },
+    {
+      "id": "t-scholar-0000-0001-8779-8614",
+      "name": "Aaron Clarke",
+      "foreName": "Aaron",
+      "lastName": "Clarke",
+      "department": "",
+      "orcid": "0000-0001-8779-8614",
+      "areas": [
+        "Targeting Biofilm in Chronic Wounds to Improve Patient Outcomes"
+      ],
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "projectTitle": "Targeting Biofilm in Chronic Wounds to Improve Patient Outcomes",
       "publications": [],
       "authorCounts": null,
       "signals": {
@@ -9633,6 +9717,48 @@
       }
     },
     {
+      "id": "t-scholar-0000-0002-0120-2611",
+      "name": "Ethan Leng",
+      "foreName": "Ethan",
+      "lastName": "Leng",
+      "department": "",
+      "orcid": "0000-0002-0120-2611",
+      "areas": [
+        "Development of Computer-Aided Diagnosis Systems for Detection of Prostate Cancer on Multiparametric MRI"
+      ],
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "projectTitle": "Development of Computer-Aided Diagnosis Systems for Detection of Prostate Cancer on Multiparametric MRI",
+      "publications": [],
+      "authorCounts": null,
+      "signals": {
+        "positive": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        },
+        "negative": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        }
+      }
+    },
+    {
       "id": "t-scholar-0000-0003-2067-059x",
       "name": "Kevin Lin",
       "foreName": "Kevin",
@@ -14692,6 +14818,236 @@
           "topJournals": [],
           "topKeywords": [],
           "topCoauthors": []
+        },
+        "negative": {
+          "count": 0,
+          "yearRange": null,
+          "yearCounts": [],
+          "topJournals": [],
+          "topKeywords": [],
+          "topCoauthors": []
+        }
+      }
+    },
+    {
+      "id": "t-scholar-0000-0003-2876-4179",
+      "name": "Josh Shirley",
+      "foreName": "Josh",
+      "lastName": "Shirley",
+      "department": "",
+      "orcid": "0000-0003-2876-4179",
+      "areas": [
+        "Detection of Bacterial Pathogens and ?-Lactamases in Cystic Fibrosis Patient Samples Using Chemical Probes and Flow Cytometry as a Novel Diagnostic Technique"
+      ],
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "projectTitle": "Detection of Bacterial Pathogens and ?-Lactamases in Cystic Fibrosis Patient Samples Using Chemical Probes and Flow Cytometry as a Novel Diagnostic Technique",
+      "publications": [
+        {
+          "publicationTypes": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "id": "37341623",
+          "title": "Failure of mecA/mecC PCR Testing to Accurately Predict Oxacillin Resistance in a Patient with Staphylococcus aureus Infective Endocarditis.",
+          "journal": "Antimicrobial agents and chemotherapy",
+          "year": 2023,
+          "doi": "10.1128/aac.00437-23",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37341623/",
+          "authorship": {
+            "position": 2,
+            "total": 6,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Case Reports",
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "id": "37987733",
+          "title": "The Brief Case: An unexpected cause of meningoencephalitis in an infant.",
+          "journal": "Journal of clinical microbiology",
+          "year": 2023,
+          "doi": "10.1128/jcm.01856-22",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37987733/",
+          "authorship": {
+            "position": 0,
+            "total": 6,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Comparative Study",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "id": "32964667",
+          "title": "Comparison of Bioorthogonal β-Lactone Activity-Based Probes for Selective Labeling of Penicillin-Binding Proteins.",
+          "journal": "Chembiochem : a European journal of chemical biology",
+          "year": 2020,
+          "doi": "10.1002/cbic.202000556",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32964667/",
+          "authorship": {
+            "position": 1,
+            "total": 4,
+            "isFirst": false,
+            "isLast": false
+          }
+        }
+      ],
+      "authorCounts": {
+        "first": 1,
+        "last": 0,
+        "total": 3,
+        "known": 3
+      },
+      "signals": {
+        "positive": {
+          "count": 3,
+          "yearRange": {
+            "min": 2020,
+            "max": 2023
+          },
+          "yearCounts": [
+            {
+              "year": 2020,
+              "count": 1
+            },
+            {
+              "year": 2023,
+              "count": 2
+            }
+          ],
+          "topJournals": [
+            {
+              "name": "Antimicrobial agents and chemotherapy",
+              "count": 1
+            },
+            {
+              "name": "Chembiochem : a European journal of chemical biology",
+              "count": 1
+            },
+            {
+              "name": "Journal of clinical microbiology",
+              "count": 1
+            }
+          ],
+          "topKeywords": [
+            {
+              "name": "accurately",
+              "count": 1
+            },
+            {
+              "name": "activity",
+              "count": 1
+            },
+            {
+              "name": "aureus",
+              "count": 1
+            },
+            {
+              "name": "based",
+              "count": 1
+            },
+            {
+              "name": "binding",
+              "count": 1
+            },
+            {
+              "name": "bioorthogonal",
+              "count": 1
+            },
+            {
+              "name": "brief",
+              "count": 1
+            },
+            {
+              "name": "case",
+              "count": 1
+            },
+            {
+              "name": "cause",
+              "count": 1
+            },
+            {
+              "name": "comparison",
+              "count": 1
+            },
+            {
+              "name": "endocarditis",
+              "count": 1
+            },
+            {
+              "name": "failure",
+              "count": 1
+            }
+          ],
+          "topCoauthors": [
+            {
+              "name": "Andrew P Marshall",
+              "count": 1
+            },
+            {
+              "name": "Audrey N Schuetz",
+              "count": 1
+            },
+            {
+              "name": "Bobbi S Pritt",
+              "count": 1
+            },
+            {
+              "name": "Elitza S Theel",
+              "count": 1
+            },
+            {
+              "name": "Erin E Carlson",
+              "count": 1
+            },
+            {
+              "name": "James T Gaensbauer",
+              "count": 1
+            },
+            {
+              "name": "Jenny A Patel",
+              "count": 1
+            },
+            {
+              "name": "Kirstin Kooda",
+              "count": 1
+            },
+            {
+              "name": "Kyle A Hess",
+              "count": 1
+            },
+            {
+              "name": "Nathaniel W Brown",
+              "count": 1
+            },
+            {
+              "name": "Omar Abu Saleh",
+              "count": 1
+            },
+            {
+              "name": "Ryan W Stevens",
+              "count": 1
+            }
+          ]
         },
         "negative": {
           "count": 0,
