@@ -2,14 +2,17 @@
 
 :root {
   color-scheme: light;
-  --ink: #192128;
-  --muted: #5a6872;
-  --accent: #1f5ca7;
-  --accent-strong: #163e6c;
-  --bg: #f6f7f9;
+  --ink: #271f21;
+  --muted: #615b59;
+  --accent: #6d001f;
+  --accent-strong: #510016;
+  --gold: #ffcc33;
+  --bg: #faf9f7;
   --card: #ffffff;
-  --line: #d6dbe2;
-  --shadow: 0 10px 20px rgba(10, 20, 35, 0.08);
+  --line: #dfdad6;
+  --shadow: 0 10px 20px rgba(49, 29, 22, 0.08);
+  --header-height: calc(92px + 2rem + 4px);
+  scroll-padding-top: calc(var(--header-height) + 0.75rem);
   --page-pad: clamp(1.5rem, 4vw, 4rem);
 }
 
@@ -39,25 +42,42 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 2.5rem;
-  padding: 4rem var(--page-pad) 3rem;
+  padding: 0 var(--page-pad) 3rem;
   position: relative;
 }
 
 .topbar {
   position: sticky;
-  top: 1.5rem;
+  top: 0;
   z-index: 30;
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-inline: calc(-1 * var(--page-pad));
+  padding: 1rem var(--page-pad);
+  background: white;
+  border-bottom: 4px solid var(--gold);
 }
 
-.page::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(31, 92, 167, 0.06), transparent 45%);
-  pointer-events: none;
-  z-index: -1;
+.ctsi-logo {
+  width: 190px;
+  height: auto;
+}
+
+@media (max-width: 980px) {
+  :root {
+    --header-height: 0px;
+  }
+
+  .topbar {
+    flex-direction: column;
+    position: static;
+  }
+
+  .ctsi-logo {
+    width: 165px;
+  }
 }
 
 .hero {
@@ -75,6 +95,7 @@ a:hover {
 }
 
 .hero h1 {
+  color: var(--accent);
   font-family: 'IBM Plex Serif', serif;
   font-size: clamp(2.3rem, 5vw, 3.5rem);
   line-height: 1.05;
@@ -152,8 +173,8 @@ a:hover {
   max-width: min(19rem, calc(100vw - 3rem));
   padding: 0.55rem 0.7rem;
   border-radius: 8px;
-  background: #14211f;
-  box-shadow: 0 12px 26px rgba(12, 35, 33, 0.24);
+  background: #351721;
+  box-shadow: 0 12px 26px rgba(49, 29, 22, 0.24);
   color: white;
   font-size: 0.78rem;
   font-weight: 500;
@@ -194,7 +215,8 @@ a:hover {
 
 @media (max-width: 760px) {
   .tabs .tab {
-    padding-inline: 0.65rem;
+    padding-inline: 0.55rem;
+    font-size: 0.8rem;
   }
 
   .tabs {
@@ -221,7 +243,7 @@ a:hover {
 
 .tab.is-active {
   background: var(--accent);
-  color: white;
+  color: var(--gold);
   transform: translateY(-1px);
 }
 
@@ -244,12 +266,12 @@ a:hover {
 
 .button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 20px 30px rgba(12, 35, 33, 0.18);
+  box-shadow: 0 20px 30px rgba(49, 29, 22, 0.18);
   color: white;
 }
 
 .tag {
-  background: #f4f7f6;
+  background: #fff9e7;
   border: 1px solid var(--line);
   padding: 0.45rem 0.8rem;
   border-radius: 999px;
@@ -326,7 +348,7 @@ a:hover {
   border: 1px dashed var(--line);
   border-radius: 16px;
   padding: 0.4rem;
-  background: radial-gradient(circle at top, rgba(31, 92, 167, 0.08), transparent 65%);
+  background: radial-gradient(circle at top, rgba(109, 0, 31, 0.08), transparent 65%);
 }
 
 .network-svg {
@@ -336,7 +358,7 @@ a:hover {
 }
 
 .network-link {
-  stroke: #b9c7d8;
+  stroke: #cdbabf;
   stroke-opacity: 0.65;
   transition: stroke 160ms ease, opacity 160ms ease;
 }
@@ -391,7 +413,7 @@ a:hover {
   border-radius: 50%;
   background: #ffffff;
   border: 2px solid var(--accent);
-  box-shadow: 0 0 0 1px rgba(31, 92, 167, 0.12) inset;
+  box-shadow: 0 0 0 1px rgba(109, 0, 31, 0.12) inset;
 }
 
 .network-line {
@@ -411,7 +433,7 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 0.6rem 0.8rem;
-  background: #f7f9fc;
+  background: #faf7f5;
 }
 
 .collaboration-metric-button {
@@ -426,7 +448,7 @@ a:hover {
 .collaboration-metric-button:hover,
 .collaboration-metric-button:focus-visible {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(31, 92, 167, 0.12);
+  box-shadow: 0 0 0 3px rgba(109, 0, 31, 0.12);
   outline: none;
   transform: translateY(-1px);
 }
@@ -534,7 +556,7 @@ a:hover {
 
 .collaboration-row-button:hover,
 .collaboration-row-button:focus-visible {
-  background: rgba(31, 92, 167, 0.08);
+  background: rgba(109, 0, 31, 0.08);
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
@@ -551,7 +573,7 @@ a:hover {
 .chart-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #f4f7fb 0%, #ffffff 60%);
+  background: linear-gradient(135deg, #fff8e6 0%, #ffffff 60%);
   border: 1px solid var(--line);
   border-radius: 18px;
   padding: 1.2rem;
@@ -565,7 +587,7 @@ a:hover {
   content: '';
   position: absolute;
   inset: -20% 40% 40% -10%;
-  background: radial-gradient(circle at top, rgba(31, 92, 167, 0.16), transparent 70%);
+  background: radial-gradient(circle at top, rgba(109, 0, 31, 0.16), transparent 70%);
   opacity: 0.6;
   pointer-events: none;
 }
@@ -739,12 +761,12 @@ a:hover {
 .chart-tooltip {
   position: absolute;
   transform: translate(-50%, -110%);
-  background: #0f172a;
+  background: #351721;
   color: white;
   padding: 0.4rem 0.55rem;
   border-radius: 10px;
   font-size: 0.75rem;
-  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.2);
+  box-shadow: 0 10px 18px rgba(49, 29, 22, 0.2);
   pointer-events: none;
   z-index: 3;
   min-width: 90px;
@@ -810,7 +832,7 @@ a:hover {
   padding: 1.6rem 1rem;
   border-radius: 12px;
   border: 1px dashed var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   color: var(--muted);
   text-align: center;
   font-size: 0.9rem;
@@ -856,7 +878,7 @@ a:hover {
 
 .chip {
   border: 1px solid var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   color: var(--accent-strong);
   border-radius: 999px;
   padding: 0.3rem 0.75rem;
@@ -870,7 +892,7 @@ a:hover {
 
 .chip.is-active {
   border-color: var(--accent);
-  background: rgba(31, 92, 167, 0.12);
+  background: rgba(109, 0, 31, 0.12);
   color: var(--accent);
 }
 
@@ -895,7 +917,7 @@ a:hover {
   padding: 0.65rem 0.9rem;
   border-radius: 12px;
   border: 1px solid var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   color: var(--ink);
   font-weight: 600;
   cursor: pointer;
@@ -934,7 +956,7 @@ a:hover {
 }
 
 .table thead th {
-  background: #f0f3f7;
+  background: #f4efeb;
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -942,7 +964,7 @@ a:hover {
 }
 
 .table tbody tr:nth-child(even) {
-  background: #fafbfd;
+  background: #fcfbfa;
 }
 
 .num {
@@ -969,7 +991,7 @@ a:hover {
 
 .program-pill {
   border: 1px solid var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   color: var(--accent-strong);
   border-radius: 999px;
   padding: 0.2rem 0.6rem;
@@ -985,7 +1007,7 @@ a:hover {
 
 .program-pill.is-active {
   border-color: var(--accent);
-  background: rgba(31, 92, 167, 0.12);
+  background: rgba(109, 0, 31, 0.12);
   color: var(--accent);
 }
 
@@ -998,7 +1020,7 @@ a:hover {
 
 .spark-bar {
   width: 6px;
-  background: rgba(31, 92, 167, 0.2);
+  background: rgba(109, 0, 31, 0.2);
   border-radius: 3px;
   transition: background 150ms ease;
 }
@@ -1029,7 +1051,7 @@ a:hover {
 
 .copy-link {
   border: 1px solid var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   color: var(--accent-strong);
   border-radius: 999px;
   padding: 0.2rem 0.4rem;
@@ -1116,7 +1138,7 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 0.9rem;
-  background: #f9fbff;
+  background: #fffbef;
 }
 
 .pub-title {
@@ -1148,7 +1170,7 @@ a:hover {
 
 .sticky-author {
   position: fixed;
-  top: 0.75rem;
+  top: calc(var(--header-height) + 0.75rem);
   left: var(--page-pad);
   right: var(--page-pad);
   z-index: 20;
@@ -1173,7 +1195,7 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 10px 18px rgba(16, 28, 44, 0.1);
+  box-shadow: 0 10px 18px rgba(49, 29, 22, 0.1);
   backdrop-filter: blur(6px);
 }
 
@@ -1200,7 +1222,7 @@ a:hover {
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
   border: 1px solid var(--line);
-  background: #f7f9fc;
+  background: #faf7f5;
   white-space: nowrap;
 }
 
@@ -1234,7 +1256,7 @@ a:hover {
   gap: 1rem;
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--line);
-  background: rgba(31, 92, 167, 0.06);
+  background: rgba(109, 0, 31, 0.06);
 }
 
 .grant-group-title {
@@ -1279,7 +1301,7 @@ a:hover {
 }
 
 .grant-grid:not(.grant-header):nth-of-type(even) {
-  background: #f7f9fc;
+  background: #faf7f5;
 }
 
 .grant-cell {
@@ -1346,7 +1368,7 @@ a:hover {
 }
 
 .pub-grid:not(.pub-header):nth-of-type(even) {
-  background: #f7f9fc;
+  background: #faf7f5;
 }
 
 .pub-cell {
@@ -1400,7 +1422,7 @@ a:hover {
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--accent-strong);
-  background: #f7f9fc;
+  background: #faf7f5;
 }
 
 .doi-link:hover {
@@ -1438,11 +1460,6 @@ a:hover {
 @media (max-width: 720px) {
   .hero-meta {
     flex-direction: column;
-  }
-
-  .topbar {
-    justify-content: center;
-    top: 0.75rem;
   }
 
   .insights-head {

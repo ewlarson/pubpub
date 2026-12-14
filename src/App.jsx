@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { CHART_COLORS } from './chart-colors.js';
 import { buildCollaborationGraph, getPublicationKey } from './collaboration.js';
 import { summarizeGrantAwards } from './grant-export.js';
 import {
@@ -530,15 +531,6 @@ const buildNetworkLayout = (
   });
 };
 
-const CHART_COLORS = [
-  '#1f5ca7',
-  '#2f8bc1',
-  '#2aa58b',
-  '#f0b429',
-  '#ee6c4d',
-  '#7c8f3b'
-];
-
 const polarToCartesian = (centerX, centerY, radius, angleInDegrees) => {
   const angleInRadians = ((angleInDegrees - 90) * Math.PI) / 180.0;
   return {
@@ -659,7 +651,7 @@ const LineChart = ({
   data,
   width = 520,
   height = 220,
-  accent = '#1f5ca7',
+  accent = CHART_COLORS[0],
   ariaLabel,
   valueFormatter = formatCompactNumber,
   onSelect,
@@ -753,7 +745,7 @@ const LineChart = ({
           </linearGradient>
         </defs>
         <rect width="100%" height="100%" rx="16" fill="#ffffff" />
-        <g stroke="#e6ebf1" strokeWidth="1">
+        <g stroke="#ece7e3" strokeWidth="1">
           {gridYValues.map((value) => {
             const y = baseline - value * plotHeight;
             return (
@@ -812,7 +804,7 @@ const LineChart = ({
           y={height - 12}
           fontFamily="IBM Plex Sans, system-ui, sans-serif"
           fontSize="11"
-          fill="#5a6872"
+          fill="#615b59"
         >
           {points[0].label}
         </text>
@@ -822,7 +814,7 @@ const LineChart = ({
           textAnchor="end"
           fontFamily="IBM Plex Sans, system-ui, sans-serif"
           fontSize="11"
-          fill="#5a6872"
+          fill="#615b59"
         >
           {points[points.length - 1].label}
         </text>
@@ -832,7 +824,7 @@ const LineChart = ({
           textAnchor="end"
           fontFamily="IBM Plex Sans, system-ui, sans-serif"
           fontSize="12"
-          fill="#1f5ca7"
+          fill={CHART_COLORS[0]}
         >
           {valueFormatter(maxValue)}
         </text>
@@ -852,7 +844,7 @@ const BarChart = ({
   data,
   width = 520,
   height = 220,
-  accent = '#1f5ca7',
+  accent = CHART_COLORS[0],
   ariaLabel,
   valueFormatter = formatCompactNumber,
   labelFormatter = truncateLabel,
@@ -937,7 +929,7 @@ const BarChart = ({
           y1={padding.top + plotHeight}
           x2={width - padding.right}
           y2={padding.top + plotHeight}
-          stroke="#dce2ea"
+          stroke="#e3deda"
           strokeWidth="1"
         />
         {data.map((entry, index) => {
@@ -984,7 +976,7 @@ const BarChart = ({
                 textAnchor="middle"
                 fontFamily="IBM Plex Sans, system-ui, sans-serif"
                 fontSize="11"
-                fill="#1f5ca7"
+                fill={CHART_COLORS[0]}
                 className={`chart-bar-label ${isDimmed ? 'is-dimmed' : ''}`}
               >
                 {valueFormatter(entry.value)}
@@ -995,7 +987,7 @@ const BarChart = ({
                 textAnchor="middle"
                 fontFamily="IBM Plex Sans, system-ui, sans-serif"
                 fontSize="11"
-                fill="#5a6872"
+                fill="#615b59"
                 className={`chart-bar-label ${isDimmed ? 'is-dimmed' : ''}`}
               >
                 {labelFormatter(entry.label)}
@@ -1140,7 +1132,7 @@ const DonutChart = ({
           textAnchor="middle"
           fontFamily="IBM Plex Sans, system-ui, sans-serif"
           fontSize="12"
-          fill="#5a6872"
+          fill="#615b59"
         >
           {centerLabel}
         </text>
@@ -1151,7 +1143,7 @@ const DonutChart = ({
           fontFamily="IBM Plex Sans, system-ui, sans-serif"
           fontSize="18"
           fontWeight="600"
-          fill="#1f5ca7"
+          fill={CHART_COLORS[0]}
         >
           {centerValue}
         </text>
@@ -1363,7 +1355,7 @@ const NetworkGraph = ({
             textAnchor="middle"
             fontFamily="IBM Plex Sans, system-ui, sans-serif"
             fontSize="12"
-            fill="#1f5ca7"
+            fill={CHART_COLORS[0]}
           >
             {selectedNode.name}
           </text>
@@ -2761,8 +2753,6 @@ export default function App() {
       return;
     }
 
-    const STICKY_OFFSET = 12;
-
     const listPrefix = isGrants ? 'grant-list' : 'pub-list';
 
     const handlePosition = () => {
@@ -2773,8 +2763,9 @@ export default function App() {
       }
       const rect = listEl.getBoundingClientRect();
       const stickyHeight = stickyRef.current?.offsetHeight || 0;
-      const withinTop = rect.top <= STICKY_OFFSET;
-      const withinBottom = rect.bottom >= STICKY_OFFSET + stickyHeight + 8;
+      const offset = stickyRef.current?.offsetTop || 0;
+      const withinTop = rect.top <= offset;
+      const withinBottom = rect.bottom >= offset + stickyHeight + 8;
       setStickyActive(withinTop && withinBottom);
     };
 
@@ -3099,6 +3090,13 @@ export default function App() {
   return (
     <main className="page">
       <div className="topbar">
+        <img
+          className="ctsi-logo"
+          src={`${import.meta.env.BASE_URL}ctsi-logo.png`}
+          width="903"
+          height="437"
+          alt="University of Minnesota Clinical and Translational Science Institute"
+        />
         <div className="tabs" role="tablist" aria-label="Dashboard sections">
           {Object.entries(tabs).map(([key, label]) => (
             <button
