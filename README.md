@@ -80,9 +80,8 @@ PUB_USE_INITIALS=true
 ### Building T scholar publications
 
 The T scholar dashboard is generated from
-`data/CTSI T Scholars - TRDP TL1 T32.csv`. The build uses each valid ORCID as
-the sole author identity and includes publications from the scholar's funding
-start date through the refresh date:
+`data/CTSI T Scholars - TRDP TL1 T32.csv`. The build searches PubMed from each
+scholar's funding start date through the refresh date.
 
 ```bash
 NCBI_EMAIL="you@umn.edu" NCBI_TOOL="ctsi_pubpub" NCBI_API_KEY="..." npm run build:scholars
@@ -94,8 +93,18 @@ followed by the hex SHA-256 digest of the trimmed, lowercased address. Do not
 include contact details in the static exports. RePORTER accepts organization
 terms plus any aliases in Additional Grant Organizations.
 
-Rows without both a valid ORCID and funding start date are reported and
-skipped. No institution or affiliation term is used in scholar PubMed queries.
+An exact ORCID match takes priority regardless of affiliation. When no author
+matches by ORCID, the build checks the full first name and surname against
+each author's own PubMed affiliation records. Middle names and initials after
+a full first name are allowed. At least one listed institution or email must
+match that same author. A different valid ORCID on the author disqualifies
+the fallback when the roster has an ORCID. Full names alone, initials alone
+and coauthor affiliations cannot qualify a paper.
+
+This fallback also covers trainees without a valid ORCID. Rows need a full
+name, a funding start date, and either an ORCID or signature terms. Terms are
+checked locally. The build stops on truncated PubMed searches to avoid
+publishing an incomplete set of matches.
 
 ### Trainee Grants
 
@@ -131,7 +140,7 @@ npm run build:data:all
 This runs:
 1. `npm run ingest:faculty` (upsert canonical faculty identities/programs)
 2. `npm run build:data` (PubMed harvest into relational tables)
-3. `npm run build:scholars` (ORCID-only PubMed harvest for TRDP, TL1, and T32 scholars)
+3. `npm run build:scholars` (ORCID and full-name PubMed harvest for TRDP, TL1, and T32 scholars)
 4. `npm run build:grants` (NIH RePORTER harvest into relational tables)
 5. `npm run build:trainee-grants` (write the separate trainee grant JSON)
 6. `npm run export:data` (emit the faculty publication and grant JSON files)

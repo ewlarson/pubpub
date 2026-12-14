@@ -4,7 +4,7 @@ import { parseScholarsCsv } from './scholars.mjs';
 import { buildTraineeRecord, traineeFiscalYears } from './trainee-grants.mjs';
 
 const csv = await readFile('data/CTSI T Scholars - TRDP TL1 T32.csv', 'utf8');
-const { scholars, skipped } = parseScholarsCsv(csv, { requireOrcid: false });
+const { scholars, skipped } = parseScholarsCsv(csv, { forGrants: true });
 for (const entry of skipped) console.warn('Skipping trainee', entry);
 const today = new Date();
 const faculty = [];

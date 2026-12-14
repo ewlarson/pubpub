@@ -17,7 +17,7 @@ test('normalizes ORCID values without accepting names or affiliations', () => {
   assert.equal(normalizeOrcid('0000-0002-1825-0098'), '');
 });
 
-test('parses only scholars with an ORCID and funding start date', () => {
+test('requires an ORCID when no signature terms are available', () => {
   const source = [
     'First Name,Last Name,Program,Project Title / Research Topic,Funding Start Date,Funding End Date,ORCID',
     'Ada,Lovelace,TL1 Program,Computing,2022-08-01,2023-07-31,0000-0002-1825-0097',
@@ -35,7 +35,7 @@ test('parses only scholars with an ORCID and funding start date', () => {
     ]
   );
   assert.equal(skipped.length, 1);
-  assert.equal(skipped[0].reason, 'missing or invalid ORCID');
+  assert.equal(skipped[0].reason, 'missing ORCID and signature terms');
 });
 
 test('builds an ORCID-only PubMed query bounded by funding start and refresh date', () => {
@@ -101,7 +101,7 @@ test('parses signature terms without treating contact identifiers as grant insti
 
 test('trainee exports keep contact terms private and use roster funding dates', async () => {
   const csv = await readFile(new URL('../data/CTSI T Scholars - TRDP TL1 T32.csv', import.meta.url), 'utf8');
-  const { scholars } = parseScholarsCsv(csv, { requireOrcid: false });
+  const { scholars } = parseScholarsCsv(csv, { forGrants: true });
   const roster = new Map(scholars.map(person => [person.id, person]));
   for (const person of scholars) {
     assert.ok(person.signatureTerms.length, person.name);

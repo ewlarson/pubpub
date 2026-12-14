@@ -1,3 +1,4 @@
+import { findScholarAuthor, getText, toArray } from './scholar-author.mjs';
 import { buildSignals, buildAuthorCounts } from './scholar-publications.mjs';
 import { getVersionMetadata, preferPublishedVersions } from './publication-versions.mjs';
 import dotenv from 'dotenv';
@@ -15,7 +16,6 @@ import {
   buildScholarQuery,
   formatScholarProgramAssociation,
   isPublicationOnOrAfter,
-  normalizeOrcid,
   parseScholarsCsv
 } from './scholars.mjs';
 
@@ -48,23 +48,6 @@ const chunk = (values, size) => {
   return chunks;
 };
 
-const toArray = (value) => {
-  if (!value) {
-    return [];
-  }
-  return Array.isArray(value) ? value : [value];
-};
-
-const getText = (value) => {
-  if (value === null || value === undefined) {
-    return '';
-  }
-  if (typeof value === 'string' || typeof value === 'number') {
-    return String(value);
-  }
-  return String(value['#text'] || '');
-};
-
 const parseMonth = (value) => {
   const token = getText(value).trim().toLowerCase();
   const numeric = Number(token);
@@ -90,7 +73,7 @@ const parseMonth = (value) => {
 
 const buildDateFromParts = (yearValue, monthValue, dayValue) => {
   const year = Number(getText(yearValue));
-  if (!Number.isInteger(year)) {
+  if (!Number.isInteger(year) || year < 1000) {
     return null;
   }
   const month = parseMonth(monthValue);
@@ -121,18 +104,6 @@ const parseArticleDate = (article) => {
   );
 };
 
-const getAuthorOrcid = (author) => {
-  for (const identifier of toArray(author?.Identifier)) {
-    const source =
-      typeof identifier === 'object' ? String(identifier['@_Source'] || '') : '';
-    const normalized = normalizeOrcid(getText(identifier));
-    if (normalized && (!source || /orcid/i.test(source))) {
-      return normalized;
-    }
-  }
-  return '';
-};
-
 const formatAuthorName = (author) =>
   [getText(author?.ForeName), getText(author?.LastName)].filter(Boolean).join(' ').trim();
 
@@ -159,9 +130,7 @@ const readArticleMetadata = async (pmids, scholar) => {
       }
 
       const authors = toArray(citation?.Article?.AuthorList?.Author);
-      const scholarIndex = authors.findIndex(
-        (author) => getAuthorOrcid(author) === scholar.orcid
-      );
+      const scholarIndex = findScholarAuthor(authors, scholar);
       if (scholarIndex >= 0) {
         authorshipByPmid.set(pmid, {
           position: scholarIndex,
@@ -216,26 +185,21 @@ const main = async () => {
 
   const results = [];
   for (const scholar of scholars) {
-    const term = buildScholarQuery({
-      orcid: scholar.orcid,
-      startDate: scholar.startDate,
-      endDate: TODAY
-    });
-    console.log(
-      `Searching PubMed by ORCID for ${scholar.name} (${scholar.startDate
-        .toISOString()
-        .slice(0, 10)} onward)...`
-    );
-
-    const pmids = await fetchPmids(term, EMAIL, TOOL, API_KEY);
+    const term = buildScholarQuery({ ...scholar, endDate: TODAY });
+    console.log(`Searching PubMed for ${scholar.name}...`);
+    const ids = await fetchPmids(term, EMAIL, TOOL, API_KEY, { requireComplete: true });
+    const pmids = [...new Set(ids)];
     const { pubDates, authorshipByPmid, coauthorsByPmid, versionsByPmid } =
       await readArticleMetadata(pmids, scholar);
     const summaries = [];
-    for (const batch of chunk(pmids, 200)) {
+    const matched = pmids.filter(id => authorshipByPmid.has(id));
+    for (const batch of chunk(matched, 200)) {
       summaries.push(...(await fetchSummaries(batch, EMAIL, TOOL, API_KEY)));
     }
 
+    console.log(`${scholar.name}: ${matched.length} matched out of ${pmids.length} candidates`);
     const candidates = summaries
+      .filter(summary => authorshipByPmid.has(String(summary.uid)))
       .map((summary) => {
         const publicationDate =
           pubDates.get(String(summary.uid)) || parseSummaryDate(summary.pubdate);
@@ -292,7 +256,7 @@ const main = async () => {
   const output = {
     updated: updatedAt.slice(0, 10),
     updatedAt,
-    source: 'PubMed E-utilities (ORCID)',
+    source: 'PubMed E-utilities (ORCID or full name and signature)',
     faculty: results
   };
   await writeFile(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');

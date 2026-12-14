@@ -8,7 +8,7 @@ const csv = [
   'First Name,Last Name,Program,Funding Start Date,Funding End Date,ORCID,Additional Grant Organizations',
   'Test,Scholar,TL1,2020-07-01,2021-06-30,,Other University'
 ].join('\n');
-const [person] = parseScholarsCsv(csv, { requireOrcid: false }).scholars;
+const [person] = parseScholarsCsv(csv, { forGrants: true }).scholars;
 const today = new Date(2024, 9, 1);
 
 test('trainee grant searches include missing ORCIDs and the October fiscal year rollover', () => {
@@ -38,7 +38,7 @@ test('requires a matching PI and institution or anchored profile, with inclusive
 
 test('trainee JSON matches the roster and preserves the funding cutoff', async () => {
   const roster = await readFile(new URL('../data/CTSI T Scholars - TRDP TL1 T32.csv', import.meta.url), 'utf8');
-  const { scholars } = parseScholarsCsv(roster, { requireOrcid: false });
+  const { scholars } = parseScholarsCsv(roster, { forGrants: true });
   const { faculty } = JSON.parse(await readFile(new URL('../public/data/trainee-grants.json', import.meta.url)));
   assert.deepEqual(faculty.map(p => p.id), scholars.map(p => p.id));
   assert.equal(new Set(faculty.map(p => p.id)).size, faculty.length);
