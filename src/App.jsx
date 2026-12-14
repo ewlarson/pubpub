@@ -1380,10 +1380,10 @@ const NetworkGraph = ({
 };
 
 const tabs = {
-  publications: 'Publications',
-  scholars: 'T Scholars',
+  publications: 'Faculty Pubs',
+  scholars: 'Trainee Pubs',
   collaboration: 'Collaboration',
-  grants: 'Grants',
+  grants: 'Faculty Grants',
   'trainee-grants': 'Trainee Grants'
 };
 
