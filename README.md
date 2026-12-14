@@ -21,8 +21,16 @@ Run the same code-quality checks used by CI:
 npm run check
 ```
 
-The combined check runs ESLint, the test suite, and a production build. You can
-also run `npm run lint`, `npm test`, or `npm run build` separately.
+Use Node.js 24 as in CI, or Node.js 22.15+ for the test loader. The combined
+check runs ESLint, the test suite with coverage, and a production build.
+
+- `npm test` runs the tests without instrumentation.
+- `npm run coverage` runs the tests and requires 80% overall line coverage.
+  Open `coverage/index.html` to inspect uncovered lines and branches.
+  Istanbul counts all JS, JSX and MJS files in `src/` and `scripts/`, including
+  unimported modules and data builds invoked in child processes.
+- The React tests use jsdom and local fixtures. PNG tests check drawing calls
+  and dimensions with a mocked canvas. They do not compare rendered pixels.
 
 Preview the production build locally:
 

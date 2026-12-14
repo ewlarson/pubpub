@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
 import { parseScholarsCsv } from '../scripts/scholars.mjs';
 import { buildTraineeRecord, traineeFiscalYears } from '../scripts/trainee-grants.mjs';
 
@@ -45,4 +50,43 @@ test('trainee JSON matches the roster and preserves the funding cutoff', async (
   for (const member of faculty) {
     assert.ok(member.grants.every(g => g.startDate >= member.programAssociations[0].startDate));
   }
+});
+
+test('trainee build follows RePORTER pagination, filters by start date and skips future searches', async t => {
+  const cwd = await mkdtemp(path.join(tmpdir(), 'trainee-grants-'));
+  t.after(() => rm(cwd, { recursive: true, force: true }));
+  await mkdir(path.join(cwd, 'data'));
+  await mkdir(path.join(cwd, 'public/data'), { recursive: true });
+  await writeFile(path.join(cwd, 'data/CTSI T Scholars - TRDP TL1 T32.csv'), [
+    csv,
+    'Future,Scholar,T32,2099-07-01,,,',
+    'Missing,Date,T32,,,,'
+  ].join('\n'));
+
+  const mock = path.join(cwd, 'reporter.mjs');
+  await writeFile(mock, `
+    import { appendFileSync } from 'node:fs';
+    globalThis.fetch = async (_, { body }) => {
+      const { criteria, offset } = JSON.parse(body);
+      appendFileSync('requests.jsonl', JSON.stringify([criteria.pi_names[0].first_name,
+        criteria.fiscal_years[0], offset]) + '\\n');
+      return Response.json({ meta: { total: 2 }, results: [{
+        project_num: offset ? 'eligible' : 'early',
+        project_start_date: offset ? '2020-07-01' : '2020-06-30',
+        principal_investigators: [{ first_name: 'Test', last_name: 'Scholar', is_contact_pi: true }],
+        organization: { org_name: 'Other University' }
+      }] });
+    };
+  `);
+  const build = fileURLToPath(new URL('../scripts/build-trainee-grants.mjs', import.meta.url));
+  const { stderr } = await promisify(execFile)(process.execPath, ['--import', mock, build], {
+    cwd, env: { ...process.env, REPORTER_PAGE_LIMIT: '1', REPORTER_DELAY_MS: '0' }
+  });
+  assert.match(stderr, /missing or invalid funding start date/);
+  const requests = await readFile(path.join(cwd, 'requests.jsonl'), 'utf8');
+  assert.deepEqual(requests.trim().split('\n').map(JSON.parse), [['Test', 2020, 0], ['Test', 2020, 1]]);
+  const { faculty } = JSON.parse(await readFile(path.join(cwd, 'public/data/trainee-grants.json')));
+  assert.deepEqual(faculty.map(member => member.name), ['Test Scholar', 'Future Scholar']);
+  assert.deepEqual(faculty[0].grants.map(g => [g.id, g.role]), [['eligible', 'Contact PI']]);
+  assert.deepEqual(faculty[1].grants, []);
 });
