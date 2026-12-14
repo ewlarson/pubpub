@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "updatedAt": "2026-12-13T00:57:08.937Z",
+  "updated": "2026-12-14",
+  "updatedAt": "2026-12-14T00:35:42.306Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -73496,7 +73496,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/39110100/",
           "publicationTypes": [
             "Introductory Journal Article",
-            "Editorial"
+            "Editorial",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -106244,6 +106245,24 @@
           }
         },
         {
+          "id": "43179213",
+          "title": "Risk factors and cumulative incidence patterns for subsequent thyroid cancer after childhood cancer: a childhood cancer survivor study report.",
+          "journal": "Journal of the National Cancer Institute",
+          "year": 2026,
+          "doi": "10.1093/jnci/djag493",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179213/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 15,
+            "total": 18,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42046854",
           "title": "The influence of elevated body mass index on protein expression in pediatric b-cell acute lymphoblastic leukemia.",
           "journal": "Pediatric hematology and oncology",
@@ -107900,12 +107919,12 @@
       "authorCounts": {
         "first": 18,
         "last": 20,
-        "total": 93,
-        "known": 93
+        "total": 94,
+        "known": 94
       },
       "signals": {
         "positive": {
-          "count": 93,
+          "count": 94,
           "yearRange": {
             "min": 2015,
             "max": 2026
@@ -107957,7 +107976,7 @@
             },
             {
               "year": 2026,
-              "count": 12
+              "count": 13
             }
           ],
           "topJournals": [
@@ -107967,7 +107986,7 @@
             },
             {
               "name": "Journal of the National Cancer Institute",
-              "count": 8
+              "count": 9
             },
             {
               "name": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
@@ -108005,11 +108024,11 @@
           "topKeywords": [
             {
               "name": "cancer",
-              "count": 95
+              "count": 98
             },
             {
               "name": "childhood",
-              "count": 75
+              "count": 77
             },
             {
               "name": "survivors",
@@ -108017,23 +108036,23 @@
             },
             {
               "name": "risk",
-              "count": 34
+              "count": 35
             },
             {
               "name": "study",
-              "count": 33
+              "count": 34
             },
             {
               "name": "subsequent",
-              "count": 30
+              "count": 31
             },
             {
               "name": "report",
-              "count": 27
+              "count": 28
             },
             {
               "name": "survivor",
-              "count": 27
+              "count": 28
             },
             {
               "name": "among",
@@ -108048,14 +108067,14 @@
               "count": 16
             },
             {
-              "name": "breast",
+              "name": "after",
               "count": 14
             }
           ],
           "topCoauthors": [
             {
               "name": "Gregory T Armstrong",
-              "count": 47
+              "count": 48
             },
             {
               "name": "Joseph P Neglia",
@@ -108063,22 +108082,22 @@
             },
             {
               "name": "Rebecca M Howell",
-              "count": 32
+              "count": 33
             },
             {
               "name": "Yutaka Yasui",
-              "count": 28
+              "count": 29
             },
             {
               "name": "Leslie L Robison",
               "count": 27
             },
             {
-              "name": "Kevin C Oeffinger",
-              "count": 23
+              "name": "Michael A Arnold",
+              "count": 24
             },
             {
-              "name": "Michael A Arnold",
+              "name": "Kevin C Oeffinger",
               "count": 23
             },
             {
@@ -108086,11 +108105,11 @@
               "count": 19
             },
             {
-              "name": "Kirsten K Ness",
-              "count": 17
+              "name": "Wendy M Leisenring",
+              "count": 18
             },
             {
-              "name": "Wendy M Leisenring",
+              "name": "Kirsten K Ness",
               "count": 17
             },
             {
@@ -108099,7 +108118,7 @@
             },
             {
               "name": "Susan A Smith",
-              "count": 15
+              "count": 16
             }
           ]
         },

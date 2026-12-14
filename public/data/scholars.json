@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "updatedAt": "2026-12-13T00:53:30.685Z",
+  "updated": "2026-12-14",
+  "updatedAt": "2026-12-14T00:31:51.763Z",
   "source": "PubMed E-utilities (ORCID)",
   "faculty": [
     {
@@ -16031,7 +16031,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [
             {
