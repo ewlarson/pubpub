@@ -52,6 +52,7 @@ This project is hosted on GitHub Pages, so runtime data must remain static JSON 
 - `public/data/publications.json`
 - `public/data/scholars.json`
 - `public/data/grants.json`
+- `public/data/trainee-grants.json`
 
 Canonical data now lives in SQLite (`data/pubpub.sqlite`) and build scripts export those
 tables back to static JSON for the frontend.
@@ -90,6 +91,21 @@ NCBI_EMAIL="you@umn.edu" NCBI_TOOL="ctsi_pubpub" NCBI_API_KEY="..." npm run buil
 Rows without both a valid ORCID and funding start date are reported and
 skipped. No institution or affiliation term is used in scholar PubMed queries.
 
+### Trainee Grants
+
+Run `npm run build:trainee-grants` to rebuild `?tab=trainee-grants` from the T
+scholar CSV. RePORTER uses first and last names, so a missing ORCID does
+not prevent a grant search. The search covers the funding start year through
+the current federal fiscal year. Only projects with a known start date from
+the funding start through today qualify, even after training ends.
+
+An exact investigator name must match at the University of Minnesota or one
+of the pipe-separated Additional Grant Organizations from the roster. Use
+RePORTER institution names in this column. A matched RePORTER profile ID can
+also link projects at other institutions. Matches may miss name changes or
+unlisted institutions and should be reviewed for namesakes. The JSON retains
+all eligible trainees. The table and CSVs show those with qualifying grants.
+
 ### Building data from NIH RePORTER
 
 There is a Node script that reads `data/CTSI Faculty - Sheet1.csv`, queries the NIH RePORTER API, and writes `public/data/grants.json`:
@@ -111,7 +127,8 @@ This runs:
 2. `npm run build:data` (PubMed harvest into relational tables)
 3. `npm run build:scholars` (ORCID-only PubMed harvest for TRDP, TL1, and T32 scholars)
 4. `npm run build:grants` (NIH RePORTER harvest into relational tables)
-5. `npm run export:data` (emit the faculty publication and grant JSON files)
+5. `npm run build:trainee-grants` (write the separate trainee grant JSON)
+6. `npm run export:data` (emit the faculty publication and grant JSON files)
 
 Quick data-quality report:
 

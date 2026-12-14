@@ -192,6 +192,18 @@ a:hover {
   width: fit-content;
 }
 
+@media (max-width: 760px) {
+  .tabs .tab {
+    padding-inline: 0.65rem;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 1.25rem;
+  }
+}
+
 .tab {
   border: none;
   background: transparent;

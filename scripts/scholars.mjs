@@ -123,7 +123,7 @@ const toIsoDate = (date) =>
 
 const toPubMedDate = (date) => toIsoDate(date).replaceAll('-', '/');
 
-export const parseScholarsCsv = (text) => {
+export const parseScholarsCsv = (text, { requireOrcid = true } = {}) => {
   const [headerRow = [], ...body] = parseCsv(text);
   const headers = headerRow.map(normalizeHeader);
   const skipped = [];
@@ -140,11 +140,13 @@ export const parseScholarsCsv = (text) => {
 
     const orcid = normalizeOrcid(record.orcid || record.orcid_id);
     const startDate = parseDate(record.funding_start_date);
-    if (!orcid || !startDate) {
+    if ((requireOrcid && !orcid) || !startDate || !record.first_name || !record.last_name) {
       skipped.push({
         row: index + 2,
         name: `${record.first_name || ''} ${record.last_name || ''}`.trim(),
-        reason: !orcid ? 'missing or invalid ORCID' : 'missing or invalid funding start date'
+        reason: requireOrcid && !orcid
+          ? 'missing or invalid ORCID'
+          : !startDate ? 'missing or invalid funding start date' : 'missing investigator name'
       });
       return;
     }
@@ -152,12 +154,15 @@ export const parseScholarsCsv = (text) => {
     const program = normalizeProgram(record.program);
     const endDate = parseDate(record.funding_end_date);
     scholars.push({
-      id: `t-scholar-${orcid.toLowerCase()}`,
+      id: orcid
+        ? `t-scholar-${orcid.toLowerCase()}`
+        : `t-scholar-${record.first_name}-${record.last_name}`.toLowerCase().replace(/[^a-z0-9-]+/g, '-'),
       name: `${record.first_name || ''} ${record.last_name || ''}`.trim(),
       foreName: record.first_name || '',
       lastName: record.last_name || '',
       orcid,
       program,
+      grantOrganizations: (record.additional_grant_organizations || '').split('|').filter(Boolean),
       projectTitle: record.project_title_research_topic || '',
       startDate,
       endDate

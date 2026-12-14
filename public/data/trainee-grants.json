@@ -1,0 +1,2899 @@
+{
+  "updated": "2026-12-14",
+  "updatedAt": "2026-12-14T22:00:07.160Z",
+  "source": "NIH RePORTER API",
+  "faculty": [
+    {
+      "id": "t-scholar-0000-0003-2830-9301",
+      "name": "Rebecca Abbott",
+      "foreName": "Rebecca",
+      "lastName": "Abbott",
+      "orcid": "0000-0003-2830-9301",
+      "projectTitle": "Pathomechanical characterization of spinal motion in hypermobility spectrum disorders to facilitate targeted treatments",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1K01AR086353-01A1",
+          "title": "Chronic joint pain in generalized joint hypermobility: the role of dynamic joint stability",
+          "role": "Contact PI",
+          "amount": 124158,
+          "startDate": "2026-05-15",
+          "endDate": "2031-03-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11366694",
+          "coreProjectNum": "K01AR086353"
+        },
+        {
+          "id": "1F32AR082276-01",
+          "title": "Generalized joint hypermobility and chronic neck pain: associations with dynamic cervical spine instability",
+          "role": "Contact PI",
+          "amount": 39008,
+          "startDate": "2023-08-28",
+          "endDate": "2024-02-29",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10605837",
+          "coreProjectNum": "F32AR082276"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0001-5963-9392",
+      "name": "Rayna Addabbo",
+      "foreName": "Rayna",
+      "lastName": "Addabbo",
+      "orcid": "0000-0001-5963-9392",
+      "projectTitle": "Human pathogenic virus detection and replication - Studies on SARS-CoV-2 and HIV-1",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-09-01",
+          "endDate": "2022-08-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1F32AI203577-01",
+          "title": "ENV GLYCOPROTEIN INCORPORATION AT HIV-1 ASSEMBLY SITES: STERIC REGULATION DRIVEN BY THE LONG CYTOPLASMIC TAIL",
+          "role": "Contact PI",
+          "amount": 89476,
+          "startDate": "2026-11-01",
+          "endDate": "2027-10-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11470938",
+          "coreProjectNum": "F32AI203577"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-1229-7353",
+      "name": "Mariam Ahmed",
+      "foreName": "Mariam",
+      "lastName": "Ahmed",
+      "orcid": "0000-0002-1229-7353",
+      "projectTitle": "A Model-based Approach to Optimize Lorenzo's Oil Therapy in X-Linked Adrenoleukodystrophy",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-6691-0440",
+      "name": "Odichinma Akosionu",
+      "foreName": "Odichinma",
+      "lastName": "Akosionu",
+      "orcid": "0000-0002-6691-0440",
+      "projectTitle": "The impact of Private Equity buyout of nursing homes on the quality of care Medicaid funded long stay residents receive and racial inequities in health outcomes",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2021-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-7822-1231",
+      "name": "Daniel Beisang",
+      "foreName": "Daniel",
+      "lastName": "Beisang",
+      "orcid": "0000-0001-7822-1231",
+      "projectTitle": "Quantitative Assessment of the Diversity of the Neonatal T cell Repertoire",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5F32HL145988-02",
+          "title": "The Role of the RNA-Binding Protein AUF1 in Idiopathic Pulmonary Fibrosis",
+          "role": "Contact PI",
+          "amount": 34414,
+          "startDate": "2019-02-18",
+          "endDate": "2020-07-17",
+          "fiscalYear": 2020,
+          "url": "https://reporter.nih.gov/project-details/9933818",
+          "coreProjectNum": "F32HL145988"
+        },
+        {
+          "id": "1F32HL145988-01",
+          "title": "The Role of the RNA-Binding Protein AUF1 in Idiopathic Pulmonary Fibrosis",
+          "role": "Contact PI",
+          "amount": 69270,
+          "startDate": "2019-02-18",
+          "endDate": "2020-07-17",
+          "fiscalYear": 2019,
+          "url": "https://reporter.nih.gov/project-details/9683099",
+          "coreProjectNum": "F32HL145988"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0001-8961-6968",
+      "name": "Bruno Bohn",
+      "foreName": "Bruno",
+      "lastName": "Bohn",
+      "orcid": "0000-0001-8961-6968",
+      "projectTitle": "The Oral Microbiome and Incident Candidiasis in Patients Receiving Chemotherapy",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2022-08-01",
+          "endDate": "2023-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-1207-0626",
+      "name": "Tyler Bosch",
+      "foreName": "Tyler",
+      "lastName": "Bosch",
+      "orcid": "0000-0002-1207-0626",
+      "projectTitle": "The Effect of High Intensity Interval Training on Liver Fat and Insulin Sensitivity in Adults with Obesity",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-2928-0232",
+      "name": "Nicholas Brady",
+      "foreName": "Nicholas",
+      "lastName": "Brady",
+      "orcid": "0000-0002-2928-0232",
+      "projectTitle": "JAK Inhibition Disrupts Inflammatory Homeostasis in Human Macrophages",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5K22CA269707-03",
+          "title": "Targeting drivers of tumor heterogeneity to block the progression to neuroendocrine prostate cancer",
+          "role": "Contact PI",
+          "amount": 196745,
+          "startDate": "2024-07-01",
+          "endDate": "2027-06-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11350875",
+          "coreProjectNum": "K22CA269707"
+        },
+        {
+          "id": "5K22CA269707-02",
+          "title": "Targeting drivers of tumor heterogeneity to block the progression to neuroendocrine prostate cancer",
+          "role": "Contact PI",
+          "amount": 196745,
+          "startDate": "2024-07-01",
+          "endDate": "2027-06-30",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11051776",
+          "coreProjectNum": "K22CA269707"
+        },
+        {
+          "id": "1K22CA269707-01A1",
+          "title": "Targeting drivers of tumor heterogeneity to block the progression to neuroendocrine prostate cancer",
+          "role": "Contact PI",
+          "amount": 196745,
+          "startDate": "2024-07-01",
+          "endDate": "2027-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10662642",
+          "coreProjectNum": "K22CA269707"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0001-5110-2750",
+      "name": "Rebecca Brown",
+      "foreName": "Rebecca",
+      "lastName": "Brown",
+      "orcid": "0000-0001-5110-2750",
+      "projectTitle": "Development of predictive screening tool for patient-reported symptom clusters for artery disease",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-5186-0145",
+      "name": "Gretchen Buchanan",
+      "foreName": "Gretchen",
+      "lastName": "Buchanan",
+      "orcid": "0000-0002-5186-0145",
+      "projectTitle": "Optimizing integrated care implementation in primary care settings using latent class analysis",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2021-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1K01DA065837-01",
+          "title": "Developing A Strategy Bundle to Prepare, Implement, and Scale Integrated Perinatal Opioid Use Disorder Care in Healthcare Systems",
+          "role": "Contact PI",
+          "amount": 193320,
+          "startDate": "2026-07-01",
+          "endDate": "2031-06-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11352248",
+          "coreProjectNum": "K01DA065837"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-7384-8286",
+      "name": "Kacey Bui",
+      "foreName": "Kacey",
+      "lastName": "Bui",
+      "orcid": "0000-0002-7384-8286",
+      "projectTitle": "Changes in HMGB1 localization mediate inflammation and genomic instability in RDEB-associated squamous cell carcinoma",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5F31CA281039-04",
+          "title": "HMGB1 in EB-Associated Squamous Cell Carcinoma",
+          "role": "Contact PI",
+          "amount": 36856,
+          "startDate": "2023-08-01",
+          "endDate": "2027-07-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11382910",
+          "coreProjectNum": "F31CA281039"
+        },
+        {
+          "id": "5F31CA281039-03",
+          "title": "HMGB1 in EB-Associated Squamous Cell Carcinoma",
+          "role": "Contact PI",
+          "amount": 51731,
+          "startDate": "2023-08-01",
+          "endDate": "2027-07-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11136317",
+          "coreProjectNum": "F31CA281039"
+        },
+        {
+          "id": "5F31CA281039-02",
+          "title": "HMGB1 in EB-Associated Squamous Cell Carcinoma",
+          "role": "Contact PI",
+          "amount": 35163,
+          "startDate": "2023-08-01",
+          "endDate": "2027-07-31",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10868435",
+          "coreProjectNum": "F31CA281039"
+        },
+        {
+          "id": "1F31CA281039-01",
+          "title": "HMGB1 in EB-Associated Squamous Cell Carcinoma",
+          "role": "Contact PI",
+          "amount": 41609,
+          "startDate": "2023-08-01",
+          "endDate": "2027-07-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10676346",
+          "coreProjectNum": "F31CA281039"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0001-9791-4359",
+      "name": "Michael Burns",
+      "foreName": "Michael",
+      "lastName": "Burns",
+      "orcid": "0000-0001-9791-4359",
+      "projectTitle": "Using Virulence Genes in Stool as Markers of Colorectal Cancer",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-4668-7074",
+      "name": "Michaela Cain",
+      "foreName": "Michaela",
+      "lastName": "Cain",
+      "orcid": "0000-0003-4668-7074",
+      "projectTitle": "A Multidisciplinary Approach to Tuberculosis Vaccine Development: Novel Viral Vectors, Antigen Identification, and Immunological Efficacy",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0008-8700-0527",
+      "name": "Lukas Caye",
+      "foreName": "Lukas",
+      "lastName": "Caye",
+      "orcid": "0009-0008-8700-0527",
+      "projectTitle": "Development of a novel therapeutic as a dual analgesic and anti-addictive medication",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-daniel-chang",
+      "name": "Daniel Chang",
+      "foreName": "Daniel",
+      "lastName": "Chang",
+      "orcid": "",
+      "projectTitle": "Mechanisms of progression of myelodysplastic syndrome to fatal secondary acute myeloid leukemia",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0005-0699-8507",
+      "name": "Tiffany Chang",
+      "foreName": "Tiffany",
+      "lastName": "Chang",
+      "orcid": "0009-0005-0699-8507",
+      "projectTitle": "The hollow fiber infection model as a tool to optimize antimicrobial dosing strategies",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-8041-0696",
+      "name": "Crystal Clark",
+      "foreName": "Crystal",
+      "lastName": "Clark",
+      "orcid": "0000-0002-8041-0696",
+      "projectTitle": "Opioid Modulation of the Cerebellum: Exploring the Cerebellar Role in Morphine-Induced Signaling",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-aaron-clarke",
+      "name": "Aaron Clarke",
+      "foreName": "Aaron",
+      "lastName": "Clarke",
+      "orcid": "",
+      "projectTitle": "Targeting Biofilm in Chronic Wounds to Improve Patient Outcomes",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-5519-1842",
+      "name": "Dunia Dadi",
+      "foreName": "Dunia",
+      "lastName": "Dadi",
+      "orcid": "0000-0001-5519-1842",
+      "projectTitle": "Community-based participatory approach to understanding barriers to mental health service utilization among Somali refugees",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-2553-7536",
+      "name": "Jenna Dick",
+      "foreName": "Jenna",
+      "lastName": "Dick",
+      "orcid": "0000-0003-2553-7536",
+      "projectTitle": "Understanding Adaptive Natural Killer Cells in Malaria",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-9011-6450",
+      "name": "Caroline Diep",
+      "foreName": "Caroline",
+      "lastName": "Diep",
+      "orcid": "0000-0001-9011-6450",
+      "projectTitle": "Ex vivo modeling of primary ovarian cancer cells in 3D culture systems",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-4422-1433",
+      "name": "Amy Dwyer",
+      "foreName": "Amy",
+      "lastName": "Dwyer",
+      "orcid": "0000-0002-4422-1433",
+      "projectTitle": "Targeting the Progesterone Receptor in an ex vivo model using primary mammary epithelial cells",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-01",
+          "endDate": "2021-12-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-9541-6791",
+      "name": "Rebecca Emery",
+      "foreName": "Rebecca",
+      "lastName": "Emery",
+      "orcid": "0000-0002-9541-6791",
+      "projectTitle": "Identifying Health Disparities in Gestational Weight Management among Rural Pregnant Women",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-04-22"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-8103-3602",
+      "name": "Patrick Ernst",
+      "foreName": "Patrick",
+      "lastName": "Ernst",
+      "orcid": "0000-0001-8103-3602",
+      "projectTitle": "Mitochondrial Dysfunction and Calcium Handling in Duchenne Muscular Dystrophy",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-jeffrey-flynn",
+      "name": "Jeffrey Flynn",
+      "foreName": "Jeffrey",
+      "lastName": "Flynn",
+      "orcid": "",
+      "projectTitle": "Anaerobic bacterial consortia sustain the growth of pathogens in the upper airways of cystic fibrosis patients",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-7749-7567",
+      "name": "John France",
+      "foreName": "John",
+      "lastName": "France",
+      "orcid": "0000-0002-7749-7567",
+      "projectTitle": "Development of Cortical Excitation and Inhibition Balance and its Role in Executive Functioning during Adolescence",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-4219-1947",
+      "name": "Gavin Fredrickson",
+      "foreName": "Gavin",
+      "lastName": "Fredrickson",
+      "orcid": "0000-0002-4219-1947",
+      "projectTitle": "Acute overeating and its timing: Implications for inflammation, metabolism, and obesity",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2025-07-01",
+          "endDate": "2027-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1850-8913",
+      "name": "Anne Frosch",
+      "foreName": "Anne",
+      "lastName": "Frosch",
+      "orcid": "0000-0003-1850-8913",
+      "projectTitle": "The effect of HIV infection on malaria specific B cell subset frequency",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5R01AG084437-03",
+          "title": "Vaccine immunity and inflammation in the aging person living with HIV",
+          "role": "Contact PI",
+          "amount": 667915,
+          "startDate": "2024-07-15",
+          "endDate": "2029-06-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11390461",
+          "coreProjectNum": "R01AG084437"
+        },
+        {
+          "id": "5R01AG084437-02",
+          "title": "Vaccine immunity and inflammation in the aging person living with HIV",
+          "role": "Contact PI",
+          "amount": 659701,
+          "startDate": "2024-07-15",
+          "endDate": "2029-06-30",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11131286",
+          "coreProjectNum": "R01AG084437"
+        },
+        {
+          "id": "1R01AG084437-01A1",
+          "title": "Vaccine immunity and inflammation in the aging person living with HIV",
+          "role": "Contact PI",
+          "amount": 677777,
+          "startDate": "2024-07-15",
+          "endDate": "2029-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10924495",
+          "coreProjectNum": "R01AG084437"
+        },
+        {
+          "id": "5K08AI141761-05",
+          "title": "Memory T follicular helper cell kinetics and localization during recall immune responses to tetanus vaccination",
+          "role": "Contact PI",
+          "amount": 194370,
+          "startDate": "2019-08-12",
+          "endDate": "2024-07-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10670817",
+          "coreProjectNum": "K08AI141761"
+        },
+        {
+          "id": "5K08AI141761-04",
+          "title": "Memory T follicular helper cell kinetics and localization during recall immune responses to tetanus vaccination",
+          "role": "Contact PI",
+          "amount": 195647,
+          "startDate": "2019-08-12",
+          "endDate": "2024-07-31",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10455483",
+          "coreProjectNum": "K08AI141761"
+        },
+        {
+          "id": "5K08AI141761-03",
+          "title": "Memory T follicular helper cell kinetics and localization during recall immune responses to tetanus vaccination",
+          "role": "Contact PI",
+          "amount": 196887,
+          "startDate": "2019-08-12",
+          "endDate": "2024-07-31",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10196998",
+          "coreProjectNum": "K08AI141761"
+        },
+        {
+          "id": "5K08AI141761-02",
+          "title": "Memory T follicular helper cell kinetics and localization during recall immune responses to tetanus vaccination",
+          "role": "Contact PI",
+          "amount": 198091,
+          "startDate": "2019-08-12",
+          "endDate": "2024-07-31",
+          "fiscalYear": 2020,
+          "url": "https://reporter.nih.gov/project-details/9993226",
+          "coreProjectNum": "K08AI141761"
+        },
+        {
+          "id": "1K08AI141761-01A1",
+          "title": "Memory T follicular helper cell kinetics and localization during recall immune responses to tetanus vaccination",
+          "role": "Contact PI",
+          "amount": 199260,
+          "startDate": "2019-08-12",
+          "endDate": "2024-07-31",
+          "fiscalYear": 2019,
+          "url": "https://reporter.nih.gov/project-details/9821960",
+          "coreProjectNum": "K08AI141761"
+        },
+        {
+          "id": "1F32AI109808-01",
+          "title": "The Effect of HIV Infection on Malaria Specific T and B Cell Responses",
+          "role": "Contact PI",
+          "amount": 58332,
+          "startDate": "2014-04-01",
+          "endDate": "2015-03-30",
+          "fiscalYear": 2014,
+          "url": "https://reporter.nih.gov/project-details/8644446",
+          "coreProjectNum": "F32AI109808"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-4106-0275",
+      "name": "Tiffany Gallagher",
+      "foreName": "Tiffany",
+      "lastName": "Gallagher",
+      "orcid": "0000-0002-4106-0275",
+      "projectTitle": "Human-Centered Design of Infant-Feeding Documentation within the Electronic Health Record to Improve Data Quality and Facilitate Breastfeeding Best Practices",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-1561-7893",
+      "name": "Zachary Galliger",
+      "foreName": "Zachary",
+      "lastName": "Galliger",
+      "orcid": "0000-0002-1561-7893",
+      "projectTitle": "3D Bioprinted HumanTracheal Graft for Pediatric Trachea Reconstruction in a Rabbit Model",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-01",
+          "endDate": "2021-12-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-2771-1147",
+      "name": "Qiman Gao",
+      "foreName": "Qiman",
+      "lastName": "Gao",
+      "orcid": "0000-0003-2771-1147",
+      "projectTitle": "Epigenetic biomarker as a potential diagnostic and prognostic tool for Painful Temporomandibular Disorder",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1964-7640",
+      "name": "Diego Garcia-Huidobro",
+      "foreName": "Diego",
+      "lastName": "Garcia-Huidobro",
+      "orcid": "0000-0003-1964-7640",
+      "projectTitle": "Feasibility of a One-To-One Parenting Intervention to Prevent Substance Use in Latino Youth.",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1636-7061",
+      "name": "Emily Groene",
+      "foreName": "Emily",
+      "lastName": "Groene",
+      "orcid": "0000-0003-1636-7061",
+      "projectTitle": "Cost-effectiveness and clinical implications of expedited partner therapy for the treatment of N. Gonorrhoeae and C. Trachomatis infection",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-04-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1483-3794",
+      "name": "Lillian Haine",
+      "foreName": "Lillian",
+      "lastName": "Haine",
+      "orcid": "0000-0003-1483-3794",
+      "projectTitle": "Utilizing real world evidence to increase efficiency of clinical trials with application to COVID-19 clinical trials",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2021-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-3387-9093",
+      "name": "Benjamin Hanisch",
+      "foreName": "Benjamin",
+      "lastName": "Hanisch",
+      "orcid": "0000-0003-3387-9093",
+      "projectTitle": "Impact of iron supplementation on oxidative stress in children recovering from severe malaria",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2013-06-01",
+          "endDate": "2014-07-22"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-0660-4131",
+      "name": "Lauren Harasymiw",
+      "foreName": "Lauren",
+      "lastName": "Harasymiw",
+      "orcid": "0000-0003-0660-4131",
+      "projectTitle": "Prevalence and Implications of Mental Health Comorbidities in Children and Young Adults with Congenital Adrenal Hyperplasia",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-01",
+          "endDate": "2021-12-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-3913-5933",
+      "name": "Rachel Hardeman",
+      "foreName": "Rachel",
+      "lastName": "Hardeman",
+      "orcid": "0000-0003-3913-5933",
+      "projectTitle": "Racial/Ethnic Disparities in Birth Outcomes: Examining the Role of the Patient/Provider Relationship",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2015-03-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5P50MD017342-05",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 5415620,
+          "startDate": "2021-09-24",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11160640",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-05S1",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 103568,
+          "startDate": "2021-09-24",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11375274",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-04S3",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM) ",
+          "role": "PI",
+          "amount": 117318,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/11010705",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-04S2",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 641110,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10939534",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "5P50MD017342-04",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 4111440,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10906139",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-04S1",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 666748,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10939535",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "5P50MD017342-03",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 4074979,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10676229",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-03S1",
+          "title": "Feasibility of Using a Culturally Tailored Conversational Agent for promoting smoking cessation treatment utilization in African Americans who use cigarettes",
+          "role": "PI",
+          "amount": 602495,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10892533",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-03S3",
+          "title": "Techquity by FAITH!: A cluster randomized controlled trial to assess the efficacy of a community-informed, cardiovascular health promotion mobile hlth intervention with digital health advocate support",
+          "role": "PI",
+          "amount": 777820,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10891016",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "5P50MD017342-02",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 4147593,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10494201",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "1P50MD017342-01",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 4150971,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10437207",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "5R01HD103684-04",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 487145,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10808161",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "5R01HD103684-03",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 492065,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10613369",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "3R01HD103684-03S1",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 71971,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10728790",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "3R01HD103684-02S1",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 94438,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10550542",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "5R01HD103684-02",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 420317,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10382213",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "3R01HD103684-01S1",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 346456,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10392743",
+          "coreProjectNum": "R01HD103684"
+        },
+        {
+          "id": "1R01HD103684-01",
+          "title": "Community Events and Pathways to Inequities in Birth Outcomes",
+          "role": "Contact PI",
+          "amount": 471997,
+          "startDate": "2021-04-15",
+          "endDate": "2025-03-31",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10094961",
+          "coreProjectNum": "R01HD103684"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0009-0005-9439-4251",
+      "name": "Jason Hatfield",
+      "foreName": "Jason",
+      "lastName": "Hatfield",
+      "orcid": "0009-0005-9439-4251",
+      "projectTitle": "Mechanisms Underlying Placental Disfunction After Viral Infection",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0004-8457-9140",
+      "name": "Maximillian Hellrung",
+      "foreName": "Maximillian",
+      "lastName": "Hellrung",
+      "orcid": "0009-0004-8457-9140",
+      "projectTitle": "Cellular Mechanisms of Placenta Function in Maternal Hyperinsulinemia",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-3177-7966",
+      "name": "Max Herzberg",
+      "foreName": "Max",
+      "lastName": "Herzberg",
+      "orcid": "0000-0003-3177-7966",
+      "projectTitle": "Resting-state brain networks underlying psychopathology and associations with early life stress",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0009-4194-1134",
+      "name": "Max Hill",
+      "foreName": "Max",
+      "lastName": "Hill",
+      "orcid": "0009-0009-4194-1134",
+      "projectTitle": "Assessing the Efficacy of Microbiota Transplantation Therapy in Recovery after Colorectal Surgery",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-4872-8255",
+      "name": "Laura Hooper",
+      "foreName": "Laura",
+      "lastName": "Hooper",
+      "orcid": "0000-0003-4872-8255",
+      "projectTitle": "Adolescent weight stigma, disordered eating, and obesity: Translating public health research into clinical practice through clinical education",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1K01DK144643-01A1",
+          "title": "Reducing Experiences of Weight Stigma through Implementation of Systems-Level Changes in Adolescent-Serving Clinics",
+          "role": "Contact PI",
+          "amount": 158036,
+          "startDate": "2026-08-17",
+          "endDate": "2031-05-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11452200",
+          "coreProjectNum": "K01DK144643"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-christopher-janson",
+      "name": "Christopher Janson",
+      "foreName": "Christopher",
+      "lastName": "Janson",
+      "orcid": "",
+      "projectTitle": "High-Throughput Discovery with Unique Alzheimer's Cellular Model",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2015-08-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-2594-2884",
+      "name": "Sakeen Kashem",
+      "foreName": "Sakeen",
+      "lastName": "Kashem",
+      "orcid": "0000-0002-2594-2884",
+      "projectTitle": "Langerhans cell function in controlling fungal immunity and commensalism",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1DP2NS155519-01",
+          "title": "Immunological reprogramming of pain circuitry",
+          "role": "Contact PI",
+          "amount": 779000,
+          "startDate": "2026-09-04",
+          "endDate": "2031-08-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11394095",
+          "coreProjectNum": "DP2NS155519"
+        },
+        {
+          "id": "1R03NS148838-01",
+          "title": "Role of Trac on the anti-nociceptive function of regulatory T cells",
+          "role": "Contact PI",
+          "amount": 164000,
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11351404",
+          "coreProjectNum": "R03NS148838"
+        },
+        {
+          "id": "3K08AR085766-02S1",
+          "title": "Cutaneous opioid circuitry in skin inflammation and sensation",
+          "role": "Contact PI",
+          "amount": 32400,
+          "startDate": "2025-07-01",
+          "endDate": "2027-05-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11640034",
+          "coreProjectNum": "K08AR085766"
+        },
+        {
+          "id": "5K08AR085766-02",
+          "title": "Cutaneous opioid circuitry in skin inflammation and sensation",
+          "role": "Contact PI",
+          "amount": 169560,
+          "startDate": "2025-07-01",
+          "endDate": "2030-05-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11358389",
+          "coreProjectNum": "K08AR085766"
+        },
+        {
+          "id": "1K08AR085766-01",
+          "title": "Cutaneous opioid circuitry in skin inflammation and sensation",
+          "role": "Contact PI",
+          "amount": 169560,
+          "startDate": "2025-07-01",
+          "endDate": "2030-05-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11110218",
+          "coreProjectNum": "K08AR085766"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0003-0093-3049",
+      "name": "Caleb Kim",
+      "foreName": "Caleb",
+      "lastName": "Kim",
+      "orcid": "0000-0003-0093-3049",
+      "projectTitle": "Defining immune endotypes in sepsis patients",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-6781-619x",
+      "name": "Sarah Kim",
+      "foreName": "Sarah",
+      "lastName": "Kim",
+      "orcid": "0000-0002-6781-619X",
+      "projectTitle": "Optimizing the Dose of Gene Therapy to Improve Clinical Efficacy",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2020-08-01",
+          "endDate": "2021-10-01"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-2447-1969",
+      "name": "Shannen Kizilski",
+      "foreName": "Shannen",
+      "lastName": "Kizilski",
+      "orcid": "0000-0003-2447-1969",
+      "projectTitle": "Developing a Capacitive Aortic Stent-graft for Blood Pressure Management",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-5174-1314",
+      "name": "Evan Kleinboehl",
+      "foreName": "Evan",
+      "lastName": "Kleinboehl",
+      "orcid": "0000-0002-5174-1314",
+      "projectTitle": "Engineered Cells to Express Therapeutic Enzymes as a Cellular-Based Gene Therapy for Enzymopathies",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2025-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-0766-8914",
+      "name": "David Knorr",
+      "foreName": "David",
+      "lastName": "Knorr",
+      "orcid": "0000-0002-0766-8914",
+      "projectTitle": "Evaluation of the CD4+ T cell response against influenza following hematopoietic cell transplantation",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-6973-5414",
+      "name": "Michelle Korir",
+      "foreName": "Michelle",
+      "lastName": "Korir",
+      "orcid": "0000-0002-6973-5414",
+      "projectTitle": "Biofilm-associated antibiotic resistance and stress induced alteration of biofilm architecture in Enterococcus faecalis",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1745-3877",
+      "name": "Jesse Kowalski",
+      "foreName": "Jesse",
+      "lastName": "Kowalski",
+      "orcid": "0000-0003-1745-3877",
+      "projectTitle": "Identification of miRNA and neuroimaging biomarkers of clinical outcomes after spinal cord injury",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0009-1376-5866",
+      "name": "Malin Lalich",
+      "foreName": "Malin",
+      "lastName": "Lalich",
+      "orcid": "0009-0009-1376-5866",
+      "projectTitle": "Bridging Bedside to Big Data: Nursing Documentation for Multi-Site Pressure Injury Research",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-5231-0009",
+      "name": "Alyssa Lantz",
+      "foreName": "Alyssa",
+      "lastName": "Lantz",
+      "orcid": "0000-0001-5231-0009",
+      "projectTitle": "Host modulators of Tenofozir exposure and efficacy in the female genital tract",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1F32AI200437-01",
+          "title": "Elucidating viral and host factors that drive chikungunya virus neurovirulence and neuropathogenesis using mice models",
+          "role": "Contact PI",
+          "amount": 76300,
+          "startDate": "2026-12-01",
+          "endDate": "2029-11-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11390147",
+          "coreProjectNum": "F32AI200437"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-ethan-leng",
+      "name": "Ethan Leng",
+      "foreName": "Ethan",
+      "lastName": "Leng",
+      "orcid": "",
+      "projectTitle": "Development of Computer-Aided Diagnosis Systems for Detection of Prostate Cancer on Multiparametric MRI",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-2067-059x",
+      "name": "Kevin Lin",
+      "foreName": "Kevin",
+      "lastName": "Lin",
+      "orcid": "0000-0003-2067-059X",
+      "projectTitle": "Targeted Chemical-Genetic Screen Platform for Identifying Novel AML Therapeutics",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2021-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5F30CA257227-03",
+          "title": "Targeted Chemical-Genetic Screen Platform for Identifying Novel AML Therapeutics",
+          "role": "Contact PI",
+          "amount": 40252,
+          "startDate": "2021-06-01",
+          "endDate": "2024-05-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10615603",
+          "coreProjectNum": "F30CA257227"
+        },
+        {
+          "id": "5F30CA257227-02",
+          "title": "Targeted Chemical-Genetic Screen Platform for Identifying Novel AML Therapeutics",
+          "role": "Contact PI",
+          "amount": 51752,
+          "startDate": "2021-06-01",
+          "endDate": "2024-05-31",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10327310",
+          "coreProjectNum": "F30CA257227"
+        },
+        {
+          "id": "1F30CA257227-01",
+          "title": "Targeted Chemical-Genetic Screen Platform for Identifying Novel AML Therapeutics",
+          "role": "Contact PI",
+          "amount": 48591,
+          "startDate": "2021-06-01",
+          "endDate": "2024-05-31",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10140623",
+          "coreProjectNum": "F30CA257227"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-3179-1672",
+      "name": "Tailor Mathes",
+      "foreName": "Tailor",
+      "lastName": "Mathes",
+      "orcid": "0000-0002-3179-1672",
+      "projectTitle": "Phenotypic heterogeneity and T cell dependence of cellular host defense mechanisms in tuberculosis",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-8470-5822",
+      "name": "Anders Matson",
+      "foreName": "Anders",
+      "lastName": "Matson",
+      "orcid": "0000-0001-8470-5822",
+      "projectTitle": "Targeting CD83, using novel single- and dual-targeting molecules, to drive NK cells against hematologic malignancies and counteract alloreactive immune cells in the setting of NK cell immunotherapy",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-7699-9859",
+      "name": "Warren McKinney",
+      "foreName": "Warren",
+      "lastName": "McKinney",
+      "orcid": "0000-0001-7699-9859",
+      "projectTitle": "Creating a Culturally-Sensitive Report Card for African-American Kidney Transplant Patients",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-9002-023x",
+      "name": "Hannah McMullan",
+      "foreName": "Hannah",
+      "lastName": "McMullan",
+      "orcid": "0000-0001-9002-023X",
+      "projectTitle": "The role of estrogen receptor signaling in cocaine-induced plasticity in the nucleus accumbens core",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0008-7072-9645",
+      "name": "Joseph McPherson",
+      "foreName": "Joseph",
+      "lastName": "McPherson",
+      "orcid": "0009-0008-7072-9645",
+      "projectTitle": "Development of a First-in-Class Treatment Approach for Pediatric Neuroblastoma",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-7685-8623",
+      "name": "Kathleen Miley",
+      "foreName": "Kathleen",
+      "lastName": "Miley",
+      "orcid": "0000-0002-7685-8623",
+      "projectTitle": "Identification of the neural correlates of social functioning and evaluation of the neuroprotective effects of a novel cognitive training intervention in first episode psychosis.",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1K23MH142738-01",
+          "title": "Data-driven Development of Clinically Translatable EHR-Based Models to Estimate Severe Mood Episode Risk for Young People with Bipolar Disorder",
+          "role": "Contact PI",
+          "amount": 199747,
+          "startDate": "2026-04-08",
+          "endDate": "2031-03-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11281599",
+          "coreProjectNum": "K23MH142738"
+        },
+        {
+          "id": "3F31MH124278-01A1S1",
+          "title": "A data-driven approach to identify the neural and cognitive basis of social functioning in health and first episode psychosis",
+          "role": "Contact PI",
+          "amount": 2500,
+          "startDate": "2021-06-15",
+          "endDate": "2022-01-21",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10419525",
+          "coreProjectNum": "F31MH124278"
+        },
+        {
+          "id": "1F31MH124278-01A1",
+          "title": "A data-driven approach to identify the neural and cognitive basis of social functioning in health and first episode psychosis",
+          "role": "Contact PI",
+          "amount": 41879,
+          "startDate": "2021-01-22",
+          "endDate": "2022-01-21",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10153037",
+          "coreProjectNum": "F31MH124278"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-7266-9980",
+      "name": "Moataz Mohamed",
+      "foreName": "Moataz",
+      "lastName": "Mohamed",
+      "orcid": "0000-0002-7266-9980",
+      "projectTitle": "Microbiome and Pharmacogenomic Biomarkers for the Individualization of Immunosuppressive Therapy in Stem Cell Transplantation",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1555-2660",
+      "name": "Rachel Moss",
+      "foreName": "Rachel",
+      "lastName": "Moss",
+      "orcid": "0000-0003-1555-2660",
+      "projectTitle": "Identification of ancestry-linked differential EWS-FLI1 response loci to identify novel targets to combat Ewing Sarcoma tumorigenesis",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-9645-8547",
+      "name": "Liliane Mukaremera",
+      "foreName": "Liliane",
+      "lastName": "Mukaremera",
+      "orcid": "0000-0002-9645-8547",
+      "projectTitle": "Alteration of the innate immune response by different Cryptococcus neoformans morphologies in HIV and healthy individuals",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1019-5035",
+      "name": "Kellen Mulford",
+      "foreName": "Kellen",
+      "lastName": "Mulford",
+      "orcid": "0000-0003-1019-5035",
+      "projectTitle": "Biomarkers of invasive treatment outcomes in trigeminal neuralgia using ultra-high field MRI",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-jessica-musselman",
+      "name": "Jessica Musselman",
+      "foreName": "Jessica",
+      "lastName": "Musselman",
+      "orcid": "",
+      "projectTitle": "Methylation of the BMP/TGF? pathway and correlation with survival in childhood germ cell tumors",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-0310-7869",
+      "name": "Tenzin Namdul",
+      "foreName": "Tenzin",
+      "lastName": "Namdul",
+      "orcid": "0000-0003-0310-7869",
+      "projectTitle": "Factors Associated with Physical and Cognitive Resilience among a Large Tibetan Monastic Community in southern India",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-9743-8276",
+      "name": "Laura Padilla",
+      "foreName": "Laura",
+      "lastName": "Padilla",
+      "orcid": "0000-0001-9743-8276",
+      "projectTitle": "Adolescent Brain Developmental Trajectories of Suicide Risk",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-0482-4667",
+      "name": "Saeun Park",
+      "foreName": "Saeun",
+      "lastName": "Park",
+      "orcid": "0000-0003-0482-4667",
+      "projectTitle": "Investigating Molecular Pathways and Key Proteins Linking Accelerated Biological Aging and Dementia",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-carlos-perez-kerkvliet",
+      "name": "Carlos Perez-Kerkvliet",
+      "foreName": "Carlos",
+      "lastName": "Perez-Kerkvliet",
+      "orcid": "",
+      "projectTitle": "Unraveling GR-driven regulation of cancer phenotypes in breast cancer",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-3296-5304",
+      "name": "Emily Pisetsky",
+      "foreName": "Emily",
+      "lastName": "Pisetsky",
+      "orcid": "0000-0002-3296-5304",
+      "projectTitle": "Negative Affect and Substance Use as Momentary Mechanisms of Suicidality in Eating Disorders",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-08-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-8152-3951",
+      "name": "Alexa Pragman",
+      "foreName": "Alexa",
+      "lastName": "Pragman",
+      "orcid": "0000-0001-8152-3951",
+      "projectTitle": "Comparison of the oral and lung microbiota in chronic obstructive pulmonary disease",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2013-06-01",
+          "endDate": "2014-06-16"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5I01CX002130-05",
+          "title": "Microbial Dysbiosis Among Veterans Following Deployment-Related Airborne Exposures",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2021-10-01",
+          "endDate": "2027-09-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11212752",
+          "coreProjectNum": "I01CX002130"
+        },
+        {
+          "id": "5I01CX002130-04",
+          "title": "Microbial Dysbiosis Among Veterans Following Deployment-Related Airborne Exposures",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2021-10-01",
+          "endDate": "2027-09-30",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/10980523",
+          "coreProjectNum": "I01CX002130"
+        },
+        {
+          "id": "5I01CX002130-03",
+          "title": "Microbial Dysbiosis Among Veterans Following Deployment-Related Airborne Exposures",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2021-10-01",
+          "endDate": "2025-09-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10731356",
+          "coreProjectNum": "I01CX002130"
+        },
+        {
+          "id": "5I01CX002130-02",
+          "title": "Microbial Dysbiosis Among Veterans Following Deployment-Related Airborne Exposures",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2021-10-01",
+          "endDate": "2025-09-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10426050",
+          "coreProjectNum": "I01CX002130"
+        },
+        {
+          "id": "1I01CX002130-01A1",
+          "title": "Microbial Dysbiosis Among Veterans Following Deployment-Related Airborne Exposures",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2021-10-01",
+          "endDate": "2025-09-30",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10124492",
+          "coreProjectNum": "I01CX002130"
+        },
+        {
+          "id": "5IK2CX001095-06",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2022-05-14",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10364595",
+          "coreProjectNum": "IK2CX001095"
+        },
+        {
+          "id": "5IK2CX001095-05",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2022-05-14",
+          "fiscalYear": 2020,
+          "url": "https://reporter.nih.gov/project-details/9812753",
+          "coreProjectNum": "IK2CX001095"
+        },
+        {
+          "id": "5IK2CX001095-04",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2020-11-14",
+          "fiscalYear": 2019,
+          "url": "https://reporter.nih.gov/project-details/9640390",
+          "coreProjectNum": "IK2CX001095"
+        },
+        {
+          "id": "5IK2CX001095-03",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2020-11-14",
+          "fiscalYear": 2018,
+          "url": "https://reporter.nih.gov/project-details/9512651",
+          "coreProjectNum": "IK2CX001095"
+        },
+        {
+          "id": "5IK2CX001095-02",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2020-11-14",
+          "fiscalYear": 2017,
+          "url": "https://reporter.nih.gov/project-details/9214232",
+          "coreProjectNum": "IK2CX001095"
+        },
+        {
+          "id": "1IK2CX001095-01A2",
+          "title": "Evaluation of the Oral and Lung Microbiota and Inflammation in Chronic Obstructive Pulmonary Disease Frequent Exacerbators",
+          "role": "Contact PI",
+          "amount": null,
+          "startDate": "2015-11-15",
+          "endDate": "2020-11-14",
+          "fiscalYear": 2016,
+          "url": "https://reporter.nih.gov/project-details/9031299",
+          "coreProjectNum": "IK2CX001095"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-9059-0635",
+      "name": "Sasha Prisco",
+      "foreName": "Sasha",
+      "lastName": "Prisco",
+      "orcid": "0000-0002-9059-0635",
+      "projectTitle": "Investigating the role of interleukin-6 modulation of the microtubule-junctophilin-2-t-tubule pathway in right ventricular dysfunction in pulmonary arterial hypertension",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5K08HL168166-03",
+          "title": "Modulating the Microbiome to Enhance Right Ventricular Function in Pulmonary Arterial Hypertension",
+          "role": "Contact PI",
+          "amount": 175068,
+          "startDate": "2023-12-08",
+          "endDate": "2028-11-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11238514",
+          "coreProjectNum": "K08HL168166"
+        },
+        {
+          "id": "5K08HL168166-02",
+          "title": "Modulating the Microbiome to Enhance Right Ventricular Function in Pulmonary Arterial Hypertension",
+          "role": "Contact PI",
+          "amount": 175068,
+          "startDate": "2023-12-08",
+          "endDate": "2028-11-30",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/10997340",
+          "coreProjectNum": "K08HL168166"
+        },
+        {
+          "id": "1K08HL168166-01A1",
+          "title": "Modulating the Microbiome to Enhance Right Ventricular Function in Pulmonary Arterial Hypertension",
+          "role": "Contact PI",
+          "amount": 175068,
+          "startDate": "2023-12-08",
+          "endDate": "2028-11-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10806496",
+          "coreProjectNum": "K08HL168166"
+        },
+        {
+          "id": "1F32HL154533-01A1",
+          "title": "Influences of sex hormones on the microtubule cytoskeleton in right ventricular dysfunction",
+          "role": "Contact PI",
+          "amount": 72630,
+          "startDate": "2021-07-01",
+          "endDate": "2022-06-30",
+          "fiscalYear": 2021,
+          "url": "https://reporter.nih.gov/project-details/10233015",
+          "coreProjectNum": "F32HL154533"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-8979-1800",
+      "name": "Luis Ramirez",
+      "foreName": "Luis",
+      "lastName": "Ramirez",
+      "orcid": "0000-0002-8979-1800",
+      "projectTitle": "IInvestigating Reg4 as a Regulator of Tumor Immunosuppresion and Metastasis",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-4852-9961",
+      "name": "Eric Rawls",
+      "foreName": "Eric",
+      "lastName": "Rawls",
+      "orcid": "0000-0002-4852-9961",
+      "projectTitle": "The Neural Correlates of Impaired State Representations: a Translational Approach for the Study of Early Psychosis",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-4957-4908",
+      "name": "Zachary Rivers",
+      "foreName": "Zachary",
+      "lastName": "Rivers",
+      "orcid": "0000-0002-4957-4908",
+      "projectTitle": "The Clinical and Economic Impact of the Implementation of Prospective Pharmacogenomic Testing in the Care of Patients with Cancer",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-7506-9497",
+      "name": "Justin Ryder",
+      "foreName": "Justin",
+      "lastName": "Ryder",
+      "orcid": "0000-0002-7506-9497",
+      "projectTitle": "Longitudinal assessment of novel biomarkers for predicting cardiovascular disease in youth",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5R01DK136207-03",
+          "title": "Mechanisms of SGLT2 Inhibition in Pediatric NAFLD",
+          "role": "Contact PI",
+          "amount": 670246,
+          "startDate": "2024-03-01",
+          "endDate": "2027-12-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11249574",
+          "coreProjectNum": "R01DK136207"
+        },
+        {
+          "id": "5R01DK136207-02",
+          "title": "Mechanisms of SGLT2 Inhibition in Pediatric NAFLD",
+          "role": "Contact PI",
+          "amount": 603223,
+          "startDate": "2024-03-01",
+          "endDate": "2027-12-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11039933",
+          "coreProjectNum": "R01DK136207"
+        },
+        {
+          "id": "1R01DK136207-01A1",
+          "title": "Mechanisms of SGLT2 Inhibition in Pediatric NAFLD",
+          "role": "Contact PI",
+          "amount": 683996,
+          "startDate": "2024-03-01",
+          "endDate": "2027-12-31",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10799454",
+          "coreProjectNum": "R01DK136207"
+        },
+        {
+          "id": "5R01DK127991-05",
+          "title": "Adaptive Mechanisms Responsible for Weight Regain in Youth with Obesity and the Influence of Sex",
+          "role": "Contact PI",
+          "amount": 691697,
+          "startDate": "2023-06-01",
+          "endDate": "2027-12-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11325333",
+          "coreProjectNum": "R01DK127991"
+        },
+        {
+          "id": "5R01DK127991-04",
+          "title": "Adaptive Mechanisms Responsible for Weight Regain in Youth with Obesity and the Influence of Sex",
+          "role": "Contact PI",
+          "amount": 691697,
+          "startDate": "2023-06-01",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11004328",
+          "coreProjectNum": "R01DK127991"
+        },
+        {
+          "id": "5R01DK127991-03",
+          "title": "Adaptive Mechanisms Responsible for Weight Regain in Youth with Obesity and the Influence of Sex",
+          "role": "Contact PI",
+          "amount": 666790,
+          "startDate": "2023-06-01",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10922873",
+          "coreProjectNum": "R01DK127991"
+        },
+        {
+          "id": "7R01DK127991-02",
+          "title": "Adaptive Mechanisms Responsible for Weight Regain in Youth with Obesity and the Influence of Sex",
+          "role": "Contact PI",
+          "amount": 716321,
+          "startDate": "2023-06-01",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10863048",
+          "coreProjectNum": "R01DK127991"
+        },
+        {
+          "id": "1R01DK127991-01A1",
+          "title": "Adaptive Mechanisms Responsible for Weight Regain in Youth with Obesity and the Influence of Sex",
+          "role": "Contact PI",
+          "amount": 691847,
+          "startDate": "2022-01-01",
+          "endDate": "2022-12-31",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10363405",
+          "coreProjectNum": "R01DK127991"
+        },
+        {
+          "id": "5F32HL127851-02",
+          "title": "Longitudinal assessment of novel biomarkers for predicting cardiovascular disease in youth",
+          "role": "Contact PI",
+          "amount": 8181,
+          "startDate": "2015-06-01",
+          "endDate": "2016-06-29",
+          "fiscalYear": 2016,
+          "url": "https://reporter.nih.gov/project-details/9109408",
+          "coreProjectNum": "F32HL127851"
+        },
+        {
+          "id": "1F32HL127851-01",
+          "title": "Longitudinal assessment of novel biomarkers for predicting cardiovascular disease in youth",
+          "role": "Contact PI",
+          "amount": 52406,
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31",
+          "fiscalYear": 2015,
+          "url": "https://reporter.nih.gov/project-details/8903870",
+          "coreProjectNum": "F32HL127851"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-9309-8208",
+      "name": "Megan Schmit",
+      "foreName": "Megan",
+      "lastName": "Schmit",
+      "orcid": "0000-0002-9309-8208",
+      "projectTitle": "The role of Mcm10 in NK cell deficiency",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-0911-2394",
+      "name": "Yuting Shan",
+      "foreName": "Yuting",
+      "lastName": "Shan",
+      "orcid": "0000-0003-0911-2394",
+      "projectTitle": "How sex differences in cancer treatment response and survival outcome can be explained by intratumoral microorganism: from pharmacology model to EHR data",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-josh-shirley",
+      "name": "Josh Shirley",
+      "foreName": "Josh",
+      "lastName": "Shirley",
+      "orcid": "",
+      "projectTitle": "Detection of Bacterial Pathogens and ?-Lactamases in Cystic Fibrosis Patient Samples Using Chemical Probes and Flow Cytometry as a Novel Diagnostic Technique",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-1184-4909",
+      "name": "Ana Silva",
+      "foreName": "Ana",
+      "lastName": "Silva",
+      "orcid": "0000-0002-1184-4909",
+      "projectTitle": "Understanding inflammatory and neurodegenerative mechanisms in post COVID-19 syndrome (long COVID) through the integration of multimodal neuroimaging and proteomics",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-brent-sorenson",
+      "name": "Brent Sorenson",
+      "foreName": "Brent",
+      "lastName": "Sorenson",
+      "orcid": "",
+      "projectTitle": "Tumor-targeted reduction of hyopxia-inducible factor in oral carcinoma by calprotectin",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2012-06-01",
+          "endDate": "2014-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-1038-2156",
+      "name": "Anja Srienc",
+      "foreName": "Anja",
+      "lastName": "Srienc",
+      "orcid": "0000-0003-1038-2156",
+      "projectTitle": "Cortical Spreading Depression as a Biomarker of Brain Injury During Neurosurgery",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": [
+        {
+          "id": "1F32NS124837-01A1",
+          "title": "Diffuse Optical Tomography for Identifying Early Complicationsof Aneurysmal Subarachnoid Hemorrhage",
+          "role": "Contact PI",
+          "amount": 59682,
+          "startDate": "2022-08-01",
+          "endDate": "2023-06-30",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10508982",
+          "coreProjectNum": "F32NS124837"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0002-1783-3362",
+      "name": "Rebekah Summers",
+      "foreName": "Rebekah",
+      "lastName": "Summers",
+      "orcid": "0000-0002-1783-3362",
+      "projectTitle": "Compensatory neuroplasticity of the motor system in people with idiopathic REM sleep behavior disorder: a harbinger of Parkinson's disease?",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-9381-6903",
+      "name": "Boguang Sun",
+      "foreName": "Boguang",
+      "lastName": "Sun",
+      "orcid": "0000-0001-9381-6903",
+      "projectTitle": "Optimizing the Identification and Prediction of Statin Intolerance to Improve Statin Adherence Using Natural Language Processing and Machine Learning",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2022-08-01",
+          "endDate": "2023-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-9188-4280",
+      "name": "Alena Svatkova",
+      "foreName": "Alena",
+      "lastName": "Svatkova",
+      "orcid": "0000-0002-9188-4280",
+      "projectTitle": "Revealing the Core of White Matter Alteration and Cognitive Deficits in Mucopolysaccharidosis Type 2",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-2123-5824",
+      "name": "Brian Sweis",
+      "foreName": "Brian",
+      "lastName": "Sweis",
+      "orcid": "0000-0002-2123-5824",
+      "projectTitle": "Translational approach to resolve neurobiologically distinct decision-making dysfunctions in addiction",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5R01MH136230-03",
+          "title": "Neuroeconomic mechanisms of counterfactual thinking",
+          "role": "Contact PI",
+          "amount": 757776,
+          "startDate": "2024-07-01",
+          "endDate": "2029-01-31",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11321287",
+          "coreProjectNum": "R01MH136230"
+        },
+        {
+          "id": "5R01MH136230-02",
+          "title": "Neuroeconomic mechanisms of counterfactual thinking",
+          "role": "Contact PI",
+          "amount": 843089,
+          "startDate": "2024-07-01",
+          "endDate": "2029-01-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11126710",
+          "coreProjectNum": "R01MH136230"
+        },
+        {
+          "id": "1R01MH136230-01",
+          "title": "Neuroeconomic mechanisms of counterfactual thinking",
+          "role": "Contact PI",
+          "amount": 827454,
+          "startDate": "2024-07-01",
+          "endDate": "2029-01-31",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10872413",
+          "coreProjectNum": "R01MH136230"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-elizabeth-thompson",
+      "name": "Elizabeth Thompson",
+      "foreName": "Elizabeth",
+      "lastName": "Thompson",
+      "orcid": "",
+      "projectTitle": "Gene therapy for Fanconi anemia using Cas9/CRISPR-mediated gene targeting",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-8510-8667",
+      "name": "German Velez Reyes",
+      "foreName": "German",
+      "lastName": "Velez Reyes",
+      "orcid": "0000-0001-8510-8667",
+      "projectTitle": "A 3D-Bioprinted Human Alveolar Model to Investigate the Pathogenesis of Idiopathic Pulmonary Fibrosis",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0006-9473-0160",
+      "name": "Kenneth Vetter",
+      "foreName": "Kenneth",
+      "lastName": "Vetter",
+      "orcid": "0009-0006-9473-0160",
+      "projectTitle": "The Impact of Menopause and Glymphatic Dysfunction on Alzheimer’s Pathogenesis",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2026-07-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-4244-0314",
+      "name": "Diana Wallin",
+      "foreName": "Diana",
+      "lastName": "Wallin",
+      "orcid": "0000-0003-4244-0314",
+      "projectTitle": "The effect of recombinant human erythropoietin (RhEpo) therapy on the hippocampus of anemic neonatal mice",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": [
+        {
+          "id": "5F31NS089093-03",
+          "title": "Differential effects of phlebotomy-induced anemia on regional brain metabolism",
+          "role": "Contact PI",
+          "amount": 13144,
+          "startDate": "2015-06-15",
+          "endDate": "2017-11-10",
+          "fiscalYear": 2017,
+          "url": "https://reporter.nih.gov/project-details/9275049",
+          "coreProjectNum": "F31NS089093"
+        },
+        {
+          "id": "5F31NS089093-02",
+          "title": "Differential effects of phlebotomy-induced anemia on regional brain metabolism",
+          "role": "Contact PI",
+          "amount": 29731,
+          "startDate": "2015-06-15",
+          "endDate": "2017-12-14",
+          "fiscalYear": 2016,
+          "url": "https://reporter.nih.gov/project-details/9095853",
+          "coreProjectNum": "F31NS089093"
+        },
+        {
+          "id": "1F31NS089093-01A1",
+          "title": "Differential effects of phlebotomy-induced anemia on regional brain metabolism",
+          "role": "Contact PI",
+          "amount": 29275,
+          "startDate": "2015-06-15",
+          "endDate": "2017-08-31",
+          "fiscalYear": 2015,
+          "url": "https://reporter.nih.gov/project-details/8905258",
+          "coreProjectNum": "F31NS089093"
+        }
+      ]
+    },
+    {
+      "id": "t-scholar-0000-0003-4627-8625",
+      "name": "Shuo Wang",
+      "foreName": "Shuo",
+      "lastName": "Wang",
+      "orcid": "0000-0003-4627-8625",
+      "projectTitle": "Does cytomegalovirus (CMV) infection contribute to ethno-racial and socioeconomic disparities in health outcomes among cancer survivors?",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-6396-047x",
+      "name": "Dechen Wangmo",
+      "foreName": "Dechen",
+      "lastName": "Wangmo",
+      "orcid": "0000-0001-6396-047X",
+      "projectTitle": "The role of tumor cell intrinsic factors in colorectal cancer immune evasion",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-07-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-tonya-ward",
+      "name": "Tonya Ward",
+      "foreName": "Tonya",
+      "lastName": "Ward",
+      "orcid": "",
+      "projectTitle": "Infant Fungal Microbiome and Allergic Disease Development",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2015-06-01",
+          "endDate": "2017-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0002-3848-1965",
+      "name": "Elizabeth Wash",
+      "foreName": "Elizabeth",
+      "lastName": "Wash",
+      "orcid": "0009-0002-3848-1965",
+      "projectTitle": "Large-scale characterization of antifungal resistance in clinical isolates of Candida species",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-4506-1478",
+      "name": "Rebecca Watry",
+      "foreName": "Rebecca",
+      "lastName": "Watry",
+      "orcid": "0000-0002-4506-1478",
+      "projectTitle": "Affective Symptoms and QoL in Persons with Subjective Cognitive Decline and The Impact of Aerobic Exercise: A Mixed Methods Study",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2024-09-01",
+          "endDate": ""
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0002-1567-1320",
+      "name": "Alexa Weingarden",
+      "foreName": "Alexa",
+      "lastName": "Weingarden",
+      "orcid": "0000-0002-1567-1320",
+      "projectTitle": "Bacterial bile acid metabolism in fecal transplantation of Clostridium difficile infection",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2013-06-01",
+          "endDate": "2015-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0009-0004-3589-2907",
+      "name": "Sophia Wenthe",
+      "foreName": "Sophia",
+      "lastName": "Wenthe",
+      "orcid": "0009-0004-3589-2907",
+      "projectTitle": "Developing an Engineered Induced Pluripotent Stem Cell-Derived 3D Model of Osteosarcoma",
+      "programs": [
+        "T32"
+      ],
+      "programAssociations": [
+        {
+          "program": "T32",
+          "startDate": "2025-04-01",
+          "endDate": "2027-03-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-andrea-wolf",
+      "name": "Andrea Wolf",
+      "foreName": "Andrea",
+      "lastName": "Wolf",
+      "orcid": "",
+      "projectTitle": "Formulation Optimization of a Low-Volume Resuscitation Fluid for Hemorrhagic Shock",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2014-10-01",
+          "endDate": "2016-09-30"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0001-6399-4397",
+      "name": "Serena Xiong",
+      "foreName": "Serena",
+      "lastName": "Xiong",
+      "orcid": "0000-0001-6399-4397",
+      "projectTitle": "Moving Human Papillomavirus (HPV) Self-Sampling into Primary Care Clinics: A Pre-Implementation Study to Address Cervical Cancer Screening Inequities in Minnesota",
+      "programs": [
+        "TL1"
+      ],
+      "programAssociations": [
+        {
+          "program": "TL1",
+          "startDate": "2020-08-01",
+          "endDate": "2022-05-31"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-4220-0919",
+      "name": "Zhou Ye",
+      "foreName": "Zhou",
+      "lastName": "Ye",
+      "orcid": "0000-0003-4220-0919",
+      "projectTitle": "Development of an Antibiofilm Resorbable Membrane for Treating Peri-Implantitis",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2019-01-07",
+          "endDate": "2021-01-06"
+        }
+      ],
+      "grants": []
+    },
+    {
+      "id": "t-scholar-0000-0003-3716-9021",
+      "name": "Lusi Zhang",
+      "foreName": "Lusi",
+      "lastName": "Zhang",
+      "orcid": "0000-0003-3716-9021",
+      "projectTitle": "Real-world utilization and impact of psychiatric pharmacogenomic testing in a large health system",
+      "programs": [
+        "TRDP"
+      ],
+      "programAssociations": [
+        {
+          "program": "TRDP",
+          "startDate": "2024-07-01",
+          "endDate": "2026-06-30"
+        }
+      ],
+      "grants": []
+    }
+  ]
+}

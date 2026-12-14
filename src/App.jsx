@@ -18,6 +18,7 @@ import {
 
 const PUBLICATIONS_URL = `${import.meta.env.BASE_URL}data/publications.json`;
 const SCHOLARS_URL = `${import.meta.env.BASE_URL}data/scholars.json`;
+const TRAINEE_GRANTS_URL = `${import.meta.env.BASE_URL}data/trainee-grants.json`;
 const GRANTS_URL = `${import.meta.env.BASE_URL}data/grants.json`;
 
 const normalize = (value) => value.toLowerCase();
@@ -1378,6 +1379,22 @@ const NetworkGraph = ({
   );
 };
 
+const tabs = {
+  publications: 'Publications',
+  scholars: 'T Scholars',
+  collaboration: 'Collaboration',
+  grants: 'Grants',
+  'trainee-grants': 'Trainee Grants'
+};
+
+const setTabParam = (url, tab) => {
+  if (tab === 'publications') {
+    url.searchParams.delete('tab');
+  } else {
+    url.searchParams.set('tab', tab);
+  }
+};
+
 export default function App() {
   const [pubData, setPubData] = useState({
     updated: '',
@@ -1385,7 +1402,7 @@ export default function App() {
     source: '',
     faculty: []
   });
-  const [grantData, setGrantData] = useState({
+  const [facultyGrantData, setFacultyGrantData] = useState({
     updated: '',
     updatedAt: '',
     source: '',
@@ -1399,20 +1416,13 @@ export default function App() {
   });
   const [pubStatus, setPubStatus] = useState('loading');
   const [scholarStatus, setScholarStatus] = useState('loading');
-  const [grantStatus, setGrantStatus] = useState('loading');
+  const [facultyGrantStatus, setFacultyGrantStatus] = useState('loading');
+  const [traineeGrantData, setTraineeGrantData] = useState({ faculty: [] });
+  const [traineeGrantStatus, setTraineeGrantStatus] = useState('loading');
   const [tab, setTab] = useState(() => {
     const params = new URLSearchParams(window.location.search);
     const tabParam = params.get('tab');
-    if (tabParam === 'grants') {
-      return 'grants';
-    }
-    if (tabParam === 'collaboration') {
-      return 'collaboration';
-    }
-    if (tabParam === 'scholars') {
-      return 'scholars';
-    }
-    return 'publications';
+    return Object.hasOwn(tabs, tabParam) ? tabParam : 'publications';
   });
   const [query, setQuery] = useState('');
   const [yearMin, setYearMin] = useState('');
@@ -1458,10 +1468,15 @@ export default function App() {
   const collaborationHighlightsRef = useRef(null);
 
   const isPublications = tab === 'publications';
-  const isScholars = tab === 'scholars';
-  const isGrants = tab === 'grants';
+  const isTraineeGrants = tab === 'trainee-grants';
+  const isScholars = tab === 'scholars' || isTraineeGrants;
+  const isGrants = tab === 'grants' || isTraineeGrants;
+  const grantData = isScholars ? traineeGrantData : facultyGrantData;
+  const grantStatus = isScholars ? traineeGrantStatus : facultyGrantStatus;
+  const grantUrl = isScholars ? TRAINEE_GRANTS_URL : GRANTS_URL;
+  const grantExportName = isScholars ? 'trainee-grants' : 'grants';
   const isCollaboration = tab === 'collaboration';
-  const isPublicationDashboard = isPublications || isScholars;
+  const isPublicationDashboard = isPublications || tab === 'scholars';
   const isPublicationView = isPublicationDashboard || isCollaboration;
   const publicationData = isScholars ? scholarData : pubData;
   const publicationStatus = isScholars ? scholarStatus : pubStatus;
@@ -1491,10 +1506,12 @@ export default function App() {
 
   const handleTabChange = (nextTab) => {
     const crossingScholarBoundary =
-      (nextTab === 'scholars') !== isScholars;
+      ['scholars', 'trainee-grants'].includes(nextTab) !== isScholars;
     if (crossingScholarBoundary) {
       setQuery('');
       setProgramFilters([]);
+      setGrantTypeFilters([]);
+      setHiddenGrantTypes({});
       setOpenId(null);
       setSelectedFacultyId('');
       setChartSelections({
@@ -1513,15 +1530,7 @@ export default function App() {
       url.searchParams.delete('name');
       url.searchParams.delete('researcher');
     }
-    if (nextTab === 'grants') {
-      url.searchParams.set('tab', 'grants');
-    } else if (nextTab === 'collaboration') {
-      url.searchParams.set('tab', 'collaboration');
-    } else if (nextTab === 'scholars') {
-      url.searchParams.set('tab', 'scholars');
-    } else {
-      url.searchParams.delete('tab');
-    }
+    setTabParam(url, nextTab);
     window.history.replaceState({}, '', url.toString());
   };
 
@@ -1560,7 +1569,8 @@ export default function App() {
         await Promise.all([
           loadDataset(PUBLICATIONS_URL, setPubData, setPubStatus, background),
           loadDataset(SCHOLARS_URL, setScholarData, setScholarStatus, background),
-          loadDataset(GRANTS_URL, setGrantData, setGrantStatus, background)
+          loadDataset(GRANTS_URL, setFacultyGrantData, setFacultyGrantStatus, background),
+          loadDataset(TRAINEE_GRANTS_URL, setTraineeGrantData, setTraineeGrantStatus, background)
         ]);
       } finally {
         refreshing = false;
@@ -1627,15 +1637,7 @@ export default function App() {
   const handleCopyLink = async (member) => {
     const url = new URL(window.location.href);
     url.searchParams.set('faculty', member.id);
-    if (tab === 'grants') {
-      url.searchParams.set('tab', 'grants');
-    } else if (tab === 'collaboration') {
-      url.searchParams.set('tab', 'collaboration');
-    } else if (tab === 'scholars') {
-      url.searchParams.set('tab', 'scholars');
-    } else {
-      url.searchParams.delete('tab');
-    }
+    setTabParam(url, tab);
     const link = url.toString();
 
     try {
@@ -1665,15 +1667,7 @@ export default function App() {
     setSelectedFacultyId(memberId);
     const url = new URL(window.location.href);
     url.searchParams.set('faculty', memberId);
-    if (tab === 'grants') {
-      url.searchParams.set('tab', 'grants');
-    } else if (tab === 'collaboration') {
-      url.searchParams.set('tab', 'collaboration');
-    } else if (tab === 'scholars') {
-      url.searchParams.set('tab', 'scholars');
-    } else {
-      url.searchParams.delete('tab');
-    }
+    setTabParam(url, tab);
     window.history.replaceState({}, '', url.toString());
     window.requestAnimationFrame(() => {
       profileRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1684,15 +1678,7 @@ export default function App() {
     setSelectedFacultyId('');
     const url = new URL(window.location.href);
     url.searchParams.delete('faculty');
-    if (tab === 'grants') {
-      url.searchParams.set('tab', 'grants');
-    } else if (tab === 'collaboration') {
-      url.searchParams.set('tab', 'collaboration');
-    } else if (tab === 'scholars') {
-      url.searchParams.set('tab', 'scholars');
-    } else {
-      url.searchParams.delete('tab');
-    }
+    setTabParam(url, tab);
     window.history.replaceState({}, '', url.toString());
   };
 
@@ -1780,15 +1766,7 @@ export default function App() {
     url.searchParams.delete('faculty');
     url.searchParams.delete('name');
     url.searchParams.delete('researcher');
-    if (tab === 'grants') {
-      url.searchParams.set('tab', 'grants');
-    } else if (tab === 'collaboration') {
-      url.searchParams.set('tab', 'collaboration');
-    } else if (tab === 'scholars') {
-      url.searchParams.set('tab', 'scholars');
-    } else {
-      url.searchParams.delete('tab');
-    }
+    setTabParam(url, tab);
     window.history.replaceState({}, '', url.toString());
   };
 
@@ -1863,6 +1841,7 @@ export default function App() {
         member.name,
         formatFacultyListName(member),
         member.department,
+        member.projectTitle,
         ...(member.areas || []),
         ...(member.programs || []),
         ...pubsInRange.map((pub) => `${pub.title} ${pub.journal}`)
@@ -1917,6 +1896,7 @@ export default function App() {
         member.name,
         formatFacultyListName(member),
         member.department,
+        member.projectTitle,
         ...(member.areas || []),
         ...(member.programs || []),
         ...grants.map(
@@ -2062,32 +2042,30 @@ export default function App() {
       });
     });
 
-    if (!isScholars) {
-      grantData.faculty.forEach((member) => {
-        const existing = map.get(member.id) || {
-          id: member.id,
-          name: member.name,
-          department: member.department,
-          projectTitle: '',
-          orcid: '',
-          publications: [],
-          grants: [],
-          programAssociations: []
-        };
-        existing.name = existing.name || member.name;
-        existing.department = existing.department || member.department;
-        existing.grants = member.grants || [];
-        const associations = [
-          ...(existing.programAssociations || []),
-          ...(member.programAssociations || [])
-        ];
-        existing.programAssociations = dedupeAssociations(associations);
-        map.set(member.id, existing);
-      });
-    }
+    grantData.faculty.forEach((member) => {
+      const existing = map.get(member.id) || {
+        id: member.id,
+        name: member.name,
+        department: member.department,
+        projectTitle: member.projectTitle || '',
+        orcid: member.orcid || '',
+        publications: [],
+        grants: [],
+        programAssociations: []
+      };
+      existing.name = existing.name || member.name;
+      existing.department = existing.department || member.department;
+      existing.grants = member.grants || [];
+      const associations = [
+        ...(existing.programAssociations || []),
+        ...(member.programAssociations || [])
+      ];
+      existing.programAssociations = dedupeAssociations(associations);
+      map.set(member.id, existing);
+    });
 
     return map;
-  }, [publicationData.faculty, grantData.faculty, isScholars]);
+  }, [publicationData.faculty, grantData.faculty]);
 
   const selectedFacultyProfile = useMemo(() => {
     if (!selectedFacultyId) {
@@ -2696,13 +2674,13 @@ export default function App() {
         ? `Total awarded: ${formatCurrency(totalAmount)}`
         : `Awards counted: ${awardCount}`,
       hasGrantAmounts ? `Awards counted: ${awardCount}` : null,
-      `Top faculty: ${joinComma(topFaculty)}`
+      `Top ${isScholars ? 'trainees' : 'faculty'}: ${joinComma(topFaculty)}`
     ].filter(Boolean);
     return {
       title: `Fiscal year ${year}`,
       lines
     };
-  }, [chartSelections.grantYear, filteredGrants, grantYearSeries, hasGrantAmounts]);
+  }, [isScholars, chartSelections.grantYear, filteredGrants, grantYearSeries, hasGrantAmounts]);
 
   const grantTypeDetail = useMemo(() => {
     const selection = chartSelections.grantType;
@@ -2727,10 +2705,10 @@ export default function App() {
       lines: [
         `Grants in view: ${formatCompactNumber(count)}`,
         `Share of total: ${formatPercent(count / grantTypeTotal)}`,
-        `Top faculty: ${joinComma(topFaculty)}`
+        `Top ${isScholars ? 'trainees' : 'faculty'}: ${joinComma(topFaculty)}`
       ]
     };
-  }, [chartSelections.grantType, filteredGrants, grantTypeTotal, grantTypeSegments]);
+  }, [isScholars, chartSelections.grantType, filteredGrants, grantTypeTotal, grantTypeSegments]);
 
   const grantTopDetail = useMemo(() => {
     const selection = chartSelections.grantTop;
@@ -2820,19 +2798,21 @@ export default function App() {
         ? 'scholar publications'
         : 'publications';
   const activeFile = isGrants
-    ? 'public/data/grants.json'
+    ? `public/data/${grantExportName}.json`
     : isScholars
       ? 'public/data/scholars.json'
       : 'public/data/publications.json';
   const heroTitle = isGrants
-    ? 'Faculty Grant Dashboard'
+    ? isTraineeGrants ? 'Trainee Grant Dashboard' : 'Faculty Grant Dashboard'
     : isCollaboration
       ? 'Faculty Collaboration Dashboard'
       : isScholars
         ? 'T Scholar Publication Dashboard'
         : 'Faculty Publication Dashboard';
   const heroLead = isGrants
-    ? 'Review NIH RePORTER grants tied to CTSI faculty and track award amounts across the program.'
+    ? isTraineeGrants
+      ? 'Explore NIH RePORTER projects that began on or after each TRDP, TL1, or T32 trainee’s funding start date. Matches use investigator names and listed institutions.'
+      : 'Review NIH RePORTER grants tied to CTSI faculty and track award amounts across the program.'
     : isCollaboration
       ? 'Map co-authorship ties between CTSI faculty and surface shared publication activity.'
       : isScholars
@@ -2907,8 +2887,8 @@ export default function App() {
     const filterHeaders = ['Filter: Search', 'Filter: Programs', 'Filter: Grant Types'];
     const filterValues = getGrantFilterValues();
     const headers = [
-      'Faculty',
-      'Affiliation',
+      participantLabel,
+      isScholars ? 'Funding Start' : 'Affiliation',
       'Programs',
       'Grant Types',
       'Grants',
@@ -2923,7 +2903,7 @@ export default function App() {
       }, '');
       return [
         member.name || '',
-        member.department || '',
+        isScholars ? member.programAssociations[0]?.startDate : member.department || '',
         joinList(member.programs || []),
         joinList(member.grantTypes || []),
         member.grantCount ?? 0,
@@ -2933,7 +2913,7 @@ export default function App() {
       ];
     });
     downloadCsv(
-      buildExportFilename('grants', grantData.updated),
+      buildExportFilename(grantExportName, grantData.updated),
       headers,
       rows
     );
@@ -3005,8 +2985,8 @@ export default function App() {
     const filterHeaders = ['Filter: Search', 'Filter: Programs', 'Filter: Grant Types'];
     const filterValues = getGrantFilterValues();
     const headers = [
-      'Faculty',
-      'Affiliation',
+      participantLabel,
+      isScholars ? 'Funding Start' : 'Affiliation',
       'Programs',
       'Grant Type',
       'Group Number',
@@ -3026,7 +3006,7 @@ export default function App() {
         const summary = summarizeGrantAwards(group.awards);
         return [
           member.name || '',
-          member.department || '',
+          isScholars ? member.programAssociations[0]?.startDate : member.department || '',
           joinList(member.programs || []),
           group.type || '—',
           group.coreNumber || '—',
@@ -3046,7 +3026,7 @@ export default function App() {
       })
     );
     downloadCsv(
-      buildExportFilename('grants-detailed', grantData.updated),
+      buildExportFilename(`${grantExportName}-detailed`, grantData.updated),
       headers,
       rows
     );
@@ -3120,50 +3100,20 @@ export default function App() {
     <main className="page">
       <div className="topbar">
         <div className="tabs" role="tablist" aria-label="Dashboard sections">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={isPublications}
-            aria-controls="tab-panel-publications"
-            id="tab-publications"
-            className={`tab ${isPublications ? 'is-active' : ''}`}
-            onClick={() => handleTabChange('publications')}
-          >
-            Publications
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={isScholars}
-            aria-controls="tab-panel-scholars"
-            id="tab-scholars"
-            className={`tab ${isScholars ? 'is-active' : ''}`}
-            onClick={() => handleTabChange('scholars')}
-          >
-            T Scholars
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={isCollaboration}
-            aria-controls="tab-panel-collaboration"
-            id="tab-collaboration"
-            className={`tab ${isCollaboration ? 'is-active' : ''}`}
-            onClick={() => handleTabChange('collaboration')}
-          >
-            Collaboration
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={isGrants}
-            aria-controls="tab-panel-grants"
-            id="tab-grants"
-            className={`tab ${isGrants ? 'is-active' : ''}`}
-            onClick={() => handleTabChange('grants')}
-          >
-            Grants
-          </button>
+          {Object.entries(tabs).map(([key, label]) => (
+            <button
+              key={key}
+              type="button"
+              role="tab"
+              aria-selected={tab === key}
+              aria-controls={`tab-panel-${key}`}
+              id={`tab-${key}`}
+              className={`tab ${tab === key ? 'is-active' : ''}`}
+              onClick={() => handleTabChange(key)}
+            >
+              {label}
+            </button>
+          ))}
         </div>
       </div>
       <header className="hero">
@@ -3249,7 +3199,7 @@ export default function App() {
         <div className="hero-actions">
           <a
             className="button"
-            href={isGrants ? GRANTS_URL : isScholars ? SCHOLARS_URL : PUBLICATIONS_URL}
+            href={isGrants ? grantUrl : isScholars ? SCHOLARS_URL : PUBLICATIONS_URL}
             target="_blank"
             rel="noreferrer"
           >
@@ -3290,8 +3240,8 @@ export default function App() {
         </div>
         {isGrants ? (
           <p className="muted">
-            Overall totals and fiscal-year charts count shared awards once.
-            Faculty totals and CSV exports may overlap.
+            Overall totals and fiscal-year charts count shared awards once.{' '}
+            {participantLabel} totals and CSV exports may overlap.
           </p>
         ) : null}
       </header>
@@ -3480,12 +3430,13 @@ export default function App() {
                   {selectedFacultyProfile.programAssociations[0]?.program || '—'}
                 </strong>
               </div>
-            ) : (
+            ) : null}
+            {grantStatus === 'ready' ? (
               <div>
                 <span className="label">Grant Awards</span>
                 <strong>{selectedFacultyProfile.grants.length}</strong>
               </div>
-            )}
+            ) : null}
             <div>
               <span className="label">
                 {isScholars ? 'Funding start' : 'Program Associations'}
@@ -3552,7 +3503,7 @@ export default function App() {
                 <div className="chart-empty">No publication trend data.</div>
               )}
             </ChartCard>
-            {!isScholars ? (
+            {grantStatus === 'ready' ? (
               <>
                 <ChartCard
                   title="Grant Timeline"
@@ -3717,7 +3668,7 @@ export default function App() {
                 <p className="muted">No publications available.</p>
               )}
             </div>
-            {!isScholars ? (
+            {grantStatus === 'ready' ? (
               <div className="faculty-profile-block">
                 <h3>Grant Awards</h3>
                 {selectedFacultyProfile.grants.length ? (
@@ -4288,18 +4239,18 @@ export default function App() {
                 )}
               </ChartCard>
               <ChartCard
-                title="Top Funded Faculty"
+                title={isScholars ? 'Top Funded Trainees' : 'Top Funded Faculty'}
                 subtitle="Highest totals in the current view"
                 onDownloadSvg={() =>
                   downloadSvg(
                     grantTopRef.current,
-                    buildChartFilename('top-funded-faculty', activeData.updated, 'svg')
+                    buildChartFilename(isScholars ? 'top-funded-trainees' : 'top-funded-faculty', activeData.updated, 'svg')
                   )
                 }
                 onDownloadPng={() =>
                   downloadPng(
                     grantTopRef.current,
-                    buildChartFilename('top-funded-faculty', activeData.updated, 'png')
+                    buildChartFilename(isScholars ? 'top-funded-trainees' : 'top-funded-faculty', activeData.updated, 'png')
                   )
                 }
                 actionsDisabled={!hasGrantTop}
@@ -4317,7 +4268,7 @@ export default function App() {
                   <BarChart
                     id={{ name: 'grant-top', ref: grantTopRef }}
                     data={topGrantFaculty}
-                    ariaLabel="Top funded faculty"
+                    ariaLabel={isScholars ? 'Top funded trainees' : 'Top funded faculty'}
                     valueFormatter={hasGrantAmounts ? formatCompactCurrency : formatCompactNumber}
                     labelFormatter={(label) => truncateLabel(label, 8)}
                     onSelect={handleSelectTopFaculty}
@@ -4639,15 +4590,15 @@ export default function App() {
         <>
           <section
             className="table-wrap"
-            id="tab-panel-grants"
+            id={`tab-panel-${tab}`}
             role="tabpanel"
-            aria-labelledby="tab-grants"
+            aria-labelledby={`tab-${tab}`}
           >
             <table className="table">
               <thead>
                 <tr>
-                  <th>Faculty (Last, First)</th>
-                  <th>Affiliation</th>
+                  <th>{participantLabel} (Last, First)</th>
+                  <th>{isScholars ? 'Funding start' : 'Affiliation'}</th>
                   <th>Programs</th>
                   <th>Grant Type</th>
                   <th className="num">Grants</th>
@@ -4704,7 +4655,7 @@ export default function App() {
                             </button>
                           </div>
                         </td>
-                        <td>{member.department}</td>
+                        <td>{isScholars ? formatDate(member.programAssociations[0]?.startDate) : member.department}</td>
                         <td>
                           {member.programs?.length ? (
                             <div className="program-list">
