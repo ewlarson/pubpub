@@ -1,3 +1,5 @@
+import { CHART_COLORS } from './chart-colors.js';
+
 export const extractCoreGrantNumber = (value) => {
   if (!value) {
     return '';
@@ -123,7 +125,6 @@ export const summarizeGrantPortfolio = (faculty) => {
 
 // Fixed reporting categories; retain the existing K99/R00 project grouping.
 export const GRANT_MIX_TYPES = ['R01', 'R21', 'R03', 'K01', 'K08', 'K23', 'K99', 'Other'];
-const GRANT_MIX_COLORS = ['#1f5ca7', '#2f8bc1', '#2aa58b', '#f0b429', '#ee6c4d', '#7c8f3b', '#8856a7', '#687780'];
 
 export const getGrantMixType = (type) => {
   const label = type === 'K99/R00' ? 'K99' : type;
@@ -138,7 +139,7 @@ export const buildGrantMixSegments = (typeCounts) => {
     counts.set(category, counts.get(category) + value);
   }
   return GRANT_MIX_TYPES.map((label, index) => ({
-    label, value: counts.get(label), color: GRANT_MIX_COLORS[index]
+    label, value: counts.get(label), color: CHART_COLORS[index]
   }));
 };
 

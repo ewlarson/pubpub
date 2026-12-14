@@ -108,19 +108,28 @@ export async function ncbiGetText(url, params, { maxRetries = 8 } = {}) {
   throw new Error('NCBI request failed after retries');
 }
 
-export async function fetchPmids(term, email, tool, apiKey) {
+export async function fetchPmids(term, email, tool, apiKey, { requireComplete = false } = {}) {
   const params = {
     db: 'pubmed',
     term,
     retmode: 'json',
-    retmax: 500,
+    retmax: requireComplete ? 9999 : 500,
     tool,
     email,
     api_key: apiKey
   };
 
   const data = await ncbiGetJson(ESEARCH_URL, params);
-  return data.esearchresult?.idlist ?? [];
+  const result = data.esearchresult;
+  if (requireComplete) {
+    if (!Array.isArray(result?.idlist) || result.errorlist?.fieldsnotfound?.length) {
+      throw new Error('Invalid PubMed search response');
+    }
+    if (Number(result.count) > result.idlist.length) {
+      throw new Error(`Incomplete PubMed search: received ${result.idlist.length} of ${result.count} IDs`);
+    }
+  }
+  return result?.idlist ?? [];
 }
 
 export async function fetchSummaries(pmids, email, tool, apiKey) {

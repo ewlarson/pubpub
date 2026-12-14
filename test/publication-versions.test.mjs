@@ -67,9 +67,14 @@ test('summary counts, years, journals and coauthors derive from the retained ver
 test('checked-in scholar correction matches the version policy and consistent counts', async () => {
   const dataset = JSON.parse(await readFile(new URL('../public/data/scholars.json', import.meta.url)));
   const rawls = dataset.faculty.find((p) => p.id === before.id);
-  assert.deepEqual(rawls.publications, preferPublishedVersions(candidates));
+  // Nightly PubMed refreshes can enrich metadata and add new articles.
+  const fixtureIds = new Set(candidates.map(p => p.id));
+  const versions = articles => articles.filter(p => fixtureIds.has(p.id)).map(p => ({
+    id: p.id, preprints: (p.preprintVersions || []).map(version => version.id)
+  })).sort((a, b) => a.id.localeCompare(b.id));
+  assert.deepEqual(versions(rawls.publications), versions(preferPublishedVersions(candidates)));
   assert.deepEqual(rawls.authorCounts, buildAuthorCounts(rawls.publications));
-  assert.equal(rawls.signals.positive.count, 6);
+  assert.equal(rawls.signals.positive.count, rawls.publications.length);
 });
 
 test('real scholar and faculty refreshes plus offline export repeatedly count the journal version once', async () => {

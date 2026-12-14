@@ -21,8 +21,16 @@ Run the same code-quality checks used by CI:
 npm run check
 ```
 
-The combined check runs ESLint, the test suite, and a production build. You can
-also run `npm run lint`, `npm test`, or `npm run build` separately.
+Use Node.js 24 as in CI, or Node.js 22.15+ for the test loader. The combined
+check runs ESLint, the test suite with coverage, and a production build.
+
+- `npm test` runs the tests without instrumentation.
+- `npm run coverage` runs the tests and requires 80% overall line coverage.
+  Open `coverage/index.html` to inspect uncovered lines and branches.
+  Istanbul counts all JS, JSX and MJS files in `src/` and `scripts/`, including
+  unimported modules and data builds invoked in child processes.
+- The React tests use jsdom and local fixtures. PNG tests check drawing calls
+  and dimensions with a mocked canvas. They do not compare rendered pixels.
 
 Preview the production build locally:
 
@@ -32,13 +40,13 @@ npm run preview
 
 ## CSV exports
 
-On the Grants tab, overall funding and fiscal-year charts count each annual
+On the Faculty Grants tab, overall funding and fiscal-year charts count each annual
 award once across faculty, using its grant ID and fiscal year. Project totals
 and the grant-type chart count unique project groups. Faculty totals and CSV
 exports retain each faculty association, so their amounts may overlap when
 faculty share an award.
 
-On the Grants tab, **Download Detailed CSV** exports one row per faculty member
+On the Faculty Grants tab, **Download Detailed CSV** exports one row per faculty member
 and Group Number, using the same groups as the dashboard. Amount is the sum of
 the group's available annual award amounts; Start Date is the earliest known
 start and End Date is the latest known end. Unknown amounts stay blank-marked
@@ -52,6 +60,7 @@ This project is hosted on GitHub Pages, so runtime data must remain static JSON 
 - `public/data/publications.json`
 - `public/data/scholars.json`
 - `public/data/grants.json`
+- `public/data/trainee-grants.json`
 
 Canonical data now lives in SQLite (`data/pubpub.sqlite`) and build scripts export those
 tables back to static JSON for the frontend.
@@ -79,16 +88,46 @@ PUB_USE_INITIALS=true
 ### Building T scholar publications
 
 The T scholar dashboard is generated from
-`data/CTSI T Scholars - TRDP TL1 T32.csv`. The build uses each valid ORCID as
-the sole author identity and includes publications from the scholar's funding
-start date through the refresh date:
+`data/CTSI T Scholars - TRDP TL1 T32.csv`. The build searches PubMed from each
+scholar's funding start date through the refresh date.
 
 ```bash
 NCBI_EMAIL="you@umn.edu" NCBI_TOOL="ctsi_pubpub" NCBI_API_KEY="..." npm run build:scholars
 ```
 
-Rows without both a valid ORCID and funding start date are reported and
-skipped. No institution or affiliation term is used in scholar PubMed queries.
+The roster's `signature_terms` field holds pipe-separated organizations and
+email identifiers. For this public repository, store email terms as `sha256:`
+followed by the hex SHA-256 digest of the trimmed, lowercased address. Do not
+include contact details in the static exports. RePORTER accepts organization
+terms plus any aliases in Additional Grant Organizations.
+
+An exact ORCID match takes priority regardless of affiliation. When no author
+matches by ORCID, the build checks the full first name and surname against
+each author's own PubMed affiliation records. Middle names and initials after
+a full first name are allowed. At least one listed institution or email must
+match that same author. A different valid ORCID on the author disqualifies
+the fallback when the roster has an ORCID. Full names alone, initials alone
+and coauthor affiliations cannot qualify a paper.
+
+This fallback also covers trainees without a valid ORCID. Rows need a full
+name, a funding start date, and either an ORCID or signature terms. Terms are
+checked locally. The build stops on truncated PubMed searches to avoid
+publishing an incomplete set of matches.
+
+### Trainee Grants
+
+Run `npm run build:trainee-grants` to rebuild `?tab=trainee-grants` from the T
+scholar CSV. RePORTER uses first and last names, so a missing ORCID does
+not prevent a grant search. The search covers the funding start year through
+the current federal fiscal year. Only projects with a known start date from
+the funding start through today qualify, even after training ends.
+
+An exact investigator name must match at the University of Minnesota or one
+of the organizations or aliases from the roster. Use
+RePORTER institution names in this column. A matched RePORTER profile ID can
+also link projects at other institutions. Matches may miss name changes or
+unlisted institutions and should be reviewed for namesakes. The JSON retains
+all eligible trainees. The table and CSVs show those with qualifying grants.
 
 ### Building data from NIH RePORTER
 
@@ -109,9 +148,10 @@ npm run build:data:all
 This runs:
 1. `npm run ingest:faculty` (upsert canonical faculty identities/programs)
 2. `npm run build:data` (PubMed harvest into relational tables)
-3. `npm run build:scholars` (ORCID-only PubMed harvest for TRDP, TL1, and T32 scholars)
+3. `npm run build:scholars` (ORCID and full-name PubMed harvest for TRDP, TL1, and T32 scholars)
 4. `npm run build:grants` (NIH RePORTER harvest into relational tables)
-5. `npm run export:data` (emit the faculty publication and grant JSON files)
+5. `npm run build:trainee-grants` (write the separate trainee grant JSON)
+6. `npm run export:data` (emit the faculty publication and grant JSON files)
 
 Quick data-quality report:
 

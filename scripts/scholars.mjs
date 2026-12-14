@@ -123,7 +123,7 @@ const toIsoDate = (date) =>
 
 const toPubMedDate = (date) => toIsoDate(date).replaceAll('-', '/');
 
-export const parseScholarsCsv = (text) => {
+export const parseScholarsCsv = (text, { forGrants = false } = {}) => {
   const [headerRow = [], ...body] = parseCsv(text);
   const headers = headerRow.map(normalizeHeader);
   const skipped = [];
@@ -140,24 +140,34 @@ export const parseScholarsCsv = (text) => {
 
     const orcid = normalizeOrcid(record.orcid || record.orcid_id);
     const startDate = parseDate(record.funding_start_date);
-    if (!orcid || !startDate) {
-      skipped.push({
-        row: index + 2,
-        name: `${record.first_name || ''} ${record.last_name || ''}`.trim(),
-        reason: !orcid ? 'missing or invalid ORCID' : 'missing or invalid funding start date'
-      });
+    const signatureTerms = [...new Set((record.signature_terms || '')
+      .split('|').map(term => term.trim()).filter(Boolean))];
+    let reason;
+    if (!startDate) reason = 'missing or invalid funding start date';
+    else if (!record.first_name || !record.last_name) reason = 'missing investigator name';
+    else if (!forGrants && !orcid && !signatureTerms.length) reason = 'missing ORCID and signature terms';
+    if (reason) {
+      skipped.push({ row: index + 2, name: `${record.first_name || ''} ${record.last_name || ''}`.trim(), reason });
       return;
     }
 
     const program = normalizeProgram(record.program);
     const endDate = parseDate(record.funding_end_date);
+    const organizations = signatureTerms.filter(term => !term.includes('@') && !term.startsWith('sha256:'));
     scholars.push({
-      id: `t-scholar-${orcid.toLowerCase()}`,
+      id: orcid
+        ? `t-scholar-${orcid.toLowerCase()}`
+        : `t-scholar-${record.first_name}-${record.last_name}`.toLowerCase().replace(/[^a-z0-9-]+/g, '-'),
       name: `${record.first_name || ''} ${record.last_name || ''}`.trim(),
       foreName: record.first_name || '',
       lastName: record.last_name || '',
       orcid,
       program,
+      signatureTerms,
+      grantOrganizations: [
+        ...organizations,
+        ...(record.additional_grant_organizations || '').split('|').filter(Boolean)
+      ],
       projectTitle: record.project_title_research_topic || '',
       startDate,
       endDate
@@ -167,14 +177,21 @@ export const parseScholarsCsv = (text) => {
   return { scholars, skipped };
 };
 
-export const buildScholarQuery = ({ orcid, startDate, endDate }) => {
+export const buildScholarQuery = ({ orcid, foreName, lastName, signatureTerms, startDate, endDate }) => {
   const normalizedOrcid = normalizeOrcid(orcid);
   const start = toPubMedDate(startDate);
   const end = toPubMedDate(endDate);
-  if (!normalizedOrcid || !start || !end) {
-    return '';
+  const clauses = [];
+  if (normalizedOrcid) clauses.push(`${normalizedOrcid}[auid]`);
+  if (signatureTerms?.length && foreName && lastName) {
+    // Include middle names in the candidate search. Check the actual name
+    // and the same author's affiliations locally, never in a paper-wide query.
+    const name = `${lastName} ${foreName}`.replace(/[^\p{L}\p{M} '-]/gu, ' ').trim();
+    clauses.push(`"${name}*"[fau]`);
   }
-  return `${normalizedOrcid}[auid] AND ("${start}"[pdat] : "${end}"[pdat])`;
+  if (!clauses.length || !start || !end) return '';
+  const author = clauses.length === 1 ? clauses[0] : `(${clauses.join(' OR ')})`;
+  return `${author} AND ("${start}"[pdat] : "${end}"[pdat])`;
 };
 
 export const isPublicationOnOrAfter = ({ publicationDate, publicationYear, startDate }) => {
