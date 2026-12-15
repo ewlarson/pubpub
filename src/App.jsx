@@ -1452,6 +1452,11 @@ export default function App() {
   });
   const [hiddenAuthorship, setHiddenAuthorship] = useState({});
   const [hiddenGrantTypes, setHiddenGrantTypes] = useState({});
+  const [collabSource, setCollabSource] = useState(() =>
+    tab === 'collaboration' && new URLSearchParams(window.location.search).get('source') === 'grants'
+      ? 'grants' : 'publications'
+  );
+  const [showNetwork, setShowNetwork] = useState(false);
   const [collabSelection, setCollabSelection] = useState(null);
   const [collabPairSelection, setCollabPairSelection] = useState(null);
   const [showAllCollaborations, setShowAllCollaborations] = useState(false);
@@ -1468,8 +1473,13 @@ export default function App() {
   const grantUrl = isScholars ? TRAINEE_GRANTS_URL : GRANTS_URL;
   const grantExportName = isScholars ? 'trainee-grants' : 'grants';
   const isCollaboration = tab === 'collaboration';
+  const isGrantCollaboration = isCollaboration && collabSource === 'grants';
+  const usesGrantData = isGrants || isGrantCollaboration;
+  const pairLabel = isGrantCollaboration ? 'Grant pairs' : 'Co-authorship pairs';
+  const workLabel = isGrantCollaboration ? 'grant project' : 'publication';
+  const sharedLabel = count => `${count} shared ${workLabel}${count === 1 ? '' : 's'}`;
   const isPublicationDashboard = isPublications || tab === 'scholars';
-  const isPublicationView = isPublicationDashboard || isCollaboration;
+  const isPublicationView = !usesGrantData;
   const publicationData = isScholars ? scholarData : pubData;
   const publicationStatus = isScholars ? scholarStatus : pubStatus;
   const participantLabel = isScholars ? 'Scholar' : 'Faculty';
@@ -1494,6 +1504,21 @@ export default function App() {
       ...current,
       [label]: !current[label]
     }));
+  };
+
+  const changeCollaborationSource = (source) => {
+    if (source === collabSource) return;
+    setCollabSource(source);
+    setShowNetwork(false);
+    setCollabSelection(null);
+    setCollabPairSelection(null);
+    setShowAllCollaborations(false);
+    setCollabMinShared(1);
+    setQuery('');
+    const url = new URL(window.location.href);
+    if (source === 'grants') url.searchParams.set('source', source);
+    else url.searchParams.delete('source');
+    window.history.replaceState({}, '', url.toString());
   };
 
   const handleTabChange = (nextTab) => {
@@ -1521,6 +1546,11 @@ export default function App() {
       url.searchParams.delete('faculty');
       url.searchParams.delete('name');
       url.searchParams.delete('researcher');
+    }
+    if (nextTab === 'collaboration' && collabSource === 'grants') {
+      url.searchParams.set('source', 'grants');
+    } else {
+      url.searchParams.delete('source');
     }
     setTabParam(url, nextTab);
     window.history.replaceState({}, '', url.toString());
@@ -1819,8 +1849,10 @@ export default function App() {
     }
   };
 
+  // Collaboration search applies to either person or their shared work.
+  const memberQuery = isCollaboration ? '' : query;
   const filteredPublications = useMemo(() => {
-    const needle = normalize(query.trim());
+    const needle = normalize(memberQuery.trim());
 
     const facultyWithFilteredPubs = publicationData.faculty.map((member) => {
       const pubsInRange = member.publications.filter((pub) => {
@@ -1877,10 +1909,10 @@ export default function App() {
     });
 
     return sorted;
-  }, [publicationData, query, pubSortBy, yearMin, yearMax, programFilters]);
+  }, [publicationData, memberQuery, pubSortBy, yearMin, yearMax, programFilters]);
 
   const filteredGrants = useMemo(() => {
-    const needle = normalize(query.trim());
+    const needle = normalize(memberQuery.trim());
 
     const facultyWithFilteredGrants = grantData.faculty.map((member) => {
       const grants = member.grants || [];
@@ -2004,7 +2036,7 @@ export default function App() {
     });
 
     return sorted;
-  }, [grantData, query, grantSortBy, programFilters, grantTypeFilters]);
+  }, [grantData, memberQuery, grantSortBy, programFilters, grantTypeFilters]);
 
   const facultyProfilesById = useMemo(() => {
     const map = new Map();
@@ -2166,8 +2198,14 @@ export default function App() {
   );
 
   const collaborationGraph = useMemo(
-    () => buildCollaborationGraph(filteredPublications),
-    [filteredPublications]
+    () => isCollaboration
+      ? buildCollaborationGraph(isGrantCollaboration ? filteredGrants : filteredPublications, {
+          grants: isGrantCollaboration,
+          query,
+          grantTypes: grantTypeFilters
+        })
+      : { nodes: [], edges: [] },
+    [isCollaboration, isGrantCollaboration, filteredGrants, filteredPublications, query, grantTypeFilters]
   );
 
   const collabMaxShared = useMemo(() => {
@@ -2189,39 +2227,25 @@ export default function App() {
     [collaborationGraph.edges, collabMinShared]
   );
 
-  const collaborationNodeStats = useMemo(() => {
-    const stats = new Map();
-    collaborationGraph.nodes.forEach((node) => {
-      stats.set(node.id, { collaborationCount: 0, collaboratorCount: 0 });
-    });
-    collaborationEdges.forEach((edge) => {
-      const sourceStats = stats.get(edge.source);
-      const targetStats = stats.get(edge.target);
-      if (sourceStats) {
-        sourceStats.collaborationCount += edge.weight;
-        sourceStats.collaboratorCount += 1;
-      }
-      if (targetStats) {
-        targetStats.collaborationCount += edge.weight;
-        targetStats.collaboratorCount += 1;
-      }
-    });
-    return stats;
-  }, [collaborationGraph.nodes, collaborationEdges]);
-
   const collaborationNodes = useMemo(() => {
-    const nodeIds = new Set();
-    collaborationEdges.forEach((edge) => {
-      nodeIds.add(edge.source);
-      nodeIds.add(edge.target);
-    });
+    // A three-person paper produces three pairs, but only one paper per person.
+    const stats = new Map();
+    for (const edge of collaborationEdges) {
+      for (const id of [edge.source, edge.target]) {
+        if (!stats.has(id)) stats.set(id, { works: new Set(), collaboratorCount: 0 });
+        const entry = stats.get(id);
+        entry.collaboratorCount += 1;
+        edge.works.forEach(work => entry.works.add(work));
+      }
+    }
     return collaborationGraph.nodes
-      .filter((node) => nodeIds.has(node.id))
-      .map((node) => ({
+      .filter(node => stats.has(node.id))
+      .map(node => ({
         ...node,
-        ...collaborationNodeStats.get(node.id)
+        collaborationCount: stats.get(node.id).works.size,
+        collaboratorCount: stats.get(node.id).collaboratorCount
       }));
-  }, [collaborationGraph.nodes, collaborationEdges, collaborationNodeStats]);
+  }, [collaborationGraph.nodes, collaborationEdges]);
 
   const collaborationNodeById = useMemo(
     () => new Map(collaborationGraph.nodes.map((node) => [node.id, node])),
@@ -2232,9 +2256,9 @@ export default function App() {
     () => ({
       nodeCount: collaborationNodes.length,
       edgeCount: collaborationEdges.length,
-      sharedPublicationCount: collaborationGraph.sharedPublicationCount
+      sharedCount: new Set(collaborationEdges.flatMap(edge => edge.works)).size
     }),
-    [collaborationNodes.length, collaborationEdges.length, collaborationGraph.sharedPublicationCount]
+    [collaborationNodes.length, collaborationEdges]
   );
 
   const sortedCollaborations = useMemo(() => {
@@ -2778,8 +2802,8 @@ export default function App() {
     };
   }, [openId, tab, isGrants, isCollaboration]);
 
-  const activeStatus = isGrants ? grantStatus : publicationStatus;
-  const activeData = isGrants ? grantData : publicationData;
+  const activeStatus = usesGrantData ? grantStatus : publicationStatus;
+  const activeData = usesGrantData ? grantData : publicationData;
   const activeUpdatedAt = formatDatasetUpdatedAt(activeData.updatedAt);
   const activeLabel = isGrants
     ? 'grants'
@@ -2788,7 +2812,7 @@ export default function App() {
       : isScholars
         ? 'scholar publications'
         : 'publications';
-  const activeFile = isGrants
+  const activeFile = usesGrantData
     ? `public/data/${grantExportName}.json`
     : isScholars
       ? 'public/data/scholars.json'
@@ -2805,10 +2829,12 @@ export default function App() {
       ? 'Explore NIH RePORTER projects that began on or after each TRDP, TL1, or T32 trainee’s funding start date. Matches use investigator names and listed institutions.'
       : 'Review NIH RePORTER grants tied to CTSI faculty and track award amounts across the program.'
     : isCollaboration
-      ? 'Map co-authorship ties between CTSI faculty and surface shared publication activity.'
+      ? isGrantCollaboration
+        ? 'Explore NIH RePORTER projects shared by CTSI faculty. Each project counts once, even when it has several annual awards.'
+        : 'Explore papers co-authored by CTSI faculty. Each paper counts once, even when more than two faculty members contributed.'
       : isScholars
         ? 'Explore publications since each TRDP, TL1, or T32 trainee’s funding start date. Papers match by ORCID or by full name and a listed institution or email address.'
-        : 'Explore recent publications, filter by year, and highlight CTSI faculty output for grants, reports, and public engagement.';
+        : 'Explore publications since each KAP, K12, or K-R01 scholar’s funding start date. Papers match by ORCID or by full name and a listed institution or email address.';
 
   const getPublicationFilterValues = () => [
     query.trim() || 'All',
@@ -3024,38 +3050,25 @@ export default function App() {
   };
 
   const handleExportCollaborationCsv = () => {
-    const filterHeaders = [
-      'Filter: Search',
-      'Filter: Year Min',
-      'Filter: Year Max',
-      'Filter: Programs',
-      'Filter: Min Shared'
-    ];
-    const filterValues = [...getPublicationFilterValues(), String(collabMinShared)];
+    const filterHeaders = isGrantCollaboration
+      ? ['Filter: Search', 'Filter: Programs', 'Filter: Grant Types']
+      : ['Filter: Search', 'Filter: Year Min', 'Filter: Year Max', 'Filter: Programs'];
+    const filterValues = isGrantCollaboration ? getGrantFilterValues() : getPublicationFilterValues();
+    const unit = isGrantCollaboration ? 'Grant Projects' : 'Publications';
     const headers = [
-      'Faculty A',
-      'Faculty B',
-      'Shared Publications',
-      'Publications A',
-      'Publications B',
-      ...filterHeaders
+      'Faculty A', 'Faculty B', `Shared ${unit}`, `${unit} A`, `${unit} B`,
+      ...(isGrantCollaboration ? ['Project Numbers'] : []),
+      ...filterHeaders, 'Filter: Min Shared'
     ];
-    const rows = [...collaborationEdges]
-      .sort((a, b) => b.weight - a.weight)
-      .map((edge) => {
-        const source = collaborationNodeById.get(edge.source);
-        const target = collaborationNodeById.get(edge.target);
-        return [
-          source?.name || edge.source,
-          target?.name || edge.target,
-          edge.weight,
-          source?.publicationCount ?? 0,
-          target?.publicationCount ?? 0,
-          ...filterValues
-        ];
-      });
+    const rows = sortedCollaborations.map(edge => [
+      edge.sourceName, edge.targetName, edge.weight,
+      collaborationNodeById.get(edge.source).workCount,
+      collaborationNodeById.get(edge.target).workCount,
+      ...(isGrantCollaboration ? [edge.works.map(project => project.coreNumber).join(' | ')] : []),
+      ...filterValues, String(collabMinShared)
+    ]);
     downloadCsv(
-      buildExportFilename('collaboration', pubData.updated),
+      buildExportFilename(isGrantCollaboration ? 'grant-collaboration' : 'collaboration', activeData.updated),
       headers,
       rows
     );
@@ -3117,17 +3130,32 @@ export default function App() {
       <header className="hero">
         <p className="eyebrow">University of Minnesota CTSI</p>
         <h1>{heroTitle}</h1>
+        {isCollaboration && (
+          <div className="tabs" role="group" aria-label="Collaboration type">
+            {['publications', 'grants'].map(source => (
+              <button
+                key={source}
+                type="button"
+                className={`tab${collabSource === source ? ' is-active' : ''}`}
+                aria-pressed={collabSource === source}
+                onClick={() => changeCollaborationSource(source)}
+              >
+                {source === 'grants' ? 'Grants' : 'Publications'}
+              </button>
+            ))}
+          </div>
+        )}
         <p className="lead">{heroLead}</p>
         <div className="hero-meta">
           {isCollaboration ? (
             <>
               <div>
-                <span className="label">Co-authorship pairs</span>
+                <span className="label">{pairLabel}</span>
                 <button
                   type="button"
                   className="hero-metric-button"
                   onClick={openAllCollaborations}
-                  aria-label={`View all ${collaborationStats.edgeCount} co-authorship pairs`}
+                  aria-label={`View all ${collaborationStats.edgeCount} ${pairLabel.toLowerCase()}`}
                 >
                   {collaborationStats.edgeCount}
                 </button>
@@ -3137,8 +3165,8 @@ export default function App() {
                 <strong>{collaborationStats.nodeCount}</strong>
               </div>
               <div>
-                <span className="label">Shared publications</span>
-                <strong>{collaborationStats.sharedPublicationCount}</strong>
+                <span className="label">Shared {workLabel}s</span>
+                <strong>{collaborationStats.sharedCount}</strong>
               </div>
             </>
           ) : (
@@ -3197,7 +3225,7 @@ export default function App() {
         <div className="hero-actions">
           <a
             className="button"
-            href={isGrants ? grantUrl : isScholars ? SCHOLARS_URL : PUBLICATIONS_URL}
+            href={usesGrantData ? grantUrl : isScholars ? SCHOLARS_URL : PUBLICATIONS_URL}
             target="_blank"
             rel="noreferrer"
           >
@@ -3297,7 +3325,7 @@ export default function App() {
                 </label>
               ) : null}
             </>
-          ) : (
+          ) : isGrants ? (
             <label className="field">
               <span>Sort by</span>
               <select
@@ -3309,6 +3337,23 @@ export default function App() {
                 <option value="amount">Total awarded</option>
               </select>
             </label>
+          ) : null}
+          {isCollaboration && collabMaxShared > 1 && (
+            <label className="field">
+              <span>Minimum shared {workLabel}s</span>
+              <select
+                value={collabMinShared}
+                onChange={(event) => setCollabMinShared(Number(event.target.value))}
+              >
+                {Array.from({ length: collabMaxShared }, (_, index) => index + 1).map(
+                  (value) => (
+                    <option key={value} value={value}>
+                      {value}+
+                    </option>
+                  )
+                )}
+              </select>
+            </label>
           )}
           <div className="field">
             <span>Reset</span>
@@ -3317,7 +3362,7 @@ export default function App() {
             </button>
           </div>
         </div>
-        {programFilters.length || (isGrants && grantTypeFilters.length) ? (
+        {programFilters.length || (usesGrantData && grantTypeFilters.length) ? (
           <div className="active-filters">
             {programFilters.length ? (
               <>
@@ -3338,7 +3383,7 @@ export default function App() {
                 </div>
               </>
             ) : null}
-            {isGrants && grantTypeFilters.length ? (
+            {usesGrantData && grantTypeFilters.length ? (
               <>
                 <span className="label">Grant type filters</span>
                 <div className="chip-row">
@@ -3357,30 +3402,6 @@ export default function App() {
                 </div>
               </>
             ) : null}
-          </div>
-        ) : null}
-        {isCollaboration ? (
-          <div className="filter-group">
-            <label className="field">
-              <span>Minimum shared publications</span>
-              <select
-                value={collabMinShared}
-                onChange={(event) => setCollabMinShared(Number(event.target.value))}
-                disabled={!collaborationGraph.edges.length}
-              >
-                {Array.from({ length: collabMaxShared }, (_, index) => index + 1).map(
-                  (value) => (
-                    <option key={value} value={value}>
-                      {value}+
-                    </option>
-                  )
-                )}
-              </select>
-            </label>
-            <p className="muted small">
-              Showing co-authorship pairs with at least {collabMinShared} shared
-              publication{collabMinShared === 1 ? '' : 's'}.
-            </p>
           </div>
         ) : null}
       </section>
@@ -3714,99 +3735,111 @@ export default function App() {
           role="tabpanel"
           aria-labelledby="tab-collaboration"
         >
-          <div className="collaboration-head">
-            <div>
-              <p className="eyebrow">Collaboration Studio</p>
-              <h2>Co-authorship network</h2>
-              <p className="muted">
-                Each node is a CTSI faculty member. Connections show shared publications,
-                with thicker links indicating more shared work.
-              </p>
-            </div>
-            <div className="insights-note">
-              <span className="tag">Weighted links</span>
-              <span className="tag">Click nodes to explore</span>
-            </div>
-          </div>
-          <div className="collaboration-grid">
-            <article className="chart-card collaboration-card">
-              <header className="collaboration-card-head">
-                <div>
-                  <p className="chart-title">Network graph</p>
-                  <p className="chart-subtitle">
-                    Shared publication ties across CTSI faculty
-                  </p>
-                </div>
-                <div className="chart-actions">
-                  <button
-                    type="button"
-                    className="chart-button"
-                    onClick={() =>
-                      downloadSvg(
-                        collaborationRef.current,
-                        buildChartFilename(
-                          'collaboration-network',
-                          activeData.updated,
-                          'svg'
-                        )
-                      )
-                    }
-                    disabled={!collaborationEdges.length}
-                    title="Download as SVG"
-                  >
-                    SVG
-                  </button>
-                  <button
-                    type="button"
-                    className="chart-button"
-                    onClick={() =>
-                      downloadPng(
-                        collaborationRef.current,
-                        buildChartFilename(
-                          'collaboration-network',
-                          activeData.updated,
-                          'png'
-                        )
-                      )
-                    }
-                    disabled={!collaborationEdges.length}
-                    title="Download as PNG"
-                  >
-                    PNG
-                  </button>
-                </div>
-              </header>
-              <NetworkGraph
-                id={{ name: 'collaboration-network', ref: collaborationRef }}
-                nodes={collaborationNodes}
-                edges={collaborationEdges}
-                ariaLabel="Co-authorship network of CTSI faculty"
-                selectedNodeId={collabSelection}
-                onSelectNode={(id) => {
-                  setCollabPairSelection(null);
-                  setShowAllCollaborations(false);
-                  setCollabSelection((current) => (current === id ? null : id));
+          {!isGrantCollaboration && (
+            <div className="collaboration-head">
+              <h2>Co-authorships</h2>
+              <button
+                type="button"
+                className="chart-button"
+                aria-expanded={showNetwork}
+                onClick={() => {
+                  setShowNetwork(!showNetwork);
+                  setCollabSelection(null);
                 }}
-              />
-              <div className="network-legend">
-                <span className="network-key">
-                  <span className="network-swatch" /> Faculty member
-                </span>
-                <span className="network-key">
-                  <span className="network-line" /> Shared publications
-                </span>
-              </div>
-            </article>
+              >
+                {showNetwork ? 'Hide network graph' : 'Show network graph'}
+              </button>
+            </div>
+          )}
+          <div className={showNetwork && !isGrantCollaboration ? 'collaboration-grid' : ''}>
+            {showNetwork && !isGrantCollaboration && (
+              <article className="chart-card collaboration-card">
+                <header className="collaboration-card-head">
+                  <div>
+                    <p className="chart-title">Network graph</p>
+                    <p className="chart-subtitle">
+                      Select a faculty member to see their co-authors. Thicker lines indicate more shared papers.
+                    </p>
+                  </div>
+                  <div className="chart-actions">
+                    <button
+                      type="button"
+                      className="chart-button"
+                      onClick={() =>
+                        downloadSvg(
+                          collaborationRef.current,
+                          buildChartFilename(
+                            'collaboration-network',
+                            activeData.updated,
+                            'svg'
+                          )
+                        )
+                      }
+                      disabled={!collaborationEdges.length}
+                      title="Download as SVG"
+                    >
+                      SVG
+                    </button>
+                    <button
+                      type="button"
+                      className="chart-button"
+                      onClick={() =>
+                        downloadPng(
+                          collaborationRef.current,
+                          buildChartFilename(
+                            'collaboration-network',
+                            activeData.updated,
+                            'png'
+                          )
+                        )
+                      }
+                      disabled={!collaborationEdges.length}
+                      title="Download as PNG"
+                    >
+                      PNG
+                    </button>
+                  </div>
+                </header>
+                <NetworkGraph
+                  id={{ name: 'collaboration-network', ref: collaborationRef }}
+                  nodes={collaborationNodes}
+                  edges={collaborationEdges}
+                  ariaLabel="Co-authorship network of CTSI faculty"
+                  selectedNodeId={collabSelection}
+                  onSelectNode={(id) => {
+                    setCollabPairSelection(null);
+                    setShowAllCollaborations(false);
+                    setCollabSelection((current) => (current === id ? null : id));
+                  }}
+                />
+                <div className="network-legend">
+                  <span className="network-key">
+                    <span className="network-swatch" /> Faculty member
+                  </span>
+                  <span className="network-key">
+                    <span className="network-line" /> Shared publications
+                  </span>
+                </div>
+              </article>
+            )}
             <article
               className="chart-card collaboration-card"
               ref={collaborationHighlightsRef}
             >
               <header className="collaboration-card-head">
                 <div>
-                  <p className="chart-title">Collaboration highlights</p>
-                  <p className="chart-subtitle">
-                    Shared publication activity in this view
+                  <p className="chart-title">
+                    {selectedCollaborationPair
+                      ? `Shared ${workLabel}s`
+                      : selectedCollaborationNode
+                        ? 'Selected faculty'
+                        : showAllCollaborations
+                          ? `All ${isGrantCollaboration ? 'grant pairs' : 'co-authorships'} (${sortedCollaborations.length})`
+                          : isGrantCollaboration ? 'Faculty sharing grants' : 'Top co-authorships'}
                   </p>
+                  {!selectedCollaborationPair && !selectedCollaborationNode && displayedCollaborations.length > 0 && (
+                    <p className="chart-subtitle">Select a pair to see their shared {workLabel}s.</p>
+                  )}
                 </div>
                 {selectedCollaborationPair ? (
                   <button
@@ -3827,43 +3860,41 @@ export default function App() {
                   >
                     Clear
                   </button>
+                ) : sortedCollaborations.length > displayedCollaborations.length ? (
+                  <button type="button" className="chart-button" onClick={openAllCollaborations}>
+                    View all
+                  </button>
                 ) : null}
               </header>
-              <div className="collaboration-metrics">
-                <div className="collaboration-metric">
-                  <span className="label">Collaborating faculty</span>
-                  <strong>{collaborationStats.nodeCount}</strong>
-                </div>
-                <button
-                  type="button"
-                  className="collaboration-metric collaboration-metric-button"
-                  onClick={openAllCollaborations}
-                  aria-label={`View all ${collaborationStats.edgeCount} co-authorship pairs`}
-                >
-                  <span className="label">Co-authorship pairs</span>
-                  <strong>{collaborationStats.edgeCount}</strong>
-                  <span className="collaboration-metric-action">View all</span>
-                </button>
-                <div className="collaboration-metric">
-                  <span className="label">Shared publications</span>
-                  <strong>{collaborationStats.sharedPublicationCount}</strong>
-                </div>
-              </div>
               {selectedCollaborationPair ? (
                 <div className="collaboration-section">
-                  <div className="collaboration-section-title">Shared publications</div>
                   <div className="collaboration-selected">
                     <div className="collaboration-selected-name">
                       {selectedCollaborationPair.sourceName} ×{' '}
                       {selectedCollaborationPair.targetName}
                     </div>
                     <div className="muted small">
-                      {selectedCollaborationPair.weight} shared publication
-                      {selectedCollaborationPair.weight === 1 ? '' : 's'}
+                      {sharedLabel(selectedCollaborationPair.weight)}
                     </div>
                   </div>
-                  <ul className="collaboration-publications">
-                    {selectedCollaborationPair.publications.map((publication) => {
+                  <ul className="collaboration-works">
+                    {isGrantCollaboration ? selectedCollaborationPair.works.map(project => (
+                      <li key={project.coreNumber}>
+                        <div className="pub-title">
+                          {summarizeGrantAwards(project.awards).titles.join(' / ') || 'Untitled project'}
+                        </div>
+                        <div className="pub-meta">
+                          <strong>{project.coreNumber}</strong>
+                          {project.awards.map(award => (
+                            award.url ? (
+                              <a key={award.id || award.url} href={award.url} target="_blank" rel="noreferrer">
+                                {award.id || 'NIH RePORTER'}
+                              </a>
+                            ) : <span key={award.id}>{award.id}</span>
+                          ))}
+                        </div>
+                      </li>
+                    )) : selectedCollaborationPair.works.map((publication) => {
                       const publicationUrl =
                         publication.url ||
                         (publication.doi
@@ -3902,7 +3933,6 @@ export default function App() {
                 </div>
               ) : selectedCollaborationNode ? (
                 <div className="collaboration-section">
-                  <div className="collaboration-section-title">Selected faculty</div>
                   <div className="collaboration-selected">
                     <div className="collaboration-selected-name">
                       {selectedCollaborationNode.name}
@@ -3912,7 +3942,7 @@ export default function App() {
                     </div>
                     <div className="collaboration-selected-stats">
                       <span>
-                        {selectedCollaborationNode.publicationCount || 0} publications
+                        {selectedCollaborationNode.workCount || 0} publications
                       </span>
                       <span>
                         {selectedCollaborationNode.collaboratorCount || 0} collaborators
@@ -3953,11 +3983,6 @@ export default function App() {
                 </div>
               ) : (
                 <div className="collaboration-section">
-                  <div className="collaboration-section-title">
-                    {showAllCollaborations
-                      ? `All co-authorships (${sortedCollaborations.length})`
-                      : 'Top co-authorships'}
-                  </div>
                   <div
                     className={`collaboration-list ${
                       showAllCollaborations ? 'collaboration-list-all' : ''
@@ -3975,13 +4000,13 @@ export default function App() {
                             {edge.sourceName} × {edge.targetName}
                           </span>
                           <strong>
-                            {edge.weight} shared publication{edge.weight === 1 ? '' : 's'}
+                            {sharedLabel(edge.weight)}
                           </strong>
                         </button>
                       ))
                     ) : (
                       <div className="muted small">
-                        No co-authorship pairs match the current filters.
+                        No {pairLabel.toLowerCase()} match the current filters.
                       </div>
                     )}
                   </div>

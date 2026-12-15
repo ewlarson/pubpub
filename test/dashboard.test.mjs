@@ -231,14 +231,16 @@ test('grant charts break down fiscal years, expand Other and open the selected i
 test('collaboration graph opens shared papers and exports only pairs meeting the threshold', async t => {
   const downloads = captureDownloads(t);
   await openDashboard(t, '?tab=collaboration');
-  const node = inspectMark('Co-authorship network of CTSI faculty', /^Ada Ng:/);
+  assert.equal(screen.queryByText('Network graph'), null);
+  click('Show network graph');
+  const node = inspectMark('Co-authorship network of CTSI faculty', /^Ada Ng: 2 shared publications/);
   fireEvent.keyDown(node, { key: 'Enter' });
   assert.ok(screen.getByText('Selected faculty'));
   fireEvent.click(screen.getByRole('button', { name: /Ben Allen 2 shared/ }));
   assert.equal(screen.getByText('Follow-up study').href, 'https://doi.org/10.1234/follow');
   click('Back');
   click('Clear');
-  click('View all');
+  fireEvent.click(screen.getByRole('button', { name: 'View all 3 co-authorship pairs' }));
   assert.ok(screen.getByText('All co-authorships (3)'));
   fireEvent.click(screen.getByRole('button', { name: /Ada Ng × Eva Reed/ }));
   assert.ok(screen.getByText('Back'));
@@ -251,6 +253,53 @@ test('collaboration graph opens shared papers and exports only pairs meeting the
   assert.equal(pairs[0]['Filter: Min Shared'], '2');
   change('Search', 'Community survey');
   assert.ok(screen.getByText(/No co-authorship pairs/));
+});
+
+test('grant collaborations show shared projects, link awards and export the selected pairs', async t => {
+  const downloads = captureDownloads(t);
+  await openDashboard(t, '?tab=collaboration');
+  assert.equal(metric('Shared publications'), '2');
+  change('Minimum shared publications', '2');
+  fireEvent.click(screen.getByRole('button', { name: /Ada Ng × Ben Allen/ }));
+  click('Grants');
+  assert.equal(window.location.search, '?tab=collaboration&source=grants');
+  assert.equal(screen.queryByText('Back'), null);
+  assert.equal(screen.queryByText('Show network graph'), null);
+  assert.equal(screen.queryByLabelText('Start year'), null);
+  assert.equal(screen.queryByLabelText('Minimum shared grant projects'), null);
+  assert.equal(metric('Shared grant projects'), '1');
+  assert.equal(metric('Collaborating faculty'), '2');
+  assert.match(screen.getByText('Download JSON').href, /data\/grants\.json$/);
+  change('Search', 'ada');
+  fireEvent.click(screen.getByRole('button', { name: /Ada Ng × Ben Allen 1 shared grant project/ }));
+  assert.ok(screen.getByText('Clinical outcomes'));
+  assert.ok(screen.getByText('R01HL123456'));
+  assert.equal(screen.getByText('5R01HL123456-02').href, 'https://example.org/5R01HL123456-02');
+  assert.equal(screen.queryByText('1R21CA777777-01'), null);
+  const pairs = await downloadCsv(downloads, 'Collaboration', 'grant-collaboration');
+  assert.equal(pairs.length, 1);
+  assert.equal(pairs[0]['Shared Grant Projects'], '1');
+  assert.equal(pairs[0]['Project Numbers'], 'R01HL123456');
+  assert.equal(pairs[0]['Filter: Search'], 'ada');
+  assert.equal(pairs[0]['Filter: Year Min'], undefined);
+  click('Back');
+  change('Search', 'R21CA777777');
+  assert.ok(screen.getByText(/No grant pairs/));
+  click('Publications');
+  assert.equal(window.location.search, '?tab=collaboration');
+  assert.equal(metric('Shared publications'), '2');
+  change('Search', 'Ada Ng');
+  assert.equal(metric('Co-authorship pairs'), '2');
+  change('Search', 'Follow-up study');
+  assert.equal(metric('Shared publications'), '1');
+});
+
+test('a grant collaboration bookmark uses the faculty grant dataset', async t => {
+  await openDashboard(t, '?tab=collaboration&source=grants');
+  assert.equal(metric('Shared grant projects'), '1');
+  tab('Faculty Pubs');
+  assert.equal(window.location.search, '');
+  assert.ok(screen.getByText(/each KAP, K12, or K-R01 scholar’s funding start date/));
 });
 
 test('a missing trainee dataset identifies the failed file', async t => {
@@ -331,5 +380,6 @@ test('chart downloads serialize the selected SVG and scale the PNG canvas to twi
   tab('Trainee Grants');
   await exportChart('Top funded trainees', 'top-funded-trainees');
   tab('Collaboration');
+  click('Show network graph');
   await exportChart('Co-authorship network of CTSI faculty', 'collaboration-network');
 });

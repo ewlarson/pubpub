@@ -38,6 +38,20 @@ Preview the production build locally:
 npm run preview
 ```
 
+## Faculty collaborations
+
+The Collaboration tab opens on publications. Choose **Grants** or use
+`?tab=collaboration&source=grants` for shared projects. A pair consists of two
+CTSI faculty members listed on the same publication or NIH RePORTER project.
+Project numbers follow the Faculty Grants grouping, including combined K99/R00
+phases. Annual awards appear in the project details and count once per project.
+Records without an identifiable project number do not create pairs.
+
+Search by either faculty member, shared title, or grant number. The collaboration
+CSV contains one row per matching pair. A paper or project with three faculty
+appears in three pairs and counts once in the shared total. **Show network graph**
+opens the optional publication network and its PNG and SVG exports.
+
 ## CSV exports
 
 On the Faculty Grants tab, overall funding and fiscal-year charts count each annual
