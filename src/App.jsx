@@ -2808,7 +2808,7 @@ export default function App() {
       ? 'Map co-authorship ties between CTSI faculty and surface shared publication activity.'
       : isScholars
         ? 'Explore publications since each TRDP, TL1, or T32 trainee’s funding start date. Papers match by ORCID or by full name and a listed institution or email address.'
-        : 'Explore recent publications, filter by year, and highlight CTSI faculty output for grants, reports, and public engagement.';
+        : 'Explore publications since each KAP, K12, or K-R01 scholar’s funding start date. Papers match by ORCID or by full name and a listed institution or email address.';
 
   const getPublicationFilterValues = () => [
     query.trim() || 'All',
