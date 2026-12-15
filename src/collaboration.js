@@ -1,69 +1,73 @@
-export const getPublicationKey = (publication) => {
-  if (!publication) {
-    return '';
-  }
-  return publication.id || publication.doi || publication.title || '';
-};
+export const getPublicationKey = (publication) =>
+  publication?.id || publication?.doi || publication?.title || '';
 
-export const buildCollaborationGraph = (members) => {
-  const publicationToAuthors = new Map();
-  const nodeMap = new Map();
+// Each person contributes at most once to a work, even when their grant
+// includes multiple annual awards. Only identified projects can connect people.
+export const buildCollaborationGraph = (
+  members, { grants = false, query = '', grantTypes = [] } = {}
+) => {
+  const works = new Map();
+  const nodes = new Map();
+  const needle = query.trim().toLowerCase();
+  const matches = fields => !needle || fields.some(field => String(field ?? '').toLowerCase().includes(needle));
 
-  members.forEach((member) => {
-    nodeMap.set(member.id, {
+  for (const member of members) {
+    const records = grants ? member.groupedGrants : member.filteredPublications;
+    const keys = new Set();
+    for (const record of records) {
+      const key = grants ? record.coreNumber : getPublicationKey(record);
+      if (!key || (grants && key === 'Unknown')) continue;
+      if (grants && grantTypes.length && !grantTypes.includes(record.type || 'Other')) continue;
+      keys.add(key);
+      if (!works.has(key)) {
+        works.set(key, { people: new Set(), record, awards: grants ? new Map() : null });
+      }
+      const work = works.get(key);
+      work.people.add(member.id);
+      if (grants) {
+        for (const award of record.awards) {
+          const awardKey = award.id || award.url;
+          if (awardKey) work.awards.set(awardKey, award);
+        }
+      }
+    }
+    nodes.set(member.id, {
       id: member.id,
       name: member.name,
       department: member.department,
-      programs: member.programs || [],
-      publicationCount: member.filteredPublications.length
+      workCount: keys.size,
+      matchesQuery: matches([
+        member.name,
+        member.lastName && member.foreName ? `${member.lastName}, ${member.foreName}` : '',
+        member.department,
+        ...(member.programs || [])
+      ])
     });
+  }
 
-    member.filteredPublications.forEach((publication) => {
-      const key = getPublicationKey(publication);
-      if (!key) {
-        return;
-      }
-      if (!publicationToAuthors.has(key)) {
-        publicationToAuthors.set(key, {
-          authors: new Set(),
-          publication
-        });
-      }
-      publicationToAuthors.get(key).authors.add(member.id);
-    });
-  });
-
-  const edgeMap = new Map();
-  let sharedPublicationCount = 0;
-
-  publicationToAuthors.forEach(({ authors, publication }) => {
-    if (authors.size < 2) {
-      return;
-    }
-    sharedPublicationCount += 1;
-    const list = Array.from(authors);
-    for (let i = 0; i < list.length; i += 1) {
-      for (let j = i + 1; j < list.length; j += 1) {
-        const source = list[i] < list[j] ? list[i] : list[j];
-        const target = list[i] < list[j] ? list[j] : list[i];
+  const edges = new Map();
+  for (const [key, { people, record, awards }] of works) {
+    if (people.size < 2) continue;
+    const ids = [...people].sort();
+    const work = grants
+      ? { coreNumber: key, awards: [...awards.values()].sort((a, b) => (b.fiscalYear || 0) - (a.fiscalYear || 0)) }
+      : record;
+    const workMatches = grants
+      ? matches([key, ...work.awards.flatMap(award => [award.title, award.id])])
+      : matches([record.title, record.journal]);
+    for (let i = 0; i < ids.length; i += 1) {
+      for (let j = i + 1; j < ids.length; j += 1) {
+        const source = ids[i];
+        const target = ids[j];
+        if (!workMatches && !nodes.get(source).matchesQuery && !nodes.get(target).matchesQuery) continue;
         const id = `${source}__${target}`;
-        const edge = edgeMap.get(id) || {
-          id,
-          source,
-          target,
-          weight: 0,
-          publications: []
-        };
-        edge.weight += 1;
-        edge.publications.push(publication);
-        edgeMap.set(id, edge);
+        if (!edges.has(id)) edges.set(id, { id, source, target, works: [] });
+        edges.get(id).works.push(work);
       }
     }
-  });
-
+  }
   return {
-    nodes: Array.from(nodeMap.values()),
-    edges: Array.from(edgeMap.values()),
-    sharedPublicationCount
+    nodes: [...nodes.values()],
+    edges: [...edges.values()].map(edge => ({ ...edge, weight: edge.works.length }))
   };
 };
