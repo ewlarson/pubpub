@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "updatedAt": "2026-12-14T00:35:42.306Z",
+  "updated": "2026-12-15",
+  "updatedAt": "2026-12-15T06:12:00.817Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -9496,7 +9496,7 @@
         },
         {
           "id": "43109980",
-          "title": "Germline cancer risk variants occur frequently in both related and unrelated donors for allogeneic hematopoietic cell transplantation.",
+          "title": "Germline Cancer Risk Variants Occur Frequently in Both Related and Unrelated Donors for Allogeneic Hematopoietic Cell Transplantation.",
           "journal": "Transplantation and cellular therapy",
           "year": 2026,
           "doi": "10.1016/j.jtct.2026.11.052",
@@ -40283,12 +40283,32 @@
           "doi": "10.1002/mrm.70603",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42808428/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
             "position": 5,
             "total": 7,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "41712301",
+          "title": "Disrupted neurovascular-endocrine coupling in type 1 diabetes with impaired awareness of hypoglycemia.",
+          "journal": "The Journal of clinical investigation",
+          "year": 2026,
+          "doi": "10.1172/JCI199725",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41712301/",
+          "publicationTypes": [
+            "Clinical Study",
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 10,
             "isFirst": false,
             "isLast": false
           }
@@ -40346,143 +40366,629 @@
             "isFirst": false,
             "isLast": false
           }
+        },
+        {
+          "id": "40084116",
+          "title": "Arterial spin labelling perfusion MRI analysis for the Human Connectome Project Lifespan Ageing and Development studies.",
+          "journal": "Imaging neuroscience (Cambridge, Mass.)",
+          "year": 2025,
+          "doi": "10.1162/imag_a_00444",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40084116/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 11,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "38197293",
+          "title": "Editorial for \"Significance of Normalized Apparent Diffusion Coefficient in the Vesical Imaging-Reporting and Data System for Diagnosing Muscle-Invasive Bladder Cancer\".",
+          "journal": "Journal of magnetic resonance imaging : JMRI",
+          "year": 2024,
+          "doi": "10.1002/jmri.29233",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38197293/",
+          "publicationTypes": [
+            "Editorial"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 1,
+            "isFirst": true,
+            "isLast": true
+          }
+        },
+        {
+          "id": "37935208",
+          "title": "Advanced Magnetic Resonance Imaging and Molecular Imaging of the Painful Knee.",
+          "journal": "Seminars in musculoskeletal radiology",
+          "year": 2023,
+          "doi": "10.1055/s-0043-1775741",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37935208/",
+          "publicationTypes": [
+            "Review",
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 11,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "34808907",
+          "title": "Measuring particle size in ultra-low concentration suspensions by removing the number fluctuation contribution in dynamic light scattering.",
+          "journal": "Optics express",
+          "year": 2021,
+          "doi": "10.1364/OE.442698",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34808907/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 7,
+            "total": 8,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
+          "id": "32980601",
+          "title": "Cerebral blood flow characteristics following hemodialysis initiation in older adults: A prospective longitudinal pilot study using arterial spin labeling imaging.",
+          "journal": "NeuroImage. Clinical",
+          "year": 2020,
+          "doi": "10.1016/j.nicl.2020.102434",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32980601/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 7,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "33001904",
+          "title": "High-speed label-free ultraviolet photoacoustic microscopy for histology-like imaging of unprocessed biological tissues.",
+          "journal": "Optics letters",
+          "year": 2020,
+          "doi": "10.1364/OL.401643",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33001904/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 4,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "32210271",
+          "title": "Measuring Knee Bone Marrow Perfusion Using Arterial Spin Labeling at 3 T.",
+          "journal": "Scientific reports",
+          "year": 2020,
+          "doi": "10.1038/s41598-020-62110-y",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32210271/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 3,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "32839347",
+          "title": "Structural Alterations in Deep Brain Structures in Type 1 Diabetes.",
+          "journal": "Diabetes",
+          "year": 2020,
+          "doi": "10.2337/db19-1100",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32839347/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 11,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "31872919",
+          "title": "7T bone perfusion imaging of the knee using arterial spin labeling MRI.",
+          "journal": "Magnetic resonance in medicine",
+          "year": 2019,
+          "doi": "10.1002/mrm.28142",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31872919/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 3,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "31188271",
+          "title": "Evolution of UHF Body Imaging in the Human Torso at 7T: Technology, Applications, and Future Directions.",
+          "journal": "Topics in magnetic resonance imaging : TMRI",
+          "year": 2019,
+          "doi": "10.1097/RMR.0000000000000202",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31188271/",
+          "publicationTypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 1,
+            "total": 5,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "30261308",
+          "title": "Extending the Human Connectome Project across ages: Imaging protocols for the Lifespan Development and Aging projects.",
+          "journal": "NeuroImage",
+          "year": 2018,
+          "doi": "10.1016/j.neuroimage.2018.09.060",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30261308/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 21,
+            "total": 41,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "30511335",
+          "title": "High-resolution imaging of distinct human corpus callosum microstructure and topography of structural connectivity to cortices at high field.",
+          "journal": "Brain structure & function",
+          "year": 2018,
+          "doi": "10.1007/s00429-018-1804-0",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30511335/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 4,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "28397483",
+          "title": "Efficiency of Leukocyte Differential Using Flow Cytometry with CytoDiff in Different Workflows.",
+          "journal": "Clinical laboratory",
+          "year": 2017,
+          "doi": "10.7754/Clin.Lab.2017.161221",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28397483/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 6,
+            "total": 7,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
+          "id": "28234390",
+          "title": "Prescribed intensity in 3D rotational geometry for extended sources by using a conversion function in 2D design.",
+          "journal": "Applied optics",
+          "year": 2017,
+          "doi": "10.1364/AO.56.001795",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28234390/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 3,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "28488274",
+          "title": "Quantitative single breath-hold renal arterial spin labeling imaging at 7T.",
+          "journal": "Magnetic resonance in medicine",
+          "year": 2017,
+          "doi": "10.1002/mrm.26742",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28488274/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 5,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "27008461",
+          "title": "7 T renal MRI: challenges and promises.",
+          "journal": "Magma (New York, N.Y.)",
+          "year": 2016,
+          "doi": "10.1007/s10334-016-0538-3",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27008461/",
+          "publicationTypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 10,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "26761720",
+          "title": "Detection of Prostate Cancer: Quantitative Multiparametric MR Imaging Models Developed Using Registered Correlative Histopathology.",
+          "journal": "Radiology",
+          "year": 2016,
+          "doi": "10.1148/radiol.2015151089",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26761720/",
+          "publicationTypes": [
+            "Comparative Study",
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 4,
+            "total": 14,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "25837601",
+          "title": "Simultaneous multi-slice Turbo-FLASH imaging with CAIPIRINHA for whole brain distortion-free pseudo-continuous arterial spin labeling at 3 and 7 T.",
+          "journal": "NeuroImage",
+          "year": 2015,
+          "doi": "10.1016/j.neuroimage.2015.03.060",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25837601/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 8,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "26710870",
+          "title": "[Reference intervals and its verification for leukocyte differential count in peripheral blood by CytoDiff flow cytometry].",
+          "journal": "Zhonghua yi xue za zhi",
+          "year": 2015,
+          "doi": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26710870/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 7,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "24671639",
+          "title": "Innovative rapid gene methylation analysis of surgical margin tissues in head and neck cancer.",
+          "journal": "Annals of surgical oncology",
+          "year": 2014,
+          "doi": "10.1245/s10434-014-3661-2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24671639/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 9,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "id": "25346367",
+          "title": "Measuring renal tissue relaxation times at 7 T.",
+          "journal": "NMR in biomedicine",
+          "year": 2014,
+          "doi": "10.1002/nbm.3195",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25346367/",
+          "publicationTypes": [
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 4,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "25462690",
+          "title": "Theoretical and experimental evaluation of multi-band EPI for high-resolution whole brain pCASL Imaging.",
+          "journal": "NeuroImage",
+          "year": 2014,
+          "doi": "10.1016/j.neuroimage.2014.10.029",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25462690/",
+          "publicationTypes": [
+            "Evaluation Study",
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 6,
+            "isFirst": true,
+            "isLast": false
+          }
         }
       ],
       "authorCounts": {
-        "first": 1,
-        "last": 0,
-        "total": 4,
-        "known": 4
+        "first": 10,
+        "last": 3,
+        "total": 27,
+        "known": 27
       },
       "signals": {
         "positive": {
-          "count": 4,
+          "count": 27,
           "yearRange": {
-            "min": 2026,
+            "min": 2014,
             "max": 2026
           },
           "yearCounts": [
             {
-              "year": 2026,
+              "year": 2014,
+              "count": 3
+            },
+            {
+              "year": 2015,
+              "count": 2
+            },
+            {
+              "year": 2016,
+              "count": 2
+            },
+            {
+              "year": 2017,
+              "count": 3
+            },
+            {
+              "year": 2018,
+              "count": 2
+            },
+            {
+              "year": 2019,
+              "count": 2
+            },
+            {
+              "year": 2020,
               "count": 4
+            },
+            {
+              "year": 2021,
+              "count": 1
+            },
+            {
+              "year": 2023,
+              "count": 1
+            },
+            {
+              "year": 2024,
+              "count": 1
+            },
+            {
+              "year": 2025,
+              "count": 1
+            },
+            {
+              "year": 2026,
+              "count": 5
             }
           ],
           "topJournals": [
+            {
+              "name": "Magnetic resonance in medicine",
+              "count": 3
+            },
+            {
+              "name": "NeuroImage",
+              "count": 3
+            },
+            {
+              "name": "Annals of surgical oncology",
+              "count": 1
+            },
+            {
+              "name": "Applied optics",
+              "count": 1
+            },
+            {
+              "name": "Brain structure & function",
+              "count": 1
+            },
+            {
+              "name": "Clinical laboratory",
+              "count": 1
+            },
+            {
+              "name": "Diabetes",
+              "count": 1
+            },
             {
               "name": "IEEE transactions on medical imaging",
               "count": 1
             },
             {
-              "name": "Magnetic resonance in medicine",
+              "name": "Imaging neuroscience (Cambridge, Mass.)",
               "count": 1
             },
             {
-              "name": "Physiological research",
-              "count": 1
-            },
-            {
-              "name": "Science (New York, N.Y.)",
+              "name": "Journal of magnetic resonance imaging : JMRI",
               "count": 1
             }
           ],
           "topKeywords": [
             {
-              "name": "199a",
-              "count": 1
+              "name": "imaging",
+              "count": 13
             },
             {
-              "name": "antibaryon",
-              "count": 1
+              "name": "using",
+              "count": 7
             },
             {
-              "name": "application",
-              "count": 1
+              "name": "arterial",
+              "count": 6
             },
             {
-              "name": "arrays",
-              "count": 1
+              "name": "spin",
+              "count": 6
             },
             {
-              "name": "baryon",
-              "count": 1
-            },
-            {
-              "name": "bone",
-              "count": 1
+              "name": "labeling",
+              "count": 5
             },
             {
               "name": "cancer",
-              "count": 1
+              "count": 4
             },
             {
-              "name": "cells",
-              "count": 1
+              "name": "high",
+              "count": 4
             },
             {
-              "name": "coil",
-              "count": 1
+              "name": "human",
+              "count": 4
             },
             {
-              "name": "cord",
-              "count": 1
+              "name": "bone",
+              "count": 3
             },
             {
-              "name": "detection",
-              "count": 1
+              "name": "brain",
+              "count": 3
             },
             {
-              "name": "differentiation",
-              "count": 1
+              "name": "flow",
+              "count": 3
+            },
+            {
+              "name": "knee",
+              "count": 3
             }
           ],
           "topCoauthors": [
             {
-              "name": "T Liu",
+              "name": "Gregory J Metzger",
+              "count": 8
+            },
+            {
+              "name": "Kamil Ugurbil",
+              "count": 6
+            },
+            {
+              "name": "Silvia Mangia",
+              "count": 3
+            },
+            {
+              "name": "Steen Moeller",
+              "count": 3
+            },
+            {
+              "name": "Anjali F Kumar",
               "count": 2
             },
             {
-              "name": "X C Ai",
+              "name": "Antonietta Canna",
               "count": 2
             },
             {
-              "name": "A A Zafar",
-              "count": 1
+              "name": "Casey P Johnson",
+              "count": 2
             },
             {
-              "name": "A Amoroso",
-              "count": 1
+              "name": "Chengwei Pu",
+              "count": 2
             },
             {
-              "name": "A Bortone",
-              "count": 1
+              "name": "Chenxue Qu",
+              "count": 2
             },
             {
-              "name": "A Brueggemann",
-              "count": 1
+              "name": "Edward J Auerbach",
+              "count": 2
             },
             {
-              "name": "A Calcaterra",
-              "count": 1
+              "name": "Elizabeth R Seaquist",
+              "count": 2
             },
             {
-              "name": "A Dbeyssi",
-              "count": 1
-            },
-            {
-              "name": "A Denig",
-              "count": 1
-            },
-            {
-              "name": "A Gilman",
-              "count": 1
-            },
-            {
-              "name": "A Guskov",
-              "count": 1
-            },
-            {
-              "name": "A Khoukaz",
-              "count": 1
+              "name": "Essa Yacoub",
+              "count": 2
             }
           ]
         },
@@ -100709,7 +101215,9 @@
           "doi": "10.1016/j.cell.2025.11.039",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41448140/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [
             {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "updatedAt": "2026-12-14T00:35:42.306Z",
+  "updated": "2026-12-15",
+  "updatedAt": "2026-12-15T06:12:00.817Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -2762,17 +2762,6 @@
           "coreProjectNum": "R01AG087526"
         },
         {
-          "id": "3R01NS129739-04S1",
-          "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
-          "role": "PI",
-          "amount": 146702,
-          "startDate": "2023-01-01",
-          "endDate": "2026-11-30",
-          "fiscalYear": 2026,
-          "url": "https://reporter.nih.gov/project-details/11472058",
-          "coreProjectNum": "R01NS129739"
-        },
-        {
           "id": "5R01NS129739-04",
           "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
           "role": "PI",
@@ -2781,6 +2770,17 @@
           "endDate": "2026-11-30",
           "fiscalYear": 2026,
           "url": "https://reporter.nih.gov/project-details/11234314",
+          "coreProjectNum": "R01NS129739"
+        },
+        {
+          "id": "3R01NS129739-04S1",
+          "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
+          "role": "PI",
+          "amount": 146702,
+          "startDate": "2023-01-01",
+          "endDate": "2026-11-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11472058",
           "coreProjectNum": "R01NS129739"
         },
         {
@@ -3403,17 +3403,6 @@
           "coreProjectNum": "R01NS119297"
         },
         {
-          "id": "3R01NS119297-03S1",
-          "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
-          "role": "Not listed",
-          "amount": 74284,
-          "startDate": "2021-09-02",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2023,
-          "url": "https://reporter.nih.gov/project-details/10840561",
-          "coreProjectNum": "R01NS119297"
-        },
-        {
           "id": "5R01NS119297-03",
           "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
           "role": "Not listed",
@@ -3422,6 +3411,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2023,
           "url": "https://reporter.nih.gov/project-details/10677016",
+          "coreProjectNum": "R01NS119297"
+        },
+        {
+          "id": "3R01NS119297-03S1",
+          "title": "3D Bioprinted Spinal Cord Organoids as a Relay System for Spinal Cord Injury",
+          "role": "Not listed",
+          "amount": 74284,
+          "startDate": "2021-09-02",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10840561",
           "coreProjectNum": "R01NS119297"
         },
         {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "updatedAt": "2026-12-14T22:22:13.613Z",
+  "updated": "2026-12-15",
+  "updatedAt": "2026-12-15T06:06:09.989Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -24709,6 +24709,24 @@
             "Journal Article"
           ],
           "versionLinks": [],
+          "id": "43186895",
+          "title": "Minimum Joint Space Width Does Not Predict Hip Disability and Osteoarthritis Outcome Score for Joint Replacement After Total Hip Arthroplasty.",
+          "journal": "The Journal of arthroplasty",
+          "year": 2026,
+          "doi": "10.1016/j.arth.2026.12.013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186895/",
+          "authorship": {
+            "position": 7,
+            "total": 9,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
           "id": "43020159",
           "title": "New Large Language Models Outperform Older Models and Hallucinate Less in Operative Note Data Extraction.",
           "journal": "The Journal of arthroplasty",
@@ -25265,12 +25283,12 @@
       "authorCounts": {
         "first": 18,
         "last": 0,
-        "total": 37,
-        "known": 37
+        "total": 38,
+        "known": 38
       },
       "signals": {
         "positive": {
-          "count": 37,
+          "count": 38,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -25298,13 +25316,13 @@
             },
             {
               "year": 2026,
-              "count": 12
+              "count": 13
             }
           ],
           "topJournals": [
             {
               "name": "The Journal of arthroplasty",
-              "count": 12
+              "count": 13
             },
             {
               "name": "Spine deformity",
@@ -25361,11 +25379,19 @@
               "count": 9
             },
             {
-              "name": "arthroplasty",
-              "count": 6
+              "name": "joint",
+              "count": 8
             },
             {
-              "name": "joint",
+              "name": "arthroplasty",
+              "count": 7
+            },
+            {
+              "name": "hip",
+              "count": 7
+            },
+            {
+              "name": "minimum",
               "count": 6
             },
             {
@@ -25373,30 +25399,22 @@
               "count": 6
             },
             {
-              "name": "using",
+              "name": "space",
               "count": 6
             },
             {
-              "name": "hip",
-              "count": 5
-            },
-            {
-              "name": "minimum",
-              "count": 5
-            },
-            {
-              "name": "space",
-              "count": 5
-            },
-            {
               "name": "total",
-              "count": 5
+              "count": 6
+            },
+            {
+              "name": "using",
+              "count": 6
             }
           ],
           "topCoauthors": [
             {
               "name": "Cody C Wyles",
-              "count": 23
+              "count": 24
             },
             {
               "name": "Michael J Taunton",
@@ -25439,7 +25457,7 @@
               "count": 4
             },
             {
-              "name": "Donald R Nixdorf",
+              "name": "Charles P Hannon",
               "count": 4
             }
           ]
