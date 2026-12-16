@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "updatedAt": "2026-12-15T06:12:00.817Z",
+  "updated": "2026-12-16",
+  "updatedAt": "2026-12-16T04:15:00.811Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -82456,6 +82456,24 @@
       ],
       "publications": [
         {
+          "id": "43188607",
+          "title": "A Network Analysis Examining Multi-Domain Risk Factors Associated With Suicidal Ideation Among Partnered Adults.",
+          "journal": "Family process",
+          "year": 2026,
+          "doi": "10.1111/famp.70231",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188607/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 3,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
           "id": "42619795",
           "title": "Defining strain variation in the maintenance of Borrelia turicatae during hyperparasitism and transovarial transmission in the tick vector.",
           "journal": "bioRxiv : the preprint server for biology",
@@ -82568,14 +82586,14 @@
         }
       ],
       "authorCounts": {
-        "first": 1,
+        "first": 2,
         "last": 1,
-        "total": 6,
-        "known": 6
+        "total": 7,
+        "known": 7
       },
       "signals": {
         "positive": {
-          "count": 6,
+          "count": 7,
           "yearRange": {
             "min": 2025,
             "max": 2026
@@ -82587,7 +82605,7 @@
             },
             {
               "year": 2026,
-              "count": 5
+              "count": 6
             }
           ],
           "topJournals": [
@@ -82608,6 +82626,10 @@
               "count": 1
             },
             {
+              "name": "Family process",
+              "count": 1
+            },
+            {
               "name": "Journal of marital and family therapy",
               "count": 1
             },
@@ -82619,6 +82641,10 @@
           "topKeywords": [
             {
               "name": "among",
+              "count": 4
+            },
+            {
+              "name": "adults",
               "count": 3
             },
             {
@@ -82630,15 +82656,15 @@
               "count": 3
             },
             {
-              "name": "adults",
-              "count": 2
+              "name": "suicidal",
+              "count": 3
             },
             {
               "name": "gender",
               "count": 2
             },
             {
-              "name": "suicidal",
+              "name": "ideation",
               "count": 2
             },
             {
@@ -82650,29 +82676,29 @@
               "count": 1
             },
             {
+              "name": "analysis",
+              "count": 1
+            },
+            {
+              "name": "associated",
+              "count": 1
+            },
+            {
               "name": "behaviors",
-              "count": 1
-            },
-            {
-              "name": "black",
-              "count": 1
-            },
-            {
-              "name": "borrelia",
-              "count": 1
-            },
-            {
-              "name": "circulation",
               "count": 1
             }
           ],
           "topCoauthors": [
             {
+              "name": "Haiden Hice",
+              "count": 3
+            },
+            {
               "name": "Alexander R Kneubehl",
               "count": 2
             },
             {
-              "name": "Haiden Hice",
+              "name": "Cante Nakanishi",
               "count": 2
             },
             {
@@ -82697,10 +82723,6 @@
             },
             {
               "name": "Broderick Pearson",
-              "count": 1
-            },
-            {
-              "name": "Cante Nakanishi",
               "count": 1
             },
             {
@@ -83083,7 +83105,9 @@
           "doi": "10.4269/ajtmh.24-0341",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39499951/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -93227,7 +93251,8 @@
           "doi": "10.1016/j.eatbeh.2024.101931",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39571328/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
