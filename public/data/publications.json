@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "updatedAt": "2026-12-16T04:15:00.811Z",
+  "updatedAt": "2026-12-16T19:26:23.595Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -56743,6 +56743,24 @@
           }
         },
         {
+          "id": "43192584",
+          "title": "Obesity and risk of stomach cancer and its subtypes: a pooled analysis of 2 million adults.",
+          "journal": "The Lancet. Oncology",
+          "year": 2026,
+          "doi": "10.1016/S1470-2045(26)00441-9",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192584/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 30,
+            "total": 54,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42458815",
           "title": "Plasma insulin-like growth Factor-Binding protein 7 predicts 20-Year Cancer-Specific and overall survival in ARIC.",
           "journal": "Journal of the National Cancer Institute",
@@ -59120,12 +59138,12 @@
       "authorCounts": {
         "first": 11,
         "last": 24,
-        "total": 126,
-        "known": 126
+        "total": 127,
+        "known": 127
       },
       "signals": {
         "positive": {
-          "count": 126,
+          "count": 127,
           "yearRange": {
             "min": 2013,
             "max": 2026
@@ -59185,7 +59203,7 @@
             },
             {
               "year": 2026,
-              "count": 13
+              "count": 14
             }
           ],
           "topJournals": [
@@ -59233,11 +59251,11 @@
           "topKeywords": [
             {
               "name": "cancer",
-              "count": 103
+              "count": 104
             },
             {
               "name": "risk",
-              "count": 85
+              "count": 86
             },
             {
               "name": "study",
@@ -59252,16 +59270,16 @@
               "count": 27
             },
             {
+              "name": "analysis",
+              "count": 23
+            },
+            {
               "name": "atherosclerosis",
               "count": 23
             },
             {
               "name": "communities",
               "count": 23
-            },
-            {
-              "name": "analysis",
-              "count": 22
             },
             {
               "name": "colorectal",
@@ -59310,23 +59328,23 @@
               "count": 14
             },
             {
+              "name": "Alicja Wolk",
+              "count": 13
+            },
+            {
+              "name": "Kim Robien",
+              "count": 13
+            },
+            {
               "name": "Pamela L Lutsey",
               "count": 13
             },
             {
-              "name": "Alicja Wolk",
-              "count": 12
-            },
-            {
-              "name": "Kim Robien",
-              "count": 12
-            },
-            {
-              "name": "Linda M Liao",
-              "count": 12
-            },
-            {
               "name": "Piet A van den Brandt",
+              "count": 13
+            },
+            {
+              "name": "Caroline Y Um",
               "count": 12
             }
           ]
