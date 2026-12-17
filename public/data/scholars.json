@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "updatedAt": "2026-12-16T19:20:34.945Z",
+  "updated": "2026-12-17",
+  "updatedAt": "2026-12-17T15:41:09.787Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -16526,7 +16526,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "id": "39115469",
@@ -28197,6 +28198,25 @@
             "Review"
           ],
           "versionLinks": [],
+          "id": "43198977",
+          "title": "Portopulmonary hypertension: updated insights into pathobiological mechanisms and therapies.",
+          "journal": "European respiratory review : an official journal of the European Respiratory Society",
+          "year": 2026,
+          "doi": "10.1183/16000617.0129-2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198977/",
+          "authorship": {
+            "position": 2,
+            "total": 8,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Journal Article",
+            "Review"
+          ],
+          "versionLinks": [],
           "id": "41918066",
           "title": "The Importance of Liver-Lung Communication in Pulmonary Vascular Diseases.",
           "journal": "Comprehensive physiology",
@@ -28742,12 +28762,12 @@
       "authorCounts": {
         "first": 14,
         "last": 3,
-        "total": 33,
-        "known": 33
+        "total": 34,
+        "known": 34
       },
       "signals": {
         "positive": {
-          "count": 33,
+          "count": 34,
           "yearRange": {
             "min": 2020,
             "max": 2026
@@ -28779,7 +28799,7 @@
             },
             {
               "year": 2026,
-              "count": 7
+              "count": 8
             }
           ],
           "topJournals": [
@@ -28831,7 +28851,7 @@
             },
             {
               "name": "hypertension",
-              "count": 21
+              "count": 22
             },
             {
               "name": "right",
@@ -28881,7 +28901,7 @@
             },
             {
               "name": "Thenappan Thenappan",
-              "count": 17
+              "count": 18
             },
             {
               "name": "Felipe Kazmirczak",
@@ -28901,7 +28921,11 @@
             },
             {
               "name": "Stephen L Archer",
-              "count": 5
+              "count": 6
+            },
+            {
+              "name": "Alexander Khoruts",
+              "count": 4
             },
             {
               "name": "Christopher J Rhodes",
@@ -28917,10 +28941,6 @@
             },
             {
               "name": "Minwoo Kim",
-              "count": 4
-            },
-            {
-              "name": "Neal T Vogel",
               "count": 4
             }
           ]

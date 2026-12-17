@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "updatedAt": "2026-12-16T19:26:23.595Z",
+  "updated": "2026-12-17",
+  "updatedAt": "2026-12-17T15:47:06.459Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -1501,7 +1501,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/38986672/",
           "publicationTypes": [
             "Journal Article",
-            "Review"
+            "Review",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -9540,7 +9541,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43167293/",
           "publicationTypes": [
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Observational Study"
           ],
           "versionLinks": [],
           "authorship": {
@@ -63962,7 +63964,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/39048273/",
           "publicationTypes": [
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
