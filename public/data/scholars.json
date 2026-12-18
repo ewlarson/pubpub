@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "updatedAt": "2026-12-17T15:41:09.787Z",
+  "updated": "2026-12-18",
+  "updatedAt": "2026-12-18T15:40:32.782Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -7052,6 +7052,24 @@
             "Journal Article"
           ],
           "versionLinks": [],
+          "id": "43204217",
+          "title": "Malaria cytokine-induced memory-like NK cell differentiation enhances antibody-dependent function and enables therapeutic targeting.",
+          "journal": "Cell reports",
+          "year": 2026,
+          "doi": "10.1016/j.celrep.2026.118490",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204217/",
+          "authorship": {
+            "position": 0,
+            "total": 11,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
           "id": "42578913",
           "title": "Medico-legal characteristics of psychodermatology cases in US courts (1914-2025).",
           "journal": "Journal of the American Academy of Dermatology",
@@ -7284,14 +7302,14 @@
         }
       ],
       "authorCounts": {
-        "first": 6,
+        "first": 7,
         "last": 1,
-        "total": 13,
-        "known": 13
+        "total": 14,
+        "known": 14
       },
       "signals": {
         "positive": {
-          "count": 13,
+          "count": 14,
           "yearRange": {
             "min": 2023,
             "max": 2026
@@ -7311,7 +7329,7 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
@@ -7329,6 +7347,10 @@
             },
             {
               "name": "Acta tropica",
+              "count": 1
+            },
+            {
+              "name": "Cell reports",
               "count": 1
             },
             {
@@ -7355,7 +7377,7 @@
           "topKeywords": [
             {
               "name": "cell",
-              "count": 3
+              "count": 4
             },
             {
               "name": "children",
@@ -7367,6 +7389,10 @@
             },
             {
               "name": "ace2",
+              "count": 2
+            },
+            {
+              "name": "antibody",
               "count": 2
             },
             {
@@ -7386,30 +7412,30 @@
               "count": 2
             },
             {
+              "name": "cytokine",
+              "count": 2
+            },
+            {
               "name": "dupilumab",
               "count": 2
             },
             {
               "name": "dysfunction",
               "count": 2
-            },
-            {
-              "name": "human",
-              "count": 2
-            },
-            {
-              "name": "infection",
-              "count": 2
             }
           ],
           "topCoauthors": [
             {
               "name": "Geoffrey T Hart",
-              "count": 7
+              "count": 8
             },
             {
               "name": "Jules A Sangala",
-              "count": 5
+              "count": 6
+            },
+            {
+              "name": "Jeffrey S Miller",
+              "count": 4
             },
             {
               "name": "Venkatramana D Krishna",
@@ -7420,15 +7446,19 @@
               "count": 3
             },
             {
+              "name": "Chandy C John",
+              "count": 3
+            },
+            {
               "name": "Christina Boull",
               "count": 3
             },
             {
-              "name": "Dustin Hicks",
+              "name": "Christine M Henzler",
               "count": 3
             },
             {
-              "name": "Jeffrey S Miller",
+              "name": "Dustin Hicks",
               "count": 3
             },
             {
@@ -7442,14 +7472,6 @@
             {
               "name": "Maxim C-J Cheeran",
               "count": 3
-            },
-            {
-              "name": "Sheilagh M Maguiness",
-              "count": 3
-            },
-            {
-              "name": "Aaron Khaimraj",
-              "count": 2
             }
           ]
         },
@@ -22129,7 +22151,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, U.S. Gov't, P.H.S."
           ],
           "versionLinks": [],
           "id": "38331046",

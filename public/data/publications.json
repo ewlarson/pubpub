@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "updatedAt": "2026-12-17T15:47:06.459Z",
+  "updated": "2026-12-18",
+  "updatedAt": "2026-12-18T15:46:35.791Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -35258,7 +35258,8 @@
           "doi": "10.1542/peds.2025-074802",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41871826/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "versionLinks": [],
           "authorship": {
@@ -66120,7 +66121,8 @@
           "doi": "10.1080/08959420.2023.2226300",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37348486/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -103171,7 +103173,8 @@
           "doi": "10.1080/08959420.2023.2226300",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37348486/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
