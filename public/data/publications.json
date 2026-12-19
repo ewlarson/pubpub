@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "updatedAt": "2026-12-18T15:46:35.791Z",
+  "updated": "2026-12-19",
+  "updatedAt": "2026-12-19T15:02:00.952Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -9478,6 +9478,24 @@
           }
         },
         {
+          "id": "43211777",
+          "title": "Factors Associated with Clinical Outcomes Following CD19 CAR T-Cell Therapy for Large B-Cell Lymphoma: A CIBMTR Analysis.",
+          "journal": "Transplantation and cellular therapy",
+          "year": 2026,
+          "doi": "10.1016/j.jtct.2026.12.027",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211777/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 7,
+            "total": 47,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42896626",
           "title": "Favorable Survival for Older Adults Treated With Axi-cel and Tisa-cel CD19 CAR-T Therapy for Relapsed/Refractory DLBCL: A U.S. Multicenter Comparative Analysis.",
           "journal": "Transplantation and cellular therapy",
@@ -12813,12 +12831,12 @@
       "authorCounts": {
         "first": 17,
         "last": 25,
-        "total": 173,
-        "known": 173
+        "total": 174,
+        "known": 174
       },
       "signals": {
         "positive": {
-          "count": 173,
+          "count": 174,
           "yearRange": {
             "min": 2012,
             "max": 2026
@@ -12882,7 +12900,7 @@
             },
             {
               "year": 2026,
-              "count": 15
+              "count": 16
             }
           ],
           "topJournals": [
@@ -12896,7 +12914,7 @@
             },
             {
               "name": "Transplantation and cellular therapy",
-              "count": 20
+              "count": 21
             },
             {
               "name": "Blood",
@@ -12930,22 +12948,22 @@
           "topKeywords": [
             {
               "name": "cell",
-              "count": 140
+              "count": 142
             },
             {
               "name": "lymphoma",
-              "count": 89
+              "count": 90
             },
             {
               "name": "transplantation",
               "count": 72
             },
             {
-              "name": "after",
-              "count": 41
+              "name": "therapy",
+              "count": 42
             },
             {
-              "name": "therapy",
+              "name": "after",
               "count": 41
             },
             {
@@ -12958,18 +12976,18 @@
             },
             {
               "name": "outcomes",
-              "count": 35
+              "count": 36
             },
             {
               "name": "leukemia",
               "count": 32
             },
             {
-              "name": "allogeneic",
-              "count": 26
+              "name": "large",
+              "count": 27
             },
             {
-              "name": "large",
+              "name": "allogeneic",
               "count": 26
             },
             {
@@ -12996,7 +13014,7 @@
             },
             {
               "name": "Miguel-Angel Perales",
-              "count": 19
+              "count": 20
             },
             {
               "name": "Reem Karmali",
@@ -13011,20 +13029,20 @@
               "count": 17
             },
             {
+              "name": "Joseph P McGuirk",
+              "count": 17
+            },
+            {
               "name": "Manali Kamdar",
+              "count": 17
+            },
+            {
+              "name": "Peter A Riedell",
               "count": 17
             },
             {
               "name": "Timothy S Fenske",
               "count": 17
-            },
-            {
-              "name": "Joseph P McGuirk",
-              "count": 16
-            },
-            {
-              "name": "Michael R Bishop",
-              "count": 16
             }
           ]
         },
@@ -77718,7 +77736,7 @@
       "publications": [
         {
           "id": "43122754",
-          "title": "Longitudinal single-cell and spatial transcriptomics reveals intratumor heterogeneity, therapeutic response, and comparative value of canine marginal zone lymphoma.",
+          "title": "Longitudinal Single-Cell and Spatial Transcriptomics Reveal Intratumor Heterogeneity, Therapeutic Response, and Comparative Value of Canine Marginal Zone Lymphoma.",
           "journal": "Cancer research communications",
           "year": 2026,
           "doi": "10.1158/2767-9764.CRC-26-0490",
@@ -89620,6 +89638,24 @@
           }
         },
         {
+          "id": "43210811",
+          "title": "Quantitative T2, fat fraction, and diffusion mapping of the proximal femora of children with early-stage Legg-Calvé-Perthes disease: A pilot study.",
+          "journal": "PloS one",
+          "year": 2026,
+          "doi": "10.1371/journal.pone.0364728",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210811/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 4,
+            "total": 5,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "42237731",
           "title": "Relaxation Time Mapping of Early-Stage Osteonecrosis of the Femoral Head: An In Vivo Piglet Model Study.",
           "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
@@ -90135,13 +90171,13 @@
       ],
       "authorCounts": {
         "first": 3,
-        "last": 8,
-        "total": 29,
-        "known": 29
+        "last": 9,
+        "total": 30,
+        "known": 30
       },
       "signals": {
         "positive": {
-          "count": 29,
+          "count": 30,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -90177,7 +90213,7 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -90190,11 +90226,11 @@
               "count": 3
             },
             {
-              "name": "JOR spine",
-              "count": 2
+              "name": "PloS one",
+              "count": 3
             },
             {
-              "name": "PloS one",
+              "name": "JOR spine",
               "count": 2
             },
             {
@@ -90236,46 +90272,46 @@
               "count": 8
             },
             {
+              "name": "mapping",
+              "count": 7
+            },
+            {
               "name": "using",
               "count": 7
+            },
+            {
+              "name": "calv",
+              "count": 6
+            },
+            {
+              "name": "disease",
+              "count": 6
             },
             {
               "name": "intervertebral",
               "count": 6
             },
             {
-              "name": "mapping",
+              "name": "legg",
               "count": 6
             },
             {
-              "name": "calv",
-              "count": 5
+              "name": "perthes",
+              "count": 6
+            },
+            {
+              "name": "quantitative",
+              "count": 6
             },
             {
               "name": "cartilage",
-              "count": 5
-            },
-            {
-              "name": "disease",
-              "count": 5
-            },
-            {
-              "name": "dissecans",
-              "count": 5
-            },
-            {
-              "name": "femoral",
-              "count": 5
-            },
-            {
-              "name": "juvenile",
               "count": 5
             }
           ],
           "topCoauthors": [
             {
               "name": "Erick O Buko",
-              "count": 14
+              "count": 15
             },
             {
               "name": "Ferenc T&#xf3;th",
@@ -90302,11 +90338,11 @@
               "count": 5
             },
             {
-              "name": "Elizabeth W Bradley",
-              "count": 4
+              "name": "Jennifer C Laine",
+              "count": 5
             },
             {
-              "name": "Jennifer C Laine",
+              "name": "Elizabeth W Bradley",
               "count": 4
             },
             {
@@ -90318,7 +90354,7 @@
               "count": 3
             },
             {
-              "name": "Bradley J Nelson",
+              "name": "Ashton A Amann",
               "count": 3
             }
           ]
@@ -103098,7 +103134,8 @@
           "doi": "10.1111/jgs.18919",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38593246/",
           "publicationTypes": [
-            "Letter"
+            "Letter",
+            "Research Support, U.S. Gov't, P.H.S."
           ],
           "versionLinks": [],
           "authorship": {

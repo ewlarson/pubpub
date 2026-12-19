@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "updatedAt": "2026-12-18T15:40:32.782Z",
+  "updated": "2026-12-19",
+  "updatedAt": "2026-12-19T14:56:16.462Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -15770,6 +15770,24 @@
             "Journal Article"
           ],
           "versionLinks": [],
+          "id": "43209035",
+          "title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score in 2 Study Cohorts.",
+          "journal": "Journal of biological rhythms",
+          "year": 2026,
+          "doi": "10.1177/07487304261511226",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209035/",
+          "authorship": {
+            "position": 2,
+            "total": 17,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
           "id": "40758288",
           "title": "Childhood behavioral inhibition and overcontrol: Risk for psychiatric and peer outcomes.",
           "journal": "Developmental psychology",
@@ -15999,12 +16017,12 @@
       "authorCounts": {
         "first": 7,
         "last": 0,
-        "total": 14,
-        "known": 14
+        "total": 15,
+        "known": 15
       },
       "signals": {
         "positive": {
-          "count": 14,
+          "count": 15,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -16036,7 +16054,7 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
@@ -16069,15 +16087,15 @@
               "count": 1
             },
             {
+              "name": "Journal of biological rhythms",
+              "count": 1
+            },
+            {
               "name": "medRxiv : the preprint server for health sciences",
               "count": 1
             },
             {
               "name": "NeuroImage",
-              "count": 1
-            },
-            {
-              "name": "Neuron",
               "count": 1
             }
           ],
@@ -16085,6 +16103,10 @@
             {
               "name": "brain",
               "count": 6
+            },
+            {
+              "name": "cortisol",
+              "count": 5
             },
             {
               "name": "social",
@@ -16107,7 +16129,7 @@
               "count": 4
             },
             {
-              "name": "cortisol",
+              "name": "cycle",
               "count": 3
             },
             {
@@ -16125,19 +16147,19 @@
             {
               "name": "activity",
               "count": 2
-            },
-            {
-              "name": "associated",
-              "count": 2
             }
           ],
           "topCoauthors": [
             {
               "name": "Deanna M Barch",
-              "count": 7
+              "count": 8
             },
             {
               "name": "Cynthia E Rogers",
+              "count": 6
+            },
+            {
+              "name": "Christopher D Smyser",
               "count": 5
             },
             {
@@ -16145,11 +16167,11 @@
               "count": 5
             },
             {
-              "name": "Christopher D Smyser",
-              "count": 4
+              "name": "Joan Luby",
+              "count": 5
             },
             {
-              "name": "Joan Luby",
+              "name": "Barbara B Warner",
               "count": 4
             },
             {
@@ -16158,10 +16180,6 @@
             },
             {
               "name": "Ashley N Nielsen",
-              "count": 3
-            },
-            {
-              "name": "Barbara B Warner",
               "count": 3
             },
             {
@@ -16177,7 +16195,7 @@
               "count": 3
             },
             {
-              "name": "Dominique Meyer",
+              "name": "Bruce A Rosa",
               "count": 2
             }
           ]
@@ -28457,7 +28475,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "id": "39421926",
