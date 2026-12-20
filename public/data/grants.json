@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "updatedAt": "2026-12-19T15:02:00.952Z",
+  "updated": "2026-12-20",
+  "updatedAt": "2026-12-20T15:13:28.372Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -2762,17 +2762,6 @@
           "coreProjectNum": "R01AG087526"
         },
         {
-          "id": "3R01NS129739-04S1",
-          "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
-          "role": "PI",
-          "amount": 146702,
-          "startDate": "2023-01-01",
-          "endDate": "2026-11-30",
-          "fiscalYear": 2026,
-          "url": "https://reporter.nih.gov/project-details/11472058",
-          "coreProjectNum": "R01NS129739"
-        },
-        {
           "id": "5R01NS129739-04",
           "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
           "role": "PI",
@@ -2781,6 +2770,17 @@
           "endDate": "2026-11-30",
           "fiscalYear": 2026,
           "url": "https://reporter.nih.gov/project-details/11234314",
+          "coreProjectNum": "R01NS129739"
+        },
+        {
+          "id": "3R01NS129739-04S1",
+          "title": "MB-SWIFT as a novel approach for simultaneous functional imaging of the brain and spinal cord",
+          "role": "PI",
+          "amount": 146702,
+          "startDate": "2023-01-01",
+          "endDate": "2026-11-30",
+          "fiscalYear": 2026,
+          "url": "https://reporter.nih.gov/project-details/11472058",
           "coreProjectNum": "R01NS129739"
         },
         {

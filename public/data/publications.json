@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "updatedAt": "2026-12-19T15:02:00.952Z",
+  "updated": "2026-12-20",
+  "updatedAt": "2026-12-20T15:13:28.372Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -6613,6 +6613,24 @@
       ],
       "publications": [
         {
+          "id": "43215133",
+          "title": "Abstract Supplement: Public Health.",
+          "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+          "year": 2026,
+          "doi": "10.1002/alz71970_001891",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43215133/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 1,
+            "total": 2,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "41738518",
           "title": "Advancing brain health equity with Indigenous peoples: A critical imperative.",
           "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -6709,13 +6727,13 @@
       ],
       "authorCounts": {
         "first": 1,
-        "last": 0,
-        "total": 5,
-        "known": 5
+        "last": 1,
+        "total": 6,
+        "known": 6
       },
       "signals": {
         "positive": {
-          "count": 5,
+          "count": 6,
           "yearRange": {
             "min": 2025,
             "max": 2026
@@ -6727,13 +6745,13 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
             {
               "name": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-              "count": 1
+              "count": 2
             },
             {
               "name": "Journal of gerontological social work",
@@ -6755,7 +6773,7 @@
           "topKeywords": [
             {
               "name": "health",
-              "count": 5
+              "count": 6
             },
             {
               "name": "aging",
@@ -6782,6 +6800,10 @@
               "count": 2
             },
             {
+              "name": "abstract",
+              "count": 1
+            },
+            {
               "name": "active",
               "count": 1
             },
@@ -6795,10 +6817,6 @@
             },
             {
               "name": "advancing",
-              "count": 1
-            },
-            {
-              "name": "analysis",
               "count": 1
             }
           ],
@@ -6828,6 +6846,10 @@
               "count": 1
             },
             {
+              "name": "Antonia Jean Clarke",
+              "count": 1
+            },
+            {
               "name": "Arantxa Sanchez Boluarte",
               "count": 1
             },
@@ -6845,10 +6867,6 @@
             },
             {
               "name": "Chontel Gibson",
-              "count": 1
-            },
-            {
-              "name": "Diane C Gooding",
               "count": 1
             }
           ]
@@ -51245,6 +51263,24 @@
           }
         },
         {
+          "id": "43216832",
+          "title": "Evaluation of continuous glucose monitoring thresholds for diabetes screening in cystic fibrosis.",
+          "journal": "Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society",
+          "year": 2026,
+          "doi": "10.1016/j.jcf.2026.12.001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216832/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 6,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "41932619",
           "title": "Obesity and Metabolic Complications in Cystic Fibrosis.",
           "journal": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
@@ -52294,12 +52330,12 @@
       "authorCounts": {
         "first": 11,
         "last": 17,
-        "total": 58,
-        "known": 58
+        "total": 59,
+        "known": 59
       },
       "signals": {
         "positive": {
-          "count": 58,
+          "count": 59,
           "yearRange": {
             "min": 2013,
             "max": 2026
@@ -52359,13 +52395,13 @@
             },
             {
               "year": 2026,
-              "count": 5
+              "count": 6
             }
           ],
           "topJournals": [
             {
               "name": "Journal of cystic fibrosis : official journal of the European Cystic Fibrosis Society",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Journal of clinical & translational endocrinology",
@@ -52407,15 +52443,15 @@
           "topKeywords": [
             {
               "name": "diabetes",
-              "count": 30
+              "count": 31
             },
             {
               "name": "cystic",
-              "count": 25
+              "count": 26
             },
             {
               "name": "fibrosis",
-              "count": 25
+              "count": 26
             },
             {
               "name": "hypoglycemia",
@@ -52434,15 +52470,15 @@
               "count": 8
             },
             {
+              "name": "glucose",
+              "count": 7
+            },
+            {
               "name": "adults",
               "count": 6
             },
             {
               "name": "during",
-              "count": 6
-            },
-            {
-              "name": "glucose",
               "count": 6
             },
             {
@@ -52477,15 +52513,15 @@
             },
             {
               "name": "Christine L Chan",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Katie Larson Ode",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Andrea Granados",
-              "count": 7
+              "count": 8
             },
             {
               "name": "Silvia Mangia",
@@ -68216,7 +68252,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/38442320/",
           "publicationTypes": [
             "Review",
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, U.S. Gov't, P.H.S."
           ],
           "versionLinks": [],
           "authorship": {
@@ -68309,7 +68347,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/38985685/",
           "publicationTypes": [
             "Journal Article",
-            "Scoping Review"
+            "Scoping Review",
+            "Research Support, Non-U.S. Gov't",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
