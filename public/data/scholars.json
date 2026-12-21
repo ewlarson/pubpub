@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updatedAt": "2026-12-20T15:07:26.001Z",
+  "updated": "2026-12-21",
+  "updatedAt": "2026-12-21T18:39:13.008Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -23126,6 +23126,24 @@
             "Journal Article"
           ],
           "versionLinks": [],
+          "id": "43219126",
+          "title": "Associations of missed study visits with clinical status and cigarette smoking in longitudinal studies of bipolar disorder and schizophrenia.",
+          "journal": "BJPsych open",
+          "year": 2026,
+          "doi": "10.1192/bjo.2026.12142",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219126/",
+          "authorship": {
+            "position": 2,
+            "total": 6,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
           "id": "41804918",
           "title": "Expanding Coordinated Specialty Care to Early-Stage Bipolar Disorder: Development and Implementation of the STRIDE Model.",
           "journal": "Early intervention in psychiatry",
@@ -23317,12 +23335,12 @@
       "authorCounts": {
         "first": 8,
         "last": 0,
-        "total": 10,
-        "known": 10
+        "total": 11,
+        "known": 11
       },
       "signals": {
         "positive": {
-          "count": 10,
+          "count": 11,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -23354,10 +23372,14 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
+            {
+              "name": "BJPsych open",
+              "count": 1
+            },
             {
               "name": "Early intervention in psychiatry",
               "count": 1
@@ -23393,19 +23415,19 @@
             {
               "name": "Social neuroscience",
               "count": 1
-            },
-            {
-              "name": "The Journal of clinical psychiatry",
-              "count": 1
             }
           ],
           "topKeywords": [
             {
               "name": "schizophrenia",
-              "count": 5
+              "count": 6
             },
             {
               "name": "cognitive",
+              "count": 4
+            },
+            {
+              "name": "disorder",
               "count": 4
             },
             {
@@ -23421,11 +23443,11 @@
               "count": 4
             },
             {
-              "name": "cognition",
+              "name": "bipolar",
               "count": 3
             },
             {
-              "name": "disorder",
+              "name": "cognition",
               "count": 3
             },
             {
@@ -23433,19 +23455,15 @@
               "count": 3
             },
             {
+              "name": "study",
+              "count": 3
+            },
+            {
               "name": "adults",
               "count": 2
             },
             {
-              "name": "bipolar",
-              "count": 2
-            },
-            {
               "name": "early",
-              "count": 2
-            },
-            {
-              "name": "functioning",
               "count": 2
             }
           ],
@@ -23455,11 +23473,15 @@
               "count": 6
             },
             {
+              "name": "David J Bond",
+              "count": 3
+            },
+            {
               "name": "Christine I Hooker",
               "count": 2
             },
             {
-              "name": "David J Bond",
+              "name": "Erich Kummerfeld",
               "count": 2
             },
             {
@@ -23493,10 +23515,6 @@
             {
               "name": "Stephanie A Hooker",
               "count": 2
-            },
-            {
-              "name": "A Lauren Crain",
-              "count": 1
             }
           ]
         },

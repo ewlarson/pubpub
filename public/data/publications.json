@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updatedAt": "2026-12-20T15:13:28.372Z",
+  "updated": "2026-12-21",
+  "updatedAt": "2026-12-21T18:45:03.715Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -6613,24 +6613,6 @@
       ],
       "publications": [
         {
-          "id": "43215133",
-          "title": "Abstract Supplement: Public Health.",
-          "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-          "year": 2026,
-          "doi": "10.1002/alz71970_001891",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43215133/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "versionLinks": [],
-          "authorship": {
-            "position": 1,
-            "total": 2,
-            "isFirst": false,
-            "isLast": true
-          }
-        },
-        {
           "id": "41738518",
           "title": "Advancing brain health equity with Indigenous peoples: A critical imperative.",
           "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -6649,6 +6631,24 @@
             "total": 24,
             "isFirst": false,
             "isLast": false
+          }
+        },
+        {
+          "id": "43215133",
+          "title": "Indigenous‐led, Strengths‐based Models for Brain Health and Dementia Risk Reduction.",
+          "journal": "Alzheimer's & Dementia",
+          "year": 2026,
+          "doi": "10.1002/alz71970_001891",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43215133/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 1,
+            "total": 2,
+            "isFirst": false,
+            "isLast": true
           }
         },
         {
@@ -6750,8 +6750,12 @@
           ],
           "topJournals": [
             {
+              "name": "Alzheimer's & Dementia",
+              "count": 1
+            },
+            {
               "name": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-              "count": 2
+              "count": 1
             },
             {
               "name": "Journal of gerontological social work",
@@ -6776,6 +6780,10 @@
               "count": 6
             },
             {
+              "name": "indigenous",
+              "count": 4
+            },
+            {
               "name": "aging",
               "count": 3
             },
@@ -6784,11 +6792,11 @@
               "count": 3
             },
             {
-              "name": "indigenous",
-              "count": 3
+              "name": "among",
+              "count": 2
             },
             {
-              "name": "among",
+              "name": "brain",
               "count": 2
             },
             {
@@ -6798,10 +6806,6 @@
             {
               "name": "study",
               "count": 2
-            },
-            {
-              "name": "abstract",
-              "count": 1
             },
             {
               "name": "active",
@@ -41097,6 +41101,24 @@
           }
         },
         {
+          "id": "43217683",
+          "title": "Comparing statistical power of smoking abstinence endpoints in reduced nicotine content cigarette trials among adults with daily smoking.",
+          "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+          "year": 2026,
+          "doi": "10.1093/ntr/ntag293",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217683/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 7,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42049299",
           "title": "Comprehensive proteomic classifier for molecular characterisation of pulmonary sarcoidosis: protocol for a longitudinal multi-centre study to evaluate bronchoalveolar fluid and cell diagnostic and prognostic biomarkers of pulmonary sarcoidosis.",
           "journal": "BMJ open",
@@ -42484,12 +42506,12 @@
       "authorCounts": {
         "first": 8,
         "last": 21,
-        "total": 68,
-        "known": 68
+        "total": 69,
+        "known": 69
       },
       "signals": {
         "positive": {
-          "count": 68,
+          "count": 69,
           "yearRange": {
             "min": 2016,
             "max": 2026
@@ -42537,7 +42559,7 @@
             },
             {
               "year": 2026,
-              "count": 6
+              "count": 7
             }
           ],
           "topJournals": [
@@ -84506,6 +84528,24 @@
           }
         },
         {
+          "id": "42925423",
+          "title": "Cost-effectiveness analysis of an mHealth intervention to improve hypertension control in patients with elevated cardiovascular risk.",
+          "journal": "American journal of hypertension",
+          "year": 2026,
+          "doi": "10.1093/ajh/hpag127",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42925423/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 7,
+            "total": 9,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "41743490",
           "title": "Design and Implementation of a State-Wide Network for Near Real-Time Public Health Surveillance and Research: The Minnesota Electronic Health Record Consortium Experience.",
           "journal": "Learning health systems",
@@ -86641,12 +86681,12 @@
       "authorCounts": {
         "first": 14,
         "last": 35,
-        "total": 110,
-        "known": 110
+        "total": 111,
+        "known": 111
       },
       "signals": {
         "positive": {
-          "count": 110,
+          "count": 111,
           "yearRange": {
             "min": 2014,
             "max": 2026
@@ -86702,7 +86742,7 @@
             },
             {
               "year": 2026,
-              "count": 13
+              "count": 14
             }
           ],
           "topJournals": [
@@ -86723,16 +86763,16 @@
               "count": 7
             },
             {
+              "name": "American journal of hypertension",
+              "count": 6
+            },
+            {
               "name": "Hypertension (Dallas, Tex. : 1979)",
               "count": 6
             },
             {
               "name": "Kidney medicine",
               "count": 6
-            },
-            {
-              "name": "American journal of hypertension",
-              "count": 5
             },
             {
               "name": "American journal of nephrology",
@@ -86778,11 +86818,11 @@
             },
             {
               "name": "hypertension",
-              "count": 18
+              "count": 19
             },
             {
               "name": "patients",
-              "count": 15
+              "count": 16
             },
             {
               "name": "ambulatory",
