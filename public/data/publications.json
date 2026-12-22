@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "updatedAt": "2026-12-21T18:45:03.715Z",
+  "updated": "2026-12-22",
+  "updatedAt": "2026-12-22T16:40:10.278Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -6634,6 +6634,24 @@
           }
         },
         {
+          "id": "43225877",
+          "title": "Exploring the Indigenous and Western determinants of health and PrEP continuum of care among Native Americans across Indian Country (United States of America): a systematic review.",
+          "journal": "Critical public health",
+          "year": 2026,
+          "doi": "10.1080/09581596.2026.2700165",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225877/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 3,
+            "total": 16,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "43215133",
           "title": "Indigenous‐led, Strengths‐based Models for Brain Health and Dementia Risk Reduction.",
           "journal": "Alzheimer's & Dementia",
@@ -6728,12 +6746,12 @@
       "authorCounts": {
         "first": 1,
         "last": 1,
-        "total": 6,
-        "known": 6
+        "total": 7,
+        "known": 7
       },
       "signals": {
         "positive": {
-          "count": 6,
+          "count": 7,
           "yearRange": {
             "min": 2025,
             "max": 2026
@@ -6745,7 +6763,7 @@
             },
             {
               "year": 2026,
-              "count": 3
+              "count": 4
             }
           ],
           "topJournals": [
@@ -6755,6 +6773,10 @@
             },
             {
               "name": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+              "count": 1
+            },
+            {
+              "name": "Critical public health",
               "count": 1
             },
             {
@@ -6777,14 +6799,18 @@
           "topKeywords": [
             {
               "name": "health",
-              "count": 6
+              "count": 7
             },
             {
               "name": "indigenous",
-              "count": 4
+              "count": 5
             },
             {
               "name": "aging",
+              "count": 3
+            },
+            {
+              "name": "among",
               "count": 3
             },
             {
@@ -6792,11 +6818,11 @@
               "count": 3
             },
             {
-              "name": "among",
+              "name": "brain",
               "count": 2
             },
             {
-              "name": "brain",
+              "name": "determinants",
               "count": 2
             },
             {
@@ -6808,19 +6834,15 @@
               "count": 2
             },
             {
+              "name": "across",
+              "count": 1
+            },
+            {
               "name": "active",
               "count": 1
             },
             {
               "name": "activities",
-              "count": 1
-            },
-            {
-              "name": "adults",
-              "count": 1
-            },
-            {
-              "name": "advancing",
               "count": 1
             }
           ],
@@ -6846,6 +6868,14 @@
               "count": 1
             },
             {
+              "name": "Amy Laird",
+              "count": 1
+            },
+            {
+              "name": "Andrew Hill",
+              "count": 1
+            },
+            {
               "name": "Antonia J Clarke",
               "count": 1
             },
@@ -6863,14 +6893,6 @@
             },
             {
               "name": "Bradley J Willcox",
-              "count": 1
-            },
-            {
-              "name": "Carey E Gleason",
-              "count": 1
-            },
-            {
-              "name": "Chontel Gibson",
               "count": 1
             }
           ]
@@ -73640,7 +73662,9 @@
           "doi": "10.1007/s00464-026-13228-z",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42649421/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study",
+            "Observational Study"
           ],
           "versionLinks": [],
           "authorship": {

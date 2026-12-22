@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "updatedAt": "2026-12-21T18:39:13.008Z",
+  "updated": "2026-12-22",
+  "updatedAt": "2026-12-22T16:34:01.993Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -15748,28 +15748,14 @@
         },
         {
           "publicationTypes": [
-            "Journal Article",
-            "Preprint"
-          ],
-          "versionLinks": [],
-          "id": "41810379",
-          "title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score Against Cosinor and JTK_CYCLE models.",
-          "journal": "medRxiv : the preprint server for health sciences",
-          "year": 2026,
-          "doi": "10.64898/2026.02.23.26346831",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41810379/",
-          "authorship": {
-            "position": 2,
-            "total": 17,
-            "isFirst": false,
-            "isLast": false
-          }
-        },
-        {
-          "publicationTypes": [
             "Journal Article"
           ],
-          "versionLinks": [],
+          "versionLinks": [
+            {
+              "type": "UpdateOf",
+              "id": "41810379"
+            }
+          ],
           "id": "43209035",
           "title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score in 2 Study Cohorts.",
           "journal": "Journal of biological rhythms",
@@ -15781,7 +15767,33 @@
             "total": 17,
             "isFirst": false,
             "isLast": false
-          }
+          },
+          "preprintVersions": [
+            {
+              "publicationTypes": [
+                "Journal Article",
+                "Preprint"
+              ],
+              "versionLinks": [
+                {
+                  "type": "UpdateIn",
+                  "id": "43209035"
+                }
+              ],
+              "id": "41810379",
+              "title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score Against Cosinor and JTK_CYCLE models.",
+              "journal": "medRxiv : the preprint server for health sciences",
+              "year": 2026,
+              "doi": "10.64898/2026.02.23.26346831",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41810379/",
+              "authorship": {
+                "position": 2,
+                "total": 17,
+                "isFirst": false,
+                "isLast": false
+              }
+            }
+          ]
         },
         {
           "publicationTypes": [
@@ -16017,12 +16029,12 @@
       "authorCounts": {
         "first": 7,
         "last": 0,
-        "total": 15,
-        "known": 15
+        "total": 14,
+        "known": 14
       },
       "signals": {
         "positive": {
-          "count": 15,
+          "count": 14,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -16054,7 +16066,7 @@
             },
             {
               "year": 2026,
-              "count": 3
+              "count": 2
             }
           ],
           "topJournals": [
@@ -16091,11 +16103,11 @@
               "count": 1
             },
             {
-              "name": "medRxiv : the preprint server for health sciences",
+              "name": "NeuroImage",
               "count": 1
             },
             {
-              "name": "NeuroImage",
+              "name": "Neuron",
               "count": 1
             }
           ],
@@ -16103,10 +16115,6 @@
             {
               "name": "brain",
               "count": 6
-            },
-            {
-              "name": "cortisol",
-              "count": 5
             },
             {
               "name": "social",
@@ -16129,7 +16137,7 @@
               "count": 4
             },
             {
-              "name": "cycle",
+              "name": "cortisol",
               "count": 3
             },
             {
@@ -16147,19 +16155,19 @@
             {
               "name": "activity",
               "count": 2
+            },
+            {
+              "name": "associated",
+              "count": 2
             }
           ],
           "topCoauthors": [
             {
               "name": "Deanna M Barch",
-              "count": 8
+              "count": 7
             },
             {
               "name": "Cynthia E Rogers",
-              "count": 6
-            },
-            {
-              "name": "Christopher D Smyser",
               "count": 5
             },
             {
@@ -16167,11 +16175,11 @@
               "count": 5
             },
             {
-              "name": "Joan Luby",
-              "count": 5
+              "name": "Christopher D Smyser",
+              "count": 4
             },
             {
-              "name": "Barbara B Warner",
+              "name": "Joan Luby",
               "count": 4
             },
             {
@@ -16180,6 +16188,10 @@
             },
             {
               "name": "Ashley N Nielsen",
+              "count": 3
+            },
+            {
+              "name": "Barbara B Warner",
               "count": 3
             },
             {
@@ -16195,7 +16207,7 @@
               "count": 3
             },
             {
-              "name": "Bruce A Rosa",
+              "name": "Dominique Meyer",
               "count": 2
             }
           ]
@@ -19018,7 +19030,12 @@
             "Journal Article",
             "Clinical Trial, Phase I"
           ],
-          "versionLinks": [],
+          "versionLinks": [
+            {
+              "type": "UpdateOf",
+              "id": "38883779"
+            }
+          ],
           "id": "40816292",
           "title": "Fc-optimized CD40 agonistic antibody elicits tertiary lymphoid structure formation and systemic antitumor immunity in metastatic cancer.",
           "journal": "Cancer cell",
@@ -19030,7 +19047,33 @@
             "total": 15,
             "isFirst": false,
             "isLast": false
-          }
+          },
+          "preprintVersions": [
+            {
+              "publicationTypes": [
+                "Journal Article",
+                "Preprint"
+              ],
+              "versionLinks": [
+                {
+                  "type": "UpdateIn",
+                  "id": "40816292"
+                }
+              ],
+              "id": "38883779",
+              "title": "Intratumoral Fc-optimized agonistic CD40 antibody induces tumor rejection and systemic antitumor immunity in patients with metastatic cancer.",
+              "journal": "Research square",
+              "year": 2024,
+              "doi": "10.21203/rs.3.rs-4244833/v1",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38883779/",
+              "authorship": {
+                "position": 1,
+                "total": 12,
+                "isFirst": false,
+                "isLast": false
+              }
+            }
+          ]
         },
         {
           "publicationTypes": [
@@ -19082,25 +19125,6 @@
               }
             }
           ]
-        },
-        {
-          "publicationTypes": [
-            "Journal Article",
-            "Preprint"
-          ],
-          "versionLinks": [],
-          "id": "38883779",
-          "title": "Intratumoral Fc-optimized agonistic CD40 antibody induces tumor rejection and systemic antitumor immunity in patients with metastatic cancer.",
-          "journal": "Research square",
-          "year": 2024,
-          "doi": "10.21203/rs.3.rs-4244833/v1",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/38883779/",
-          "authorship": {
-            "position": 1,
-            "total": 12,
-            "isFirst": false,
-            "isLast": false
-          }
         },
         {
           "publicationTypes": [
@@ -19496,12 +19520,12 @@
       "authorCounts": {
         "first": 7,
         "last": 4,
-        "total": 23,
-        "known": 23
+        "total": 22,
+        "known": 22
       },
       "signals": {
         "positive": {
-          "count": 23,
+          "count": 22,
           "yearRange": {
             "min": 2013,
             "max": 2026
@@ -19545,7 +19569,7 @@
             },
             {
               "year": 2024,
-              "count": 2
+              "count": 1
             },
             {
               "year": 2025,
@@ -19601,14 +19625,6 @@
           "topKeywords": [
             {
               "name": "cancer",
-              "count": 7
-            },
-            {
-              "name": "cd40",
-              "count": 6
-            },
-            {
-              "name": "immunity",
               "count": 6
             },
             {
@@ -19616,11 +19632,15 @@
               "count": 6
             },
             {
-              "name": "antitumor",
+              "name": "cd40",
               "count": 5
             },
             {
               "name": "cell",
+              "count": 5
+            },
+            {
+              "name": "immunity",
               "count": 5
             },
             {
@@ -19640,25 +19660,29 @@
               "count": 4
             },
             {
-              "name": "antibody",
+              "name": "antitumor",
               "count": 4
             },
             {
               "name": "cells",
+              "count": 4
+            },
+            {
+              "name": "immunotherapy",
               "count": 4
             }
           ],
           "topCoauthors": [
             {
               "name": "Jeffrey V Ravetch",
-              "count": 10
-            },
-            {
-              "name": "Juan C Osorio",
-              "count": 5
+              "count": 9
             },
             {
               "name": "Jeffrey L Wong",
+              "count": 4
+            },
+            {
+              "name": "Juan C Osorio",
               "count": 4
             },
             {
@@ -19667,10 +19691,6 @@
             },
             {
               "name": "Maria Baez",
-              "count": 4
-            },
-            {
-              "name": "Ning Yao",
               "count": 3
             },
             {
@@ -19690,11 +19710,15 @@
               "count": 2
             },
             {
-              "name": "Charlotte Ariyan",
+              "name": "Dan S Kaufman",
               "count": 2
             },
             {
-              "name": "Dan S Kaufman",
+              "name": "Eytan M Stein",
+              "count": 2
+            },
+            {
+              "name": "Lakshmi V Ramanathan",
               "count": 2
             }
           ]
