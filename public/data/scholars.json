@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "updatedAt": "2026-12-22T16:34:01.993Z",
+  "updated": "2026-12-23",
+  "updatedAt": "2026-12-23T16:21:37.435Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -425,7 +425,7 @@
           ],
           "versionLinks": [],
           "id": "43162083",
-          "title": "Recombinant Pyranose Oxidase and APEX2 as an Alternative Oxygen Scavenging System for Single-Molecule Localization Microscopy.",
+          "title": "Recombinant pyranose oxidase and APEX2 as an alternative oxygen-scavenging system for single-molecule localization microscopy.",
           "journal": "Biophysical journal",
           "year": 2026,
           "doi": "10.1016/j.bpj.2026.12.007",
