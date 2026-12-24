@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "updatedAt": "2026-12-23T16:27:47.351Z",
+  "updated": "2026-12-24",
+  "updatedAt": "2026-12-24T16:14:54.257Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -63773,6 +63773,24 @@
       ],
       "publications": [
         {
+          "id": "43231245",
+          "title": "Arrhythmic Risk Stratification by Cardiovascular Magnetic Resonance Imaging in Patients With Sarcoidosis and High-Grade Atrioventricular Block: A Multicenter Study.",
+          "journal": "Circulation. Arrhythmia and electrophysiology",
+          "year": 2026,
+          "doi": "10.1161/CIRCEP.125.014483",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231245/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 27,
+            "total": 28,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "41416519",
           "title": "Cardiovascular magnetic resonance phenotyping in cardiac sarcoidosis: simplicity is indeed the ultimate sophistication for primary prevention implantable cardioverter-defibrillator decisions.",
           "journal": "European heart journal",
@@ -65422,13 +65440,13 @@
       ],
       "authorCounts": {
         "first": 5,
-        "last": 29,
-        "total": 80,
-        "known": 80
+        "last": 30,
+        "total": 81,
+        "known": 81
       },
       "signals": {
         "positive": {
-          "count": 80,
+          "count": 81,
           "yearRange": {
             "min": 2017,
             "max": 2026
@@ -65472,7 +65490,7 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -65501,6 +65519,10 @@
               "count": 4
             },
             {
+              "name": "Circulation. Arrhythmia and electrophysiology",
+              "count": 3
+            },
+            {
               "name": "JAMA cardiology",
               "count": 3
             },
@@ -65511,28 +65533,24 @@
             {
               "name": "Magnetic resonance in medicine",
               "count": 3
-            },
-            {
-              "name": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
-              "count": 2
             }
           ],
           "topKeywords": [
             {
               "name": "magnetic",
-              "count": 43
+              "count": 44
             },
             {
               "name": "resonance",
-              "count": 42
+              "count": 43
             },
             {
               "name": "imaging",
-              "count": 36
+              "count": 37
             },
             {
               "name": "cardiovascular",
-              "count": 35
+              "count": 36
             },
             {
               "name": "cardiac",
@@ -65540,7 +65558,7 @@
             },
             {
               "name": "patients",
-              "count": 23
+              "count": 24
             },
             {
               "name": "stress",
@@ -65552,7 +65570,7 @@
             },
             {
               "name": "sarcoidosis",
-              "count": 12
+              "count": 13
             },
             {
               "name": "left",
@@ -65574,7 +65592,7 @@
             },
             {
               "name": "Dipan J Shah",
-              "count": 17
+              "count": 18
             },
             {
               "name": "John F Heitner",
@@ -69850,6 +69868,24 @@
           }
         },
         {
+          "id": "43235874",
+          "title": "Cerebrospinal Fluid Cellular Hypo-inflammation and Neurologic Severity Define Mortality Risk in Tuberculous Meningitis.",
+          "journal": "The Journal of infectious diseases",
+          "year": 2026,
+          "doi": "10.1093/infdis/jiag630",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235874/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 8,
+            "total": 18,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42313402",
           "title": "Cerebrospinal Fluid Transcriptional Immune Pathways Linked to Survival in HIV-Associated Tuberculous Meningitis.",
           "journal": "The Journal of infectious diseases",
@@ -70455,12 +70491,12 @@
       "authorCounts": {
         "first": 6,
         "last": 4,
-        "total": 31,
-        "known": 31
+        "total": 32,
+        "known": 32
       },
       "signals": {
         "positive": {
-          "count": 31,
+          "count": 32,
           "yearRange": {
             "min": 2022,
             "max": 2026
@@ -70484,7 +70520,7 @@
             },
             {
               "year": 2026,
-              "count": 10
+              "count": 11
             }
           ],
           "topJournals": [
@@ -70498,6 +70534,10 @@
             },
             {
               "name": "Journal of fungi (Basel, Switzerland)",
+              "count": 2
+            },
+            {
+              "name": "The Journal of infectious diseases",
               "count": 2
             },
             {
@@ -70523,10 +70563,6 @@
             {
               "name": "Infection and drug resistance",
               "count": 1
-            },
-            {
-              "name": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
-              "count": 1
             }
           ],
           "topKeywords": [
@@ -70536,7 +70572,7 @@
             },
             {
               "name": "meningitis",
-              "count": 20
+              "count": 21
             },
             {
               "name": "hiv",
@@ -70559,7 +70595,15 @@
               "count": 6
             },
             {
+              "name": "mortality",
+              "count": 6
+            },
+            {
               "name": "amphotericin",
+              "count": 5
+            },
+            {
+              "name": "cerebrospinal",
               "count": 5
             },
             {
@@ -70567,30 +70611,22 @@
               "count": 5
             },
             {
-              "name": "mortality",
+              "name": "fluid",
               "count": 5
-            },
-            {
-              "name": "antigenemia",
-              "count": 4
-            },
-            {
-              "name": "cerebrospinal",
-              "count": 4
             }
           ],
           "topCoauthors": [
             {
               "name": "David R Boulware",
-              "count": 26
+              "count": 27
             },
             {
               "name": "David B Meya",
-              "count": 25
+              "count": 26
             },
             {
               "name": "Biyue Dai",
-              "count": 11
+              "count": 12
             },
             {
               "name": "Radha Rajasingham",
@@ -70605,15 +70641,15 @@
               "count": 8
             },
             {
+              "name": "Abduljewad Wele",
+              "count": 7
+            },
+            {
               "name": "Mahsa Abassi",
               "count": 7
             },
             {
               "name": "Abdu K Musubire",
-              "count": 6
-            },
-            {
-              "name": "Abduljewad Wele",
               "count": 6
             },
             {
@@ -90930,7 +90966,8 @@
           "doi": "10.1109/EMBC58623.2025.11253957",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41337229/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {

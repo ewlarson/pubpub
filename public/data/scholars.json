@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "updatedAt": "2026-12-23T16:21:37.435Z",
+  "updated": "2026-12-24",
+  "updatedAt": "2026-12-24T16:09:05.482Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -688,7 +688,8 @@
           "publicationTypes": [
             "Journal Article",
             "Clinical Trial, Phase II",
-            "Clinical Trial, Phase III"
+            "Clinical Trial, Phase III",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "id": "39978165",
