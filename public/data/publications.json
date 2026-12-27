@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "updatedAt": "2026-12-26T15:40:09.450Z",
+  "updated": "2026-12-27",
+  "updatedAt": "2026-12-27T16:01:19.796Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -19898,7 +19898,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/40461945/",
           "publicationTypes": [
             "Journal Article",
-            "Meta-Analysis"
+            "Meta-Analysis",
+            "Research Support, N.I.H., Extramural",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
@@ -35158,7 +35160,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/42702371/",
           "publicationTypes": [
             "Journal Article",
-            "Comparative Study"
+            "Comparative Study",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "authorship": {
