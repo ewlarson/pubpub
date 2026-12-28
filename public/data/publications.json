@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "updatedAt": "2026-12-27T16:01:19.796Z",
+  "updated": "2026-12-28",
+  "updatedAt": "2026-12-28T19:54:45.086Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -72090,6 +72090,24 @@
       ],
       "publications": [
         {
+          "id": "43244664",
+          "title": "Communities of Practice for Community-Engaged Research: Building Anti-Racist Approaches to Community Engagement.",
+          "journal": "Progress in community health partnerships : research, education, and action",
+          "year": 2026,
+          "doi": "10.1353/cpr.2026.a1011147",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244664/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 5,
+            "total": 14,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42014640",
           "title": "Experiences of Adults Managing Cardiovascular Health While in Permanent Supportive Housing (PSH): A Qualitative Study.",
           "journal": "Journal of general internal medicine",
@@ -72810,12 +72828,12 @@
       "authorCounts": {
         "first": 7,
         "last": 12,
-        "total": 38,
-        "known": 38
+        "total": 39,
+        "known": 39
       },
       "signals": {
         "positive": {
-          "count": 38,
+          "count": 39,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -72851,7 +72869,7 @@
             },
             {
               "year": 2026,
-              "count": 2
+              "count": 3
             }
           ],
           "topJournals": [
@@ -73114,17 +73132,36 @@
             "isFirst": false,
             "isLast": false
           }
+        },
+        {
+          "id": "43244469",
+          "title": "Validation of a Minimally-Invasive Pig Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70354",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244469/",
+          "publicationTypes": [
+            "Journal Article",
+            "Validation Study"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 2,
+            "total": 8,
+            "isFirst": false,
+            "isLast": false
+          }
         }
       ],
       "authorCounts": {
         "first": 1,
         "last": 0,
-        "total": 5,
-        "known": 5
+        "total": 6,
+        "known": 6
       },
       "signals": {
         "positive": {
-          "count": 5,
+          "count": 6,
           "yearRange": {
             "min": 2026,
             "max": 2026
@@ -73132,13 +73169,13 @@
           "yearCounts": [
             {
               "year": 2026,
-              "count": 5
+              "count": 6
             }
           ],
           "topJournals": [
             {
               "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 2
+              "count": 3
             },
             {
               "name": "JOR spine",
@@ -73155,11 +73192,11 @@
           ],
           "topKeywords": [
             {
-              "name": "femoral",
-              "count": 3
+              "name": "model",
+              "count": 4
             },
             {
-              "name": "model",
+              "name": "femoral",
               "count": 3
             },
             {
@@ -73167,7 +73204,19 @@
               "count": 3
             },
             {
+              "name": "calv",
+              "count": 2
+            },
+            {
+              "name": "disease",
+              "count": 2
+            },
+            {
               "name": "head",
+              "count": 2
+            },
+            {
+              "name": "legg",
               "count": 2
             },
             {
@@ -73179,42 +73228,38 @@
               "count": 2
             },
             {
+              "name": "perthes",
+              "count": 2
+            },
+            {
               "name": "study",
               "count": 2
             },
             {
               "name": "transition",
               "count": 2
-            },
-            {
-              "name": "across",
-              "count": 1
-            },
-            {
-              "name": "alterations",
-              "count": 1
-            },
-            {
-              "name": "among",
-              "count": 1
-            },
-            {
-              "name": "assessment",
-              "count": 1
             }
           ],
           "topCoauthors": [
             {
               "name": "Casey P Johnson",
-              "count": 4
+              "count": 5
             },
             {
               "name": "Erick O Buko",
-              "count": 4
+              "count": 5
             },
             {
               "name": "Ferenc T&#xf3;th",
-              "count": 3
+              "count": 4
+            },
+            {
+              "name": "Ashton A Amann",
+              "count": 2
+            },
+            {
+              "name": "Jennifer C Laine",
+              "count": 2
             },
             {
               "name": "Kayla L Chase",
@@ -73237,19 +73282,11 @@
               "count": 1
             },
             {
-              "name": "Ashton A Amann",
-              "count": 1
-            },
-            {
               "name": "Diana Pendleton",
               "count": 1
             },
             {
               "name": "Douglas Albrecht",
-              "count": 1
-            },
-            {
-              "name": "Elizabeth W Bradley",
               "count": 1
             }
           ]
@@ -89836,6 +89873,25 @@
           }
         },
         {
+          "id": "43244469",
+          "title": "Validation of a Minimally-Invasive Pig Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70354",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244469/",
+          "publicationTypes": [
+            "Journal Article",
+            "Validation Study"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 6,
+            "total": 8,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "40783804",
           "title": "Longitudinal In Vivo 3T MRI of Naturally Occurring Early Osteochondrosis Lesions in the Piglet Humeral Epiphyseal Cartilage and Growth Plate.",
           "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
@@ -90316,12 +90372,12 @@
       "authorCounts": {
         "first": 3,
         "last": 9,
-        "total": 30,
-        "known": 30
+        "total": 31,
+        "known": 31
       },
       "signals": {
         "positive": {
-          "count": 30,
+          "count": 31,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -90357,13 +90413,13 @@
             },
             {
               "year": 2026,
-              "count": 5
+              "count": 6
             }
           ],
           "topJournals": [
             {
               "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 10
+              "count": 11
             },
             {
               "name": "Magnetic resonance in medicine",
@@ -90404,19 +90460,35 @@
           ],
           "topKeywords": [
             {
-              "name": "mri",
+              "name": "model",
               "count": 9
             },
             {
-              "name": "model",
-              "count": 8
+              "name": "mri",
+              "count": 9
             },
             {
               "name": "piglet",
               "count": 8
             },
             {
+              "name": "calv",
+              "count": 7
+            },
+            {
+              "name": "disease",
+              "count": 7
+            },
+            {
+              "name": "legg",
+              "count": 7
+            },
+            {
               "name": "mapping",
+              "count": 7
+            },
+            {
+              "name": "perthes",
               "count": 7
             },
             {
@@ -90424,23 +90496,7 @@
               "count": 7
             },
             {
-              "name": "calv",
-              "count": 6
-            },
-            {
-              "name": "disease",
-              "count": 6
-            },
-            {
               "name": "intervertebral",
-              "count": 6
-            },
-            {
-              "name": "legg",
-              "count": 6
-            },
-            {
-              "name": "perthes",
               "count": 6
             },
             {
@@ -90455,15 +90511,15 @@
           "topCoauthors": [
             {
               "name": "Erick O Buko",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Ferenc T&#xf3;th",
-              "count": 12
+              "count": 13
             },
             {
               "name": "Alexandra R Armstrong",
-              "count": 11
+              "count": 12
             },
             {
               "name": "Arin M Ellingson",
@@ -90471,6 +90527,10 @@
             },
             {
               "name": "Cathy S Carlson",
+              "count": 6
+            },
+            {
+              "name": "Jennifer C Laine",
               "count": 6
             },
             {
@@ -90482,8 +90542,8 @@
               "count": 5
             },
             {
-              "name": "Jennifer C Laine",
-              "count": 5
+              "name": "Ashton A Amann",
+              "count": 4
             },
             {
               "name": "Elizabeth W Bradley",
@@ -90495,10 +90555,6 @@
             },
             {
               "name": "Aaron Rendahl",
-              "count": 3
-            },
-            {
-              "name": "Ashton A Amann",
               "count": 3
             }
           ]
@@ -106053,6 +106109,25 @@
           }
         },
         {
+          "id": "43244469",
+          "title": "Validation of a Minimally-Invasive Pig Model of Legg-Calvé-Perthes Disease.",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+          "year": 2026,
+          "doi": "10.1002/jor.70354",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244469/",
+          "publicationTypes": [
+            "Journal Article",
+            "Validation Study"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 7,
+            "total": 8,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "40577622",
           "title": "Consistent self-organized emergence of hyaline cartilage in human induced pluripotent stem cell-derived multi-tissue organoids.",
           "journal": "Stem cells (Dayton, Ohio)",
@@ -106283,13 +106358,13 @@
       ],
       "authorCounts": {
         "first": 2,
-        "last": 5,
-        "total": 16,
-        "known": 16
+        "last": 6,
+        "total": 17,
+        "known": 17
       },
       "signals": {
         "positive": {
-          "count": 16,
+          "count": 17,
           "yearRange": {
             "min": 2021,
             "max": 2026
@@ -106317,13 +106392,13 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
             {
               "name": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
-              "count": 8
+              "count": 9
             },
             {
               "name": "Journal of veterinary internal medicine",
@@ -106353,7 +106428,7 @@
           "topKeywords": [
             {
               "name": "model",
-              "count": 8
+              "count": 9
             },
             {
               "name": "piglet",
@@ -106361,26 +106436,26 @@
             },
             {
               "name": "calv",
-              "count": 5
+              "count": 6
             },
             {
               "name": "disease",
-              "count": 5
+              "count": 6
+            },
+            {
+              "name": "legg",
+              "count": 6
+            },
+            {
+              "name": "perthes",
+              "count": 6
             },
             {
               "name": "femoral",
               "count": 5
             },
             {
-              "name": "legg",
-              "count": 5
-            },
-            {
               "name": "mri",
-              "count": 5
-            },
-            {
-              "name": "perthes",
               "count": 5
             },
             {
@@ -106403,19 +106478,19 @@
           "topCoauthors": [
             {
               "name": "Alexandra R Armstrong",
-              "count": 10
+              "count": 11
             },
             {
               "name": "Casey P Johnson",
-              "count": 10
+              "count": 11
             },
             {
               "name": "Erick O Buko",
-              "count": 9
+              "count": 10
             },
             {
               "name": "Jennifer C Laine",
-              "count": 4
+              "count": 5
             },
             {
               "name": "Jutta M Ellermann",
@@ -106426,15 +106501,15 @@
               "count": 3
             },
             {
+              "name": "Ashton A Amann",
+              "count": 3
+            },
+            {
               "name": "Cathy S Carlson",
               "count": 3
             },
             {
               "name": "Aaron Rendahl",
-              "count": 2
-            },
-            {
-              "name": "Ashton A Amann",
               "count": 2
             },
             {
