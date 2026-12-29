@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T19:54:44.974Z",
+  "updated": "2026-12-29",
+  "updatedAt": "2026-12-29T17:09:16.505Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -977,17 +977,6 @@
           "coreProjectNum": "P50MD017342"
         },
         {
-          "id": "3P50MD017342-04S2",
-          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
-          "role": "PI",
-          "amount": 641110,
-          "startDate": "2021-09-24",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2024,
-          "url": "https://reporter.nih.gov/project-details/10939534",
-          "coreProjectNum": "P50MD017342"
-        },
-        {
           "id": "3P50MD017342-04S3",
           "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM) ",
           "role": "PI",
@@ -996,6 +985,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2024,
           "url": "https://reporter.nih.gov/project-details/11010705",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-04S2",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 641110,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10939534",
           "coreProjectNum": "P50MD017342"
         },
         {

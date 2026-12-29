@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T19:48:37.675Z",
+  "updated": "2026-12-29",
+  "updatedAt": "2026-12-29T17:03:17.283Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -32252,7 +32252,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "id": "39367624",
@@ -39495,6 +39496,24 @@
       "publications": [
         {
           "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "id": "43249119",
+          "title": "Bone-mimetic strontium-doped mineralized collagen coating enhances osteoimmune regulation and osseointegration of titanium implants.",
+          "journal": "Materials today. Bio",
+          "year": 2026,
+          "doi": "10.1016/j.mtbio.2026.103942",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249119/",
+          "authorship": {
+            "position": 7,
+            "total": 8,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
+          "publicationTypes": [
             "Journal Article",
             "Comparative Study"
           ],
@@ -40546,13 +40565,13 @@
       ],
       "authorCounts": {
         "first": 7,
-        "last": 7,
-        "total": 56,
-        "known": 56
+        "last": 8,
+        "total": 57,
+        "known": 57
       },
       "signals": {
         "positive": {
-          "count": 56,
+          "count": 57,
           "yearRange": {
             "min": 2019,
             "max": 2026
@@ -40588,7 +40607,7 @@
             },
             {
               "year": 2026,
-              "count": 10
+              "count": 11
             }
           ],
           "topJournals": [
@@ -40640,7 +40659,7 @@
             },
             {
               "name": "bone",
-              "count": 8
+              "count": 9
             },
             {
               "name": "peptide",
@@ -40675,22 +40694,22 @@
               "count": 4
             },
             {
-              "name": "composites",
+              "name": "coating",
               "count": 4
             },
             {
-              "name": "drug",
+              "name": "collagen",
               "count": 4
             }
           ],
           "topCoauthors": [
             {
               "name": "Conrado Aparicio",
-              "count": 15
+              "count": 16
             },
             {
               "name": "Ting Sang",
-              "count": 12
+              "count": 13
             },
             {
               "name": "Nicholas G Fischer",

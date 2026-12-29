@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T19:54:45.086Z",
+  "updated": "2026-12-29",
+  "updatedAt": "2026-12-29T17:09:16.630Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -3960,17 +3960,6 @@
           "coreProjectNum": "R35GM142695"
         },
         {
-          "id": "3R35GM142695-03S1",
-          "title": "Statistical and Machine Learning Methods to Address Biomedical Challenges for Integrating Multi-view Data",
-          "role": "Not listed",
-          "amount": 351514,
-          "startDate": "2021-09-23",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2023,
-          "url": "https://reporter.nih.gov/project-details/10711864",
-          "coreProjectNum": "R35GM142695"
-        },
-        {
           "id": "3R35GM142695-03S2",
           "title": "MultiViewPortal: Towards a Scalable Web Application for Multiview Learning",
           "role": "Not listed",
@@ -3979,6 +3968,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2023,
           "url": "https://reporter.nih.gov/project-details/10827749",
+          "coreProjectNum": "R35GM142695"
+        },
+        {
+          "id": "3R35GM142695-03S1",
+          "title": "Statistical and Machine Learning Methods to Address Biomedical Challenges for Integrating Multi-view Data",
+          "role": "Not listed",
+          "amount": 351514,
+          "startDate": "2021-09-23",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2023,
+          "url": "https://reporter.nih.gov/project-details/10711864",
           "coreProjectNum": "R35GM142695"
         },
         {
@@ -4402,17 +4402,6 @@
           "coreProjectNum": "RF1AG069771"
         },
         {
-          "id": "5R01MD010729-05",
-          "title": "System Factors and Racial Disparities in Nursing Home Quality of Life and Care",
-          "role": "Not listed",
-          "amount": 359473,
-          "startDate": "2016-08-15",
-          "endDate": "2022-04-30",
-          "fiscalYear": 2020,
-          "url": "https://reporter.nih.gov/project-details/9907866",
-          "coreProjectNum": "R01MD010729"
-        },
-        {
           "id": "3R01MD010729-05S1",
           "title": "System Factors and Racial Disparities in Nursing Home Quality of Life and Care",
           "role": "Not listed",
@@ -4421,6 +4410,17 @@
           "endDate": "2022-04-30",
           "fiscalYear": 2020,
           "url": "https://reporter.nih.gov/project-details/10180782",
+          "coreProjectNum": "R01MD010729"
+        },
+        {
+          "id": "5R01MD010729-05",
+          "title": "System Factors and Racial Disparities in Nursing Home Quality of Life and Care",
+          "role": "Not listed",
+          "amount": 359473,
+          "startDate": "2016-08-15",
+          "endDate": "2022-04-30",
+          "fiscalYear": 2020,
+          "url": "https://reporter.nih.gov/project-details/9907866",
           "coreProjectNum": "R01MD010729"
         },
         {
@@ -4915,17 +4915,6 @@
       "reporterUrl": "",
       "grants": [
         {
-          "id": "5R01DK139152-03",
-          "title": "Effectiveness of the Diabetes Homeless Medication Support (D-HOMES) program on diabetes management",
-          "role": "Not listed",
-          "amount": 577626,
-          "startDate": "2025-01-01",
-          "endDate": "2029-11-30",
-          "fiscalYear": 2027,
-          "url": "https://reporter.nih.gov/project-details/11498376",
-          "coreProjectNum": "R01DK139152"
-        },
-        {
           "id": "5R01DK139152-02",
           "title": "Effectiveness of the Diabetes Homeless Medication Support (D-HOMES) program on diabetes management",
           "role": "Not listed",
@@ -5348,17 +5337,6 @@
           "coreProjectNum": "U01DK126300"
         },
         {
-          "id": "3U01DK126300-03S1",
-          "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
-          "role": "Not listed",
-          "amount": 100000,
-          "startDate": "2020-09-03",
-          "endDate": "2025-06-30",
-          "fiscalYear": 2022,
-          "url": "https://reporter.nih.gov/project-details/10684392",
-          "coreProjectNum": "U01DK126300"
-        },
-        {
           "id": "5U01DK126300-03",
           "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
           "role": "Not listed",
@@ -5367,6 +5345,17 @@
           "endDate": "2025-06-30",
           "fiscalYear": 2022,
           "url": "https://reporter.nih.gov/project-details/10445078",
+          "coreProjectNum": "U01DK126300"
+        },
+        {
+          "id": "3U01DK126300-03S1",
+          "title": "University of Minnesota Clinical Center for the Study of Pancreatic Disease",
+          "role": "Not listed",
+          "amount": 100000,
+          "startDate": "2020-09-03",
+          "endDate": "2025-06-30",
+          "fiscalYear": 2022,
+          "url": "https://reporter.nih.gov/project-details/10684392",
           "coreProjectNum": "U01DK126300"
         },
         {
@@ -5852,17 +5841,6 @@
           "coreProjectNum": "R01MH107394"
         },
         {
-          "id": "3R01MH107394-02S1",
-          "title": "A Longitudinal Study Examining Three RDoC Constructs in Adolescents with Non-Suicidal Self-Injury",
-          "role": "Not listed",
-          "amount": 132353,
-          "startDate": "2016-08-01",
-          "endDate": "2021-05-31",
-          "fiscalYear": 2017,
-          "url": "https://reporter.nih.gov/project-details/9474891",
-          "coreProjectNum": "R01MH107394"
-        },
-        {
           "id": "5R01MH107394-02",
           "title": "A Longitudinal Study Examining Three RDoC Constructs in Adolescents with Non-Suicidal Self-Injury",
           "role": "Not listed",
@@ -5871,6 +5849,17 @@
           "endDate": "2021-05-31",
           "fiscalYear": 2017,
           "url": "https://reporter.nih.gov/project-details/9315221",
+          "coreProjectNum": "R01MH107394"
+        },
+        {
+          "id": "3R01MH107394-02S1",
+          "title": "A Longitudinal Study Examining Three RDoC Constructs in Adolescents with Non-Suicidal Self-Injury",
+          "role": "Not listed",
+          "amount": 132353,
+          "startDate": "2016-08-01",
+          "endDate": "2021-05-31",
+          "fiscalYear": 2017,
+          "url": "https://reporter.nih.gov/project-details/9474891",
           "coreProjectNum": "R01MH107394"
         },
         {
@@ -6795,17 +6784,6 @@
           "coreProjectNum": "R01NS139908"
         },
         {
-          "id": "3R01NS139908-02S1",
-          "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
-          "role": "Not listed",
-          "amount": 190085,
-          "startDate": "2024-08-18",
-          "endDate": "2029-05-31",
-          "fiscalYear": 2025,
-          "url": "https://reporter.nih.gov/project-details/11386303",
-          "coreProjectNum": "R01NS139908"
-        },
-        {
           "id": "5R01NS139908-02",
           "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
           "role": "Not listed",
@@ -6814,6 +6792,17 @@
           "endDate": "2029-05-31",
           "fiscalYear": 2025,
           "url": "https://reporter.nih.gov/project-details/11171785",
+          "coreProjectNum": "R01NS139908"
+        },
+        {
+          "id": "3R01NS139908-02S1",
+          "title": "Improving outcomes in HIV-associated opportunistic infections using CNS pharmacokinetics and pharmacodynamics",
+          "role": "Not listed",
+          "amount": 190085,
+          "startDate": "2024-08-18",
+          "endDate": "2029-05-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11386303",
           "coreProjectNum": "R01NS139908"
         },
         {
@@ -7213,7 +7202,7 @@
           "role": "Contact PI",
           "amount": 256919,
           "startDate": "2021-08-23",
-          "endDate": "2027-07-31",
+          "endDate": "2026-07-31",
           "fiscalYear": 2025,
           "url": "https://reporter.nih.gov/project-details/11399642",
           "coreProjectNum": "R01AI162181"
