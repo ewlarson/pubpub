@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "updatedAt": "2026-12-29T17:09:16.630Z",
+  "updated": "2026-12-30",
+  "updatedAt": "2026-12-30T17:01:01.968Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -73722,7 +73722,9 @@
           "doi": "10.14309/ctg.0000000000001115",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42913624/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Validation Study",
+            "Multicenter Study"
           ],
           "versionLinks": [],
           "authorship": {

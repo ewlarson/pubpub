@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "updatedAt": "2026-12-29T17:03:17.283Z",
+  "updated": "2026-12-30",
+  "updatedAt": "2026-12-30T16:55:14.450Z",
   "source": "PubMed E-utilities (ORCID or full name and signature)",
   "faculty": [
     {
@@ -24130,7 +24130,8 @@
         },
         {
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, Non-U.S. Gov't"
           ],
           "versionLinks": [],
           "id": "41847558",
