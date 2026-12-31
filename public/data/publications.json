@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T17:01:01.968Z",
+  "updated": "2026-12-31",
+  "updatedAt": "2026-12-31T17:08:15.323Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -3544,7 +3544,8 @@
           "doi": "10.1163/22134808-bja10207",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42628959/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Review"
           ],
           "versionLinks": [],
           "authorship": {
@@ -13160,6 +13161,24 @@
           }
         },
         {
+          "id": "43257606",
+          "title": "Associations between clonal hematopoiesis, inflammatory biomarkers and clinical outcomes in people with HIV - a nested case-control analysis of participants enrolled into the INSIGHT ESPRIT, START and SMART trials.",
+          "journal": "The Journal of infectious diseases",
+          "year": 2026,
+          "doi": "10.1093/infdis/jiag621",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257606/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 11,
+            "total": 15,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42731860",
           "title": "Development of a heart failure with preserved ejection fraction risk prediction score in primary care settings with a high HIV prevalence.",
           "journal": "Open heart",
@@ -15748,12 +15767,12 @@
       "authorCounts": {
         "first": 16,
         "last": 17,
-        "total": 132,
-        "known": 132
+        "total": 133,
+        "known": 133
       },
       "signals": {
         "positive": {
-          "count": 132,
+          "count": 133,
           "yearRange": {
             "min": 2011,
             "max": 2026
@@ -15821,20 +15840,20 @@
             },
             {
               "year": 2026,
-              "count": 11
+              "count": 12
             }
           ],
           "topJournals": [
+            {
+              "name": "The Journal of infectious diseases",
+              "count": 10
+            },
             {
               "name": "AIDS (London, England)",
               "count": 9
             },
             {
               "name": "Open forum infectious diseases",
-              "count": 9
-            },
-            {
-              "name": "The Journal of infectious diseases",
               "count": 9
             },
             {
@@ -15869,7 +15888,7 @@
           "topKeywords": [
             {
               "name": "hiv",
-              "count": 85
+              "count": 86
             },
             {
               "name": "antiretroviral",
@@ -15904,12 +15923,12 @@
               "count": 17
             },
             {
-              "name": "disease",
+              "name": "biomarkers",
               "count": 16
             },
             {
-              "name": "biomarkers",
-              "count": 15
+              "name": "disease",
+              "count": 16
             },
             {
               "name": "inflammation",
@@ -15923,7 +15942,7 @@
             },
             {
               "name": "Irini Sereti",
-              "count": 16
+              "count": 17
             },
             {
               "name": "Jens D Lundgren",
@@ -15938,15 +15957,15 @@
               "count": 12
             },
             {
+              "name": "Shweta Sharma",
+              "count": 12
+            },
+            {
               "name": "Andrew N Phillips",
               "count": 11
             },
             {
               "name": "Russell P Tracy",
-              "count": 11
-            },
-            {
-              "name": "Shweta Sharma",
               "count": 11
             },
             {
@@ -28294,6 +28313,25 @@
           }
         },
         {
+          "id": "43259776",
+          "title": "Human milk feeding, fortification initiation, and clinical outcomes in neonates with critical congenital heart disease: A multi-institutional study.",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "year": 2026,
+          "doi": "10.64898/2026.08.20.26360934",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259776/",
+          "publicationTypes": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 27,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
           "id": "42045668",
           "title": "Oral care with human milk is associated with increased human milk feeding and breastfeeding for newborns with critical congenital heart disease.",
           "journal": "Journal of perinatology : official journal of the California Perinatal Association",
@@ -28389,14 +28427,14 @@
         }
       ],
       "authorCounts": {
-        "first": 5,
+        "first": 6,
         "last": 1,
-        "total": 10,
-        "known": 10
+        "total": 11,
+        "known": 11
       },
       "signals": {
         "positive": {
-          "count": 10,
+          "count": 11,
           "yearRange": {
             "min": 2024,
             "max": 2026
@@ -28412,7 +28450,7 @@
             },
             {
               "year": 2026,
-              "count": 6
+              "count": 7
             }
           ],
           "topJournals": [
@@ -28426,6 +28464,10 @@
             },
             {
               "name": "Journal of racial and ethnic health disparities",
+              "count": 1
+            },
+            {
+              "name": "medRxiv : the preprint server for health sciences",
               "count": 1
             },
             {
@@ -28443,6 +28485,14 @@
           ],
           "topKeywords": [
             {
+              "name": "human",
+              "count": 6
+            },
+            {
+              "name": "milk",
+              "count": 6
+            },
+            {
               "name": "breastfeeding",
               "count": 5
             },
@@ -28451,7 +28501,7 @@
               "count": 5
             },
             {
-              "name": "human",
+              "name": "heart",
               "count": 5
             },
             {
@@ -28459,86 +28509,78 @@
               "count": 5
             },
             {
-              "name": "milk",
-              "count": 5
-            },
-            {
               "name": "care",
               "count": 4
             },
             {
-              "name": "heart",
+              "name": "congenital",
+              "count": 4
+            },
+            {
+              "name": "critical",
+              "count": 4
+            },
+            {
+              "name": "disease",
+              "count": 4
+            },
+            {
+              "name": "feeding",
               "count": 4
             },
             {
               "name": "chd",
-              "count": 3
-            },
-            {
-              "name": "congenital",
-              "count": 3
-            },
-            {
-              "name": "critical",
-              "count": 3
-            },
-            {
-              "name": "disease",
-              "count": 3
-            },
-            {
-              "name": "feeding",
               "count": 3
             }
           ],
           "topCoauthors": [
             {
               "name": "Ahmed Asfari",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Asaad G Beshish",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Brittany L Shutes",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Christopher W Mastropietro",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Jennifer E Schramm",
-              "count": 3
-            },
-            {
-              "name": "Jessica A Davis",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Jordan Schneider",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Joshua H Wong",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Karan B Karki",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Katherine Cashen",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Kimberly I Mills",
-              "count": 3
+              "count": 4
             },
             {
               "name": "Meghan M Chlebowski",
-              "count": 3
+              "count": 4
+            },
+            {
+              "name": "Reshma Reddy",
+              "count": 4
             }
           ]
         },
@@ -56776,6 +56818,24 @@
           }
         },
         {
+          "id": "43262054",
+          "title": "Alcohol consumption and bladder cancer risk: a pooled analysis of 30 prospective studies.",
+          "journal": "Journal of the National Cancer Institute",
+          "year": 2026,
+          "doi": "10.1093/jnci/djag512",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262054/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 41,
+            "total": 73,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42496655",
           "title": "Alcohol intake and risk of stomach cancer: a pooled analysis of 20 cohorts.",
           "journal": "JNCI cancer spectrum",
@@ -59244,12 +59304,12 @@
       "authorCounts": {
         "first": 11,
         "last": 24,
-        "total": 127,
-        "known": 127
+        "total": 128,
+        "known": 128
       },
       "signals": {
         "positive": {
-          "count": 127,
+          "count": 128,
           "yearRange": {
             "min": 2013,
             "max": 2026
@@ -59309,7 +59369,7 @@
             },
             {
               "year": 2026,
-              "count": 14
+              "count": 15
             }
           ],
           "topJournals": [
@@ -59323,7 +59383,7 @@
             },
             {
               "name": "Journal of the National Cancer Institute",
-              "count": 7
+              "count": 8
             },
             {
               "name": "medRxiv : the preprint server for health sciences",
@@ -59357,11 +59417,11 @@
           "topKeywords": [
             {
               "name": "cancer",
-              "count": 104
+              "count": 105
             },
             {
               "name": "risk",
-              "count": 86
+              "count": 87
             },
             {
               "name": "study",
@@ -59377,7 +59437,7 @@
             },
             {
               "name": "analysis",
-              "count": 23
+              "count": 24
             },
             {
               "name": "atherosclerosis",
@@ -59430,28 +59490,28 @@
               "count": 16
             },
             {
+              "name": "Alicja Wolk",
+              "count": 14
+            },
+            {
+              "name": "Kim Robien",
+              "count": 14
+            },
+            {
               "name": "Kristin E Anderson",
               "count": 14
             },
             {
-              "name": "Alicja Wolk",
-              "count": 13
+              "name": "Piet A van den Brandt",
+              "count": 14
             },
             {
-              "name": "Kim Robien",
+              "name": "Caroline Y Um",
               "count": 13
             },
             {
               "name": "Pamela L Lutsey",
               "count": 13
-            },
-            {
-              "name": "Piet A van den Brandt",
-              "count": 13
-            },
-            {
-              "name": "Caroline Y Um",
-              "count": 12
             }
           ]
         },
@@ -59483,6 +59543,25 @@
         }
       ],
       "publications": [
+        {
+          "id": "43259665",
+          "title": "Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity.",
+          "journal": "medRxiv : the preprint server for health sciences",
+          "year": 2026,
+          "doi": "10.64898/2026.12.08.26369980",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259665/",
+          "publicationTypes": [
+            "Journal Article",
+            "Preprint"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 14,
+            "total": 18,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
         {
           "id": "41187024",
           "title": "Successful Treatment of Steroid-refractory Acute Graft-versus-host Disease With Ruxolitinib in a Liver Transplant Recipient.",
@@ -60238,15 +60317,15 @@
       "authorCounts": {
         "first": 15,
         "last": 6,
-        "total": 38,
-        "known": 38
+        "total": 39,
+        "known": 39
       },
       "signals": {
         "positive": {
-          "count": 38,
+          "count": 39,
           "yearRange": {
             "min": 2020,
-            "max": 2025
+            "max": 2026
           },
           "yearCounts": [
             {
@@ -60271,6 +60350,10 @@
             },
             {
               "year": 2025,
+              "count": 1
+            },
+            {
+              "year": 2026,
               "count": 1
             }
           ],
@@ -60304,15 +60387,15 @@
               "count": 2
             },
             {
+              "name": "medRxiv : the preprint server for health sciences",
+              "count": 2
+            },
+            {
               "name": "Blood",
               "count": 1
             },
             {
               "name": "Blood cancer journal",
-              "count": 1
-            },
-            {
-              "name": "Cancer research communications",
               "count": 1
             }
           ],
@@ -60323,7 +60406,7 @@
             },
             {
               "name": "cell",
-              "count": 12
+              "count": 13
             },
             {
               "name": "microbiota",
@@ -84613,6 +84696,24 @@
           }
         },
         {
+          "id": "43259089",
+          "title": "Characterizing pharmacy access by continuous drive time improves understanding beyond fixed pharmacy desert thresholds.",
+          "journal": "Research in social & administrative pharmacy : RSAP",
+          "year": 2026,
+          "doi": "10.1016/j.sapharm.2026.12.005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259089/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 4,
+            "total": 8,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "42612330",
           "title": "Comparison of statewide substance use disorder prevalence estimates from survey data vs electronic health record data.",
           "journal": "Drug and alcohol dependence",
@@ -86785,12 +86886,12 @@
       "authorCounts": {
         "first": 14,
         "last": 35,
-        "total": 111,
-        "known": 111
+        "total": 112,
+        "known": 112
       },
       "signals": {
         "positive": {
-          "count": 111,
+          "count": 112,
           "yearRange": {
             "min": 2014,
             "max": 2026
@@ -86846,7 +86947,7 @@
             },
             {
               "year": 2026,
-              "count": 14
+              "count": 15
             }
           ],
           "topJournals": [
@@ -113446,6 +113547,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43109797/",
           "publicationTypes": [
             "Journal Article",
+            "Systematic Review",
+            "Historical Article",
             "Review"
           ],
           "versionLinks": [],
