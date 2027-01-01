@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T17:08:15.323Z",
+  "updated": "2027-01-01",
+  "updatedAt": "2027-01-01T17:14:29.153Z",
   "source": "PubMed E-utilities",
   "faculty": [
     {
@@ -16015,6 +16015,24 @@
       ],
       "publications": [
         {
+          "id": "42350921",
+          "title": "The canary in the coal mine: redefining preclinical lung injury from air pollution.",
+          "journal": "Annals of the American Thoracic Society",
+          "year": 2027,
+          "doi": "10.1093/annalsats/aaoag174",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42350921/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 2,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
           "id": "42879152",
           "title": "Disparities in α1-Antitrypsin Deficiency Testing and Treatment in US Adults.",
           "journal": "JAMA network open",
@@ -16123,24 +16141,6 @@
             "total": 3,
             "isFirst": false,
             "isLast": true
-          }
-        },
-        {
-          "id": "42350921",
-          "title": "The canary in the Coal Mine: Redefining Preclinical Lung Injury from Air Pollution.",
-          "journal": "Annals of the American Thoracic Society",
-          "year": 2026,
-          "doi": "10.1093/annalsats/aaoag174",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42350921/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "versionLinks": [],
-          "authorship": {
-            "position": 0,
-            "total": 2,
-            "isFirst": true,
-            "isLast": false
           }
         },
         {
@@ -16705,7 +16705,7 @@
           "count": 36,
           "yearRange": {
             "min": 2020,
-            "max": 2026
+            "max": 2027
           },
           "yearCounts": [
             {
@@ -16734,7 +16734,11 @@
             },
             {
               "year": 2026,
-              "count": 8
+              "count": 7
+            },
+            {
+              "year": 2027,
+              "count": 1
             }
           ],
           "topJournals": [
@@ -25005,7 +25009,8 @@
           "doi": "10.1111/1475-6773.14465",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40034029/",
           "publicationTypes": [
-            "Journal Article"
+            "Journal Article",
+            "Research Support, N.I.H., Extramural"
           ],
           "versionLinks": [],
           "authorship": {
@@ -35195,6 +35200,42 @@
       ],
       "publications": [
         {
+          "id": "43261690",
+          "title": "The Association of Critical Illness and Outcomes in Children With Chronic Respiratory Technology Dependence.",
+          "journal": "Pediatric pulmonology",
+          "year": 2027,
+          "doi": "10.1002/ppul.71998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261690/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 11,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
+          "id": "42778188",
+          "title": "Trends in Regionalization of Pediatric Inpatient and Critical Care by Medical Complexity.",
+          "journal": "Hospital pediatrics",
+          "year": 2027,
+          "doi": "10.1542/hpeds.2026-009661",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42778188/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 9,
+            "total": 10,
+            "isFirst": false,
+            "isLast": true
+          }
+        },
+        {
           "id": "42702371",
           "title": "A Comparison of Pediatric Hospitalization Data in Cosmos and the Kids' Inpatient Database.",
           "journal": "Hospital pediatrics",
@@ -35339,24 +35380,6 @@
             "total": 13,
             "isFirst": false,
             "isLast": false
-          }
-        },
-        {
-          "id": "42778188",
-          "title": "Trends in Regionalization of Pediatric Inpatient and Critical Care by Medical Complexity.",
-          "journal": "Hospital pediatrics",
-          "year": 2026,
-          "doi": "10.1542/hpeds.2026-009661",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42778188/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "versionLinks": [],
-          "authorship": {
-            "position": 9,
-            "total": 10,
-            "isFirst": false,
-            "isLast": true
           }
         },
         {
@@ -35658,17 +35681,17 @@
         }
       ],
       "authorCounts": {
-        "first": 5,
+        "first": 6,
         "last": 6,
-        "total": 25,
-        "known": 25
+        "total": 26,
+        "known": 26
       },
       "signals": {
         "positive": {
-          "count": 25,
+          "count": 26,
           "yearRange": {
             "min": 2024,
-            "max": 2026
+            "max": 2027
           },
           "yearCounts": [
             {
@@ -35681,7 +35704,11 @@
             },
             {
               "year": 2026,
-              "count": 11
+              "count": 10
+            },
+            {
+              "year": 2027,
+              "count": 2
             }
           ],
           "topJournals": [
@@ -35706,6 +35733,10 @@
               "count": 2
             },
             {
+              "name": "Pediatric pulmonology",
+              "count": 2
+            },
+            {
               "name": "Pediatrics",
               "count": 2
             },
@@ -35720,10 +35751,6 @@
             {
               "name": "Journal of pediatric nursing",
               "count": 1
-            },
-            {
-              "name": "Pediatric pulmonology",
-              "count": 1
             }
           ],
           "topKeywords": [
@@ -35736,16 +35763,16 @@
               "count": 11
             },
             {
-              "name": "picu",
+              "name": "children",
               "count": 7
             },
             {
-              "name": "children",
-              "count": 6
+              "name": "critical",
+              "count": 7
             },
             {
-              "name": "critical",
-              "count": 6
+              "name": "picu",
+              "count": 7
             },
             {
               "name": "intensive",
@@ -35760,33 +35787,33 @@
               "count": 4
             },
             {
+              "name": "illness",
+              "count": 4
+            },
+            {
               "name": "medical",
               "count": 4
             },
             {
+              "name": "outcomes",
+              "count": 4
+            },
+            {
               "name": "after",
-              "count": 3
-            },
-            {
-              "name": "associated",
-              "count": 3
-            },
-            {
-              "name": "collaborative",
               "count": 3
             }
           ],
           "topCoauthors": [
             {
               "name": "Sriram Ramgopal",
-              "count": 8
-            },
-            {
-              "name": "Adam C Dziorny",
-              "count": 6
+              "count": 9
             },
             {
               "name": "Denise M Goodman",
+              "count": 7
+            },
+            {
+              "name": "Adam C Dziorny",
               "count": 6
             },
             {
@@ -35799,6 +35826,10 @@
             },
             {
               "name": "Jason M Kane",
+              "count": 4
+            },
+            {
+              "name": "Manzilat Y Akande",
               "count": 4
             },
             {
@@ -35819,10 +35850,6 @@
             },
             {
               "name": "Daniel H Choi",
-              "count": 3
-            },
-            {
-              "name": "Joseph G Kohne",
               "count": 3
             }
           ]
@@ -38651,6 +38678,24 @@
       ],
       "publications": [
         {
+          "id": "43262257",
+          "title": "Adverse Childhood Experiences, Depressive and Anxiety Symptoms, and Sleep Quality Among Korean American Adults in the Deep South: Cross-Sectional Study.",
+          "journal": "JMIR pediatrics and parenting",
+          "year": 2026,
+          "doi": "10.2196/107030",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262257/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 0,
+            "total": 5,
+            "isFirst": true,
+            "isLast": false
+          }
+        },
+        {
           "id": "42952015",
           "title": "Determinants of Perceived Transportation Barriers to Opioid Services Among Residents of Alabama's Black Belt.",
           "journal": "Social work in public health",
@@ -39489,14 +39534,14 @@
         }
       ],
       "authorCounts": {
-        "first": 26,
+        "first": 27,
         "last": 8,
-        "total": 45,
-        "known": 45
+        "total": 46,
+        "known": 46
       },
       "signals": {
         "positive": {
-          "count": 45,
+          "count": 46,
           "yearRange": {
             "min": 2012,
             "max": 2026
@@ -39552,7 +39597,7 @@
             },
             {
               "year": 2026,
-              "count": 4
+              "count": 5
             }
           ],
           "topJournals": [
@@ -39599,12 +39644,12 @@
           ],
           "topKeywords": [
             {
-              "name": "health",
+              "name": "among",
               "count": 25
             },
             {
-              "name": "among",
-              "count": 24
+              "name": "health",
+              "count": 25
             },
             {
               "name": "cancer",
@@ -39612,7 +39657,7 @@
             },
             {
               "name": "korean",
-              "count": 17
+              "count": 18
             },
             {
               "name": "screening",
@@ -39620,19 +39665,19 @@
             },
             {
               "name": "american",
-              "count": 13
+              "count": 14
             },
             {
               "name": "literacy",
               "count": 12
             },
             {
-              "name": "women",
+              "name": "adults",
               "count": 11
             },
             {
-              "name": "adults",
-              "count": 10
+              "name": "women",
+              "count": 11
             },
             {
               "name": "older",
@@ -70143,6 +70188,24 @@
           }
         },
         {
+          "id": "43264599",
+          "title": "Utility of Xpert MTB Host-Response Test and C-reactive Protein for Tuberculosis Diagnosis and Risk Stratification Among Hospitalized Adults With Suspected Meningitis.",
+          "journal": "Open forum infectious diseases",
+          "year": 2026,
+          "doi": "10.1093/ofid/ofag802",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43264599/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "versionLinks": [],
+          "authorship": {
+            "position": 14,
+            "total": 19,
+            "isFirst": false,
+            "isLast": false
+          }
+        },
+        {
           "id": "39044381",
           "title": "Adjunctive Single-Dose Liposomal Amphotericin to Prevent Cryptococcal Meningitis in People With HIV-Associated Cryptococcal Antigenemia and Low Plasma Cryptococcal Antigen Titers.",
           "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
@@ -70578,12 +70641,12 @@
       "authorCounts": {
         "first": 6,
         "last": 4,
-        "total": 32,
-        "known": 32
+        "total": 33,
+        "known": 33
       },
       "signals": {
         "positive": {
-          "count": 32,
+          "count": 33,
           "yearRange": {
             "min": 2022,
             "max": 2026
@@ -70607,7 +70670,7 @@
             },
             {
               "year": 2026,
-              "count": 11
+              "count": 12
             }
           ],
           "topJournals": [
@@ -70617,7 +70680,7 @@
             },
             {
               "name": "Open forum infectious diseases",
-              "count": 5
+              "count": 6
             },
             {
               "name": "Journal of fungi (Basel, Switzerland)",
@@ -70659,7 +70722,7 @@
             },
             {
               "name": "meningitis",
-              "count": 21
+              "count": 22
             },
             {
               "name": "hiv",
@@ -70686,6 +70749,10 @@
               "count": 6
             },
             {
+              "name": "risk",
+              "count": 6
+            },
+            {
               "name": "amphotericin",
               "count": 5
             },
@@ -70696,24 +70763,20 @@
             {
               "name": "cytomegalovirus",
               "count": 5
-            },
-            {
-              "name": "fluid",
-              "count": 5
             }
           ],
           "topCoauthors": [
             {
               "name": "David R Boulware",
-              "count": 27
+              "count": 28
             },
             {
               "name": "David B Meya",
-              "count": 26
+              "count": 27
             },
             {
               "name": "Biyue Dai",
-              "count": 12
+              "count": 13
             },
             {
               "name": "Radha Rajasingham",
@@ -70732,7 +70795,15 @@
               "count": 7
             },
             {
+              "name": "Jayne Ellis",
+              "count": 7
+            },
+            {
               "name": "Mahsa Abassi",
+              "count": 7
+            },
+            {
+              "name": "Timothy Mugabi",
               "count": 7
             },
             {
@@ -70740,15 +70811,7 @@
               "count": 6
             },
             {
-              "name": "Jayne Ellis",
-              "count": 6
-            },
-            {
-              "name": "Lillian Tugume",
-              "count": 6
-            },
-            {
-              "name": "Morris K Rutakingirwa",
+              "name": "Enock Kagimu",
               "count": 6
             }
           ]

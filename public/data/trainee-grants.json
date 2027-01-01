@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T17:08:15.210Z",
+  "updated": "2027-01-01",
+  "updatedAt": "2027-01-01T17:14:29.030Z",
   "source": "NIH RePORTER API",
   "faculty": [
     {
@@ -955,17 +955,6 @@
       ],
       "grants": [
         {
-          "id": "3P50MD017342-05S1",
-          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
-          "role": "PI",
-          "amount": 103568,
-          "startDate": "2021-09-24",
-          "endDate": "2026-12-31",
-          "fiscalYear": 2025,
-          "url": "https://reporter.nih.gov/project-details/11375274",
-          "coreProjectNum": "P50MD017342"
-        },
-        {
           "id": "5P50MD017342-05",
           "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
           "role": "PI",
@@ -977,14 +966,14 @@
           "coreProjectNum": "P50MD017342"
         },
         {
-          "id": "3P50MD017342-04S2",
+          "id": "3P50MD017342-05S1",
           "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
           "role": "PI",
-          "amount": 641110,
+          "amount": 103568,
           "startDate": "2021-09-24",
-          "endDate": "2026-06-30",
-          "fiscalYear": 2024,
-          "url": "https://reporter.nih.gov/project-details/10939534",
+          "endDate": "2026-12-31",
+          "fiscalYear": 2025,
+          "url": "https://reporter.nih.gov/project-details/11375274",
           "coreProjectNum": "P50MD017342"
         },
         {
@@ -996,6 +985,17 @@
           "endDate": "2026-06-30",
           "fiscalYear": 2024,
           "url": "https://reporter.nih.gov/project-details/11010705",
+          "coreProjectNum": "P50MD017342"
+        },
+        {
+          "id": "3P50MD017342-04S2",
+          "title": "Center for Chronic Disease Reduction and Equity Promotion Across Minnesota (C2DREAM)",
+          "role": "PI",
+          "amount": 641110,
+          "startDate": "2021-09-24",
+          "endDate": "2026-06-30",
+          "fiscalYear": 2024,
+          "url": "https://reporter.nih.gov/project-details/10939534",
           "coreProjectNum": "P50MD017342"
         },
         {
